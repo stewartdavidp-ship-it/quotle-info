@@ -41,7 +41,9 @@ if (!VERIFIED_DATE || !DATE_MODIFIED) { console.error('ERROR: pass --verified-da
 // like a small successful run. Same gate the quote pipeline uses, same reason.
 require('./_journal').assertComplete(JOURNAL, { allowPartial: has('allow-partial'), label: 'generate-songs journal' });
 
-const norm = (s) => String(s).toLowerCase().replace(/[’‘`"“”']/g, '').replace(/&[a-z]+;/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+// norm lives in tools/norm.js — see that file for why quote ENTITIES are deleted rather than
+// spaced, and why the three former hand-synced copies are now one.
+const { norm } = require(path.join(__dirname, '..', 'tools', 'norm.js'));
 const { slugify } = require(path.join(__dirname, '..', 'tools', 'slugify.js'));
 const initialsOf = (name) => String(name).replace(/&[a-z]+;/g, '').split(/\s+/)
   .filter((w) => /^[A-Za-z]/.test(w)).slice(0, 2).map((w) => w[0].toUpperCase()).join('') || '?';

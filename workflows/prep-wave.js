@@ -46,7 +46,9 @@ if (!VERIFIED_DATE || !DATE_MODIFIED) { console.error('ERROR: pass --verified-da
 // has reported. --allow-partial to override on a run where an agent genuinely died.
 require('./_journal').assertComplete(JOURNAL, { allowPartial: has('allow-partial'), label: 'generate journal' });
 
-const norm = (s) => String(s).toLowerCase().replace(/[’‘`"“”']/g, '').replace(/&[a-z]+;/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+// norm lives in tools/norm.js — see that file for why quote ENTITIES are deleted rather than
+// spaced, and why the three former hand-synced copies are now one.
+const { norm } = require(path.join(__dirname, '..', 'tools', 'norm.js'));
 // slugify lives in tools/slugify.js — generate.js inlines a verbatim copy (sandbox, no require).
 const { slugify, authorSlugOf } = require(path.join(__dirname, '..', 'tools', 'slugify.js'));
 

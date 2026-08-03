@@ -18,7 +18,12 @@ const ROOT = path.resolve(__dirname, '..');
 const QUOTES_DIR = path.join(ROOT, 'data', 'quotes');
 const SONGS_DIR = path.join(ROOT, 'data', 'songs');
 const ORIGIN = 'https://quotle.info';
-const norm = (s) => String(s).toLowerCase().replace(/[’'‘`"“”]/g, '').replace(/&[a-z]+;/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+// norm lives in tools/norm.js — see that file for why quote ENTITIES are deleted rather than
+// spaced, and why the three former hand-synced copies are now one. It matters most HERE: `n` is
+// the lookup key the /verify Worker matches queries against, and the Worker's own normQ has no
+// entity rule, so an entity-bearing quote indexed as "i ve had" could never be found by a query
+// typed as "I've had".
+const { norm } = require('./norm');
 const axesOf = (s) => (Array.isArray(s.axes) && s.axes.length ? s.axes : ['recording']);
 
 const entries = [];
