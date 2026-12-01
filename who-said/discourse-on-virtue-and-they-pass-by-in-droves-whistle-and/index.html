@@ -46,6 +46,7 @@
             "name": "Quotle.info",
             "url": "https://quotle.info"
           },
+          "datePublished": "2026-12-01",
           "claimReviewed": "Diogenes of Sinope said: \"Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience\"",
           "itemReviewed": {
             "@type": "Claim",
@@ -66,6 +67,7 @@
           "@type": "WebPage",
           "@id": "https://quotle.info/who-said/discourse-on-virtue-and-they-pass-by-in-droves-whistle-and/",
           "name": "Who really said 'Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and youve got an audience'?",
+          "dateModified": "2026-12-01",
           "publisher": {
             "@type": "Organization",
             "name": "Quotle.info",
@@ -612,9 +614,9 @@
                 <button class="act-btn" id="shareBtn" type="button">Share</button>
                 <button class="act-btn" id="cardBtn" type="button" hidden>Make a fact-check card</button>
             </div>
-            <script type="application/json" id="quote-card-data">{"slug":"discourse-on-virtue-and-they-pass-by-in-droves-whistle-and","url":"https://quotle.info/who-said/discourse-on-virtue-and-they-pass-by-in-droves-whistle-and/","quote":"Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience","claim":"Diogenes of Sinope said: \"Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience\"","rating":3,"verdict":"Not confirmed","answer":"Not confirmed. The ancient account describes a serious talk ignored until Diogenes whistles, then rebukes the listeners. It supplies the story but not the modern phrase about dancing the shimmy; that exact translation was not verified.","credit":"— Diogenes of Sinope","comparison":"","citation":"Diogenes Laërtius, Lives of the Eminent Philosophers 6.27; modern popular rendering unpinned.","rights":"The modern English version is not tied to an inspected edition; no public-domain claim is made for it.","checked":"9 Nov 2026"}</script>
+            <script type="application/json" id="quote-card-data">{"slug":"discourse-on-virtue-and-they-pass-by-in-droves-whistle-and","url":"https://quotle.info/who-said/discourse-on-virtue-and-they-pass-by-in-droves-whistle-and/","quote":"Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience","claim":"Diogenes of Sinope said: \"Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience\"","rating":3,"verdict":"Not confirmed","answer":"Not confirmed. The ancient account describes a serious talk ignored until Diogenes whistles, then rebukes the listeners. It supplies the story but not the modern phrase about dancing the shimmy; that exact translation was not verified.","credit":"Unverified modern rendering of an anecdote about Diogenes of Sinope, recorded by Diogenes Laërtius; see source notes","comparison":"","citation":"Diogenes Laërtius, Lives of the Eminent Philosophers 6.27; modern popular rendering unpinned.","rights":"The modern English version is not tied to an inspected edition; no public-domain claim is made for it.","checked":"1 Dec 2026"}</script>
             <p class="answer-foot">
-                <span aria-hidden="true">🕓</span> Last verified 9 Nov 2026 · <a href="/how-we-verify/">how we verify</a> · <a href="#fix">spot an error?</a>
+                <span aria-hidden="true">🕓</span> Last verified 1 Dec 2026 · <a href="/how-we-verify/">how we verify</a> · <a href="#fix">spot an error?</a>
             </p>
         </article>
         <!-- ============ PUT IT ON A SLIDE ============ -->
@@ -623,7 +625,7 @@
             <div class="pkit-card pkit-card-attributed">
                 <div class="pkit-block">
                     <p class="pkit-lbl">Unconfirmed quote &amp; credit</p>
-                    <blockquote class="pkit-credit" id="kitCredit">&ldquo;Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience&rdquo; <span class="pkit-cite">— Diogenes of Sinope</span></blockquote>
+                    <blockquote class="pkit-credit" id="kitCredit">&ldquo;Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience&rdquo; <span class="pkit-cite">Unverified modern rendering of an anecdote about Diogenes of Sinope, recorded by Diogenes Laërtius; see source notes</span></blockquote>
                     <button class="kit-copy act-btn" data-target="kitCredit" type="button">Copy quote + credit</button>
                 </div>
                 <div class="pkit-block pkit-use pkit-tone-warn">
@@ -719,7 +721,7 @@
                 </div>
                 <div class="cite-block">
                     <div class="cite-lbl"><span>This verification page</span><button class="cite-copy" data-copy="citePage" type="button">Copy</button></div>
-                    <p class="cite-text" id="citePage">Quotle.info. &ldquo;Who really said &lsquo;Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience&rsquo;?&rdquo; Last verified 9 Nov 2026. <code>https://quotle.info/who-said/discourse-on-virtue-and-they-pass-by-in-droves-whistle-and/</code></p>
+                    <p class="cite-text" id="citePage">Quotle.info. &ldquo;Who really said &lsquo;Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience&rsquo;?&rdquo; Last verified 1 Dec 2026. <code>https://quotle.info/who-said/discourse-on-virtue-and-they-pass-by-in-droves-whistle-and/</code></p>
                 </div>
             </div>
         </section>
@@ -787,7 +789,7 @@
         // copy/share text must carry the full quote the credit's page number actually supports.
         // (Identical to the H1 for every record without presentation.verifiedQuote.)
         const quoteText = "Discourse on virtue and they pass by in droves, whistle and dance the shimmy, and you've got an audience";
-        const copyAttribution = "— Diogenes of Sinope";
+        const copyAttribution = "Unverified modern rendering of an anecdote about Diogenes of Sinope, recorded by Diogenes Laërtius; see source notes";
         function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),1800); }
         async function copy(text, label){ try { await navigator.clipboard.writeText(text); toast(label||'Copied'); } catch(e){ toast('Copy failed'); } }
         document.getElementById('copyBtn').addEventListener('click', () => copy('"'+quoteText+'" '+copyAttribution, 'Copied'));
