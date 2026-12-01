@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>(function(){try{var d=document.documentElement,ls=localStorage;var THEMES={light:1,dark:1,auto:1},SIZES={normal:1,large:1,xl:1,xxl:1};var u=new URL(location.href),q=u.searchParams,qth=q.get('qth'),qts=q.get('qts');if(qth||qts){if(THEMES[qth])ls.setItem('quotle-theme',qth);if(SIZES[qts])ls.setItem('quotle-text-size',qts);q.delete('qth');q.delete('qts');var qs=q.toString();history.replaceState(null,'',u.pathname+(qs?'?'+qs:'')+u.hash);}var t=ls.getItem('quotle-theme');if(t!=='light'&&t!=='dark'&&t!=='auto')t='auto';var dark=t==='dark'||(t==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);d.setAttribute('data-theme',dark?'dark':'light');var s=ls.getItem('quotle-text-size'),m={normal:'100%',large:'112.5%',xl:'125%',xxl:'140%'};if(m[s])d.style.fontSize=m[s];}catch(e){}})();</script>
     <title>Donald Knuth — provenance traced to source · Quotle.info</title>
-    <meta name="description" content="Donald Knuth: 2 quotes traced to a primary source where one exists, with attribution verified and misattributions untangled.">
+    <meta name="description" content="Donald Knuth: 4 quotes traced to a primary source where one exists, with attribution verified and misattributions untangled.">
     <link rel="canonical" href="https://quotle.info/authors/donald-knuth/">
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Donald Knuth — provenance traced to source">
@@ -29,6 +29,12 @@
         "subjectOf": [
           {
             "@type": "Quotation",
+            "@id": "https://quotle.info/who-said/an-algorithm-must-be-seen-to-be-believed/#quotation",
+            "text": "An algorithm must be seen to be believed",
+            "url": "https://quotle.info/who-said/an-algorithm-must-be-seen-to-be-believed/"
+          },
+          {
+            "@type": "Quotation",
             "@id": "https://quotle.info/who-said/beware-of-bugs-in-the-above-code-i-have-only-proved-it/#quotation",
             "text": "Beware of bugs in the above code; I have only proved it correct, not tried it",
             "url": "https://quotle.info/who-said/beware-of-bugs-in-the-above-code-i-have-only-proved-it/"
@@ -38,6 +44,12 @@
             "@id": "https://quotle.info/who-said/premature-optimization-is-the-root-of-all-evil/#quotation",
             "text": "Premature optimization is the root of all evil",
             "url": "https://quotle.info/who-said/premature-optimization-is-the-root-of-all-evil/"
+          },
+          {
+            "@type": "Quotation",
+            "@id": "https://quotle.info/who-said/random-numbers-should-not-be-generated-with-a-method-chosen/#quotation",
+            "text": "Random numbers should not be generated with a method chosen at random",
+            "url": "https://quotle.info/who-said/random-numbers-should-not-be-generated-with-a-method-chosen/"
           }
         ]
       }
@@ -320,8 +332,12 @@
         </header>
         <div class="author-bio">Donald Ervin Knuth (born 10 January 1938) is an American computer scientist and professor emeritus at Stanford University, best known for the multi-volume <em>The Art of Computer Programming</em> and for creating the <strong>TeX</strong> typesetting system. He received the ACM Turing Award in 1974 &mdash; the same year he published both texts in which this sentence appears. Knuth is a meticulous citer of sources, which makes the central irony here delicious: the one attribution he got wrong was his own.</div>
         <section aria-labelledby="q-h">
-            <div class="sec-head"><p class="kicker">Traced to source</p><h2 id="q-h">2 quotes we&rsquo;ve traced to Donald Knuth</h2></div>
+            <div class="sec-head"><p class="kicker">Traced to source</p><h2 id="q-h">4 quotes we&rsquo;ve traced to Donald Knuth</h2></div>
             <div class="q-grid">
+                <a class="q-card verified" href="/who-said/an-algorithm-must-be-seen-to-be-believed/">
+                    <p class="q-text">&ldquo;An algorithm must be seen to be believed&rdquo;</p>
+                    <span class="q-conf"><span class="dot" aria-hidden="true">✓</span>Verified</span>
+                </a>
                 <a class="q-card verified" href="/who-said/beware-of-bugs-in-the-above-code-i-have-only-proved-it/">
                     <p class="q-text">&ldquo;Beware of bugs in the above code; I have only proved it correct, not tried it&rdquo;</p>
                     <span class="q-conf"><span class="dot" aria-hidden="true">✓</span>Verified</span>
@@ -329,6 +345,10 @@
                 <a class="q-card verified" href="/who-said/premature-optimization-is-the-root-of-all-evil/">
                     <p class="q-text">&ldquo;Premature optimization is the root of all evil&rdquo;</p>
                     <span class="q-conf"><span class="dot" aria-hidden="true">✓</span>Verified</span>
+                </a>
+                <a class="q-card attributed" href="/who-said/random-numbers-should-not-be-generated-with-a-method-chosen/">
+                    <p class="q-text">&ldquo;Random numbers should not be generated with a method chosen at random&rdquo;</p>
+                    <span class="q-conf"><span class="dot" aria-hidden="true">≈</span>Attributed</span>
                 </a>
             </div>
         </section>
