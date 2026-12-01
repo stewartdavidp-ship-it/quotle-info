@@ -1,0 +1,2944 @@
+{
+  "harvest": "2026-11-30",
+  "mode": "harvest-only",
+  "previousQueued": 85,
+  "added": 100,
+  "queuedAfter": 185,
+  "publishedQuoteCount": 3000,
+  "quotePagesAdded": 0,
+  "authors": {
+    "Grace Hopper": 2,
+    "Donald Knuth": 1,
+    "Norbert Wiener": 2,
+    "Henri Poincaré": 3,
+    "David Hilbert": 2,
+    "George E. P. Box": 1,
+    "Maryam Mirzakhani": 1,
+    "Emmy Noether": 1,
+    "Srinivasa Ramanujan": 1,
+    "Benoît Mandelbrot": 1,
+    "Paul Erdős": 3,
+    "André Weil": 1,
+    "Kurt Gödel": 1,
+    "Georg Cantor": 1,
+    "Chien-Shiung Wu": 1,
+    "Vera Rubin": 1,
+    "John Archibald Wheeler": 1,
+    "George Pólya": 1,
+    "William Thomson": 1,
+    "James Clerk Maxwell": 2,
+    "Pierre-Simon Laplace": 2,
+    "Wolfgang Pauli": 2,
+    "Francis Crick": 1,
+    "Leslie Lamport": 1,
+    "William James": 3,
+    "Willa Cather": 6,
+    "Edith Wharton": 3,
+    "William Hazlitt": 6,
+    "William Morris": 2,
+    "Francis Bacon": 1,
+    "John Ruskin": 4,
+    "Elizabeth Gaskell": 3,
+    "Anthony Trollope": 3,
+    "Robert Louis Stevenson": 2,
+    "Mary Wollstonecraft": 2,
+    "Thomas Paine": 3,
+    "Jane Addams": 2,
+    "Ida B. Wells": 3,
+    "W. E. B. Du Bois": 3,
+    "Maria Montessori": 2,
+    "Simone Weil": 2,
+    "Hannah Arendt": 2,
+    "Mary Astell": 1,
+    "Harriet Martineau": 2,
+    "Frances Wright": 2,
+    "Charlotte Perkins Gilman": 2,
+    "Edmund Burke": 3,
+    "Alexis de Tocqueville": 3,
+    "Harriet Taylor Mill": 1
+  },
+  "categories": {
+    "genuine-famous": 97,
+    "disputed": 2,
+    "misattributed": 1
+  },
+  "rightsHints": {
+    "in-copyright": 28,
+    "uncertain": 11,
+    "public-domain": 61
+  },
+  "status": "Source-backed candidates await full ingestion research and independent audit; confidence and rights are preliminary harvest hints.",
+  "checks": {
+    "schema": "passed; 100complete candidates",
+    "exactAndNearDuplicates": "0 flags across 120scouted leads versus corpus wording/alternates and full historical backlog; combined semantic review",
+    "independentReview": "80 A/C leads reviewed by scout B; 40 B leads reviewed by scout A; source spotchecks and all saved receipts reviewed",
+    "selection": "100selected from120;20 weaker/longer leads left in scratch, notqueued",
+    "ranking": {
+      "process": "Existing Wikimedia2025-07 through2026-06 cached-demand ranking applied",
+      "newWithNoDemandSignal": 0,
+      "noSignalAuthors": [],
+      "manualReview": "Retained distinct source-backed leads from undercovered authors; no demand invented."
+    }
+  },
+  "reviewCorrections": [
+    {
+      "quote": "One accurate measurement is worth a thousand expert opinions.",
+      "resolution": "Removed unsupported trueOrigin; retained disputed lead."
+    },
+    {
+      "quote": "The mind has no sex but what habit and education give it",
+      "resolution": "Rights hint uncertain;1822composition does not establish earlypublication."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "/root/harvest_nov30_a",
+      "completedAt": "2026-12-01T04:21:38.041390+00:00",
+      "candidateCount": 40,
+      "evidenceCoverage": "40 distinct candidate quotes,40 evidence entries",
+      "duplicates": [],
+      "duplicateMethod": "Independent normalized exact, substantive containment and tokenJaccard>.58 across all historical queue and corpus displayQuote/schema.quotationText/schema.alternateName; additionally read same-author corpus entries and inspect semantic variants. No flagged duplicates.",
+      "sourceSpotchecks": [
+        {
+          "url": "https://en.wikiquote.org/wiki/George_Eliot",
+          "result": "Both letter quotations present with claimed dates but explicit specific-citation-needed markers. Candidate likelyConfidence attributed appropriately preserves uncertainty."
+        },
+        {
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "result": "Dream-of,dead-to-young,sitting-still text and dated pre1931 prose leads match."
+        },
+        {
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "result": "Wit/salt and fancied-exemption/prejudice source leads match."
+        },
+        {
+          "url": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+          "result": "Equality,parenting,credulity,reason text all present with claimed works/chapters."
+        },
+        {
+          "url": "https://en.wikiquote.org/wiki/William_Morris",
+          "result": "Luxury,beauty-necessity,reward-of-labour prose all present with named pre1931 work leads."
+        },
+        {
+          "url": "https://en.wikiquote.org/wiki/Hannah_More",
+          "result": "Conversation/silence passage and Essays on Various Subjects lead match; Cicero explicitly acknowledged."
+        }
+      ],
+      "findings": [
+        {
+          "severity": "advisory",
+          "indices": [
+            3,
+            4
+          ],
+          "finding": "Eliot letter composition dates alone do not establish exact source edition/publication. Specific-citation-needed source warrants original letter check and provisional rights rather than treating1857/1859as publication dates. No demonstrated rights contradiction; all other reviewed candidates identify English pre1931 prose."
+        },
+        {
+          "severity": "advisory",
+          "finding": "News from Nowhere serialized1890/book1891;1891in candidate is defensible book date, should not be asserted as first appearance if exact serial episode unexamined."
+        },
+        {
+          "severity": "advisory",
+          "finding": "Fictional dialogue/narrator observations are authored by named novelists; future ingestion should preserve character/context rather than present every sentence as personal-life advice."
+        }
+      ],
+      "weakestSixForReserve": [
+        {
+          "index": 3,
+          "quote": "If art does not enlarge men’s sympathies, it does nothing morally.",
+          "reason": "Wikiquote explicitly marks its1859 letter lead specific-citation-needed; uncertain until original letter located."
+        },
+        {
+          "index": 4,
+          "quote": "My own experience and development deepen everyday my conviction that our moral progress may be measured by the degree in which we sympathize with individual suffering and individual joy.",
+          "reason": "Wikiquote explicitly marks its1857 letter lead specific-citation-needed; long and lower-confidence than chapter-pinned prose."
+        },
+        {
+          "index": 17,
+          "quote": "That silence is one of the great arts of conversation is allowed by Cicero himself, who says, there is not only an art, but even an eloquence in it.",
+          "reason": "Real documented prose, but long nested citation to Cicero; weaker search hook and requires disentangling narrator/originator."
+        },
+        {
+          "index": 30,
+          "quote": "I have something more to do than to feel.",
+          "reason": "Deeply dependent on Lamb’s family-crisis context; weak standalone discovery value, though dated letter is a useful lead."
+        },
+        {
+          "index": 22,
+          "quote": "A little credulity helps one on through life very smoothly.",
+          "reason": "Correct sourced Cranford line, but generic lower-priority alongside stronger Gaskell entries."
+        },
+        {
+          "index": 28,
+          "quote": "Mankind was never so happily inspired as when it made a cathedral.",
+          "reason": "Correct literary source lead, but narrower architecture-specific appeal; reserve quality preference, not a factual failure."
+        }
+      ],
+      "status": "No blocking false quote,source contradiction or duplicate found; six reserve preferences and original-letter verification caveat saved."
+    },
+    {
+      "reviewer": "/root/harvest_nov30_b",
+      "completedAt": "2026-12-01T04:16:47.697605+00:00",
+      "scope": "Final independent review of40science/math groupA and40civic/philosophy groupC candidates and evidence; no own groupB self-review.",
+      "countsReviewed": {
+        "a": 40,
+        "c": 40
+      },
+      "checks": {
+        "allAvailableCandidatesRead": true,
+        "allAvailableEvidenceRead": true,
+        "corpusAndHistoricalBacklogExactNear": "0flags across all80final candidates; semantic manual assessment performed alongside normalized exact, containment,token and sequence checks.",
+        "sourceSpotChecks": [
+          "Grace Hopper Wikiquote sourced and Disputed sections",
+          "George E. P. Box Wikiquote sourced entries",
+          "Henri Poincaré Science and Hypothesis/Science and Method exact translations and dates",
+          "Ida B. Wells sourced entries",
+          "Jane Addams sourced entries",
+          "Maria Montessori sourced works",
+          "Hannah Arendt forgiveness secondary citation",
+          "W. E. B. Du Bois 1898/1909 source citations"
+        ]
+      },
+      "findings": [
+        {
+          "severity": "medium",
+          "group": "a",
+          "quoteStarts": "One accurate measurement",
+          "issue": "trueOrigin names Hopper although source explicitly labels the quotation unsourced.",
+          "action": "Omit trueOrigin for the unknown-origin disputed candidate; keep creditedTo and uncertainty.",
+          "status": "Resolved in latest groupA: trueOrigin omitted."
+        },
+        {
+          "severity": "medium",
+          "group": "c",
+          "quoteStarts": "The mind has no sex",
+          "issue": "An1822letter composition date is given, but the only cited publication in receipt is1996. Pre1931publication has not been demonstrated, so public-domain hint is premature.",
+          "action": "Use rightsEra uncertain unless an actual earlypublication is established.",
+          "status": "Reported to coordinator; no repo edits by reviewer."
+        }
+      ],
+      "advisorySelectionTrims": [
+        {
+          "group": "a",
+          "quoteStarts": "Would it not be better",
+          "reason": "Ellipsis fragment with limited standalone meaning; reserve first."
+        },
+        {
+          "group": "a",
+          "quoteStarts": "It seems a little paradoxical",
+          "reason": "Obscure technical configuration-space criticism needing substantial context; reserve first."
+        },
+        {
+          "group": "a",
+          "quoteStarts": "Science is a quest",
+          "reason": "Generic fragment; weaker audience draw than distinctive science/mathematics entries."
+        },
+        {
+          "group": "a",
+          "quoteStarts": "The 2nd law",
+          "reason": "Long passage; preferentially keep shorter distinct Maxwell lines."
+        },
+        {
+          "group": "a",
+          "quoteStarts": "Thinking doesn't",
+          "reason": "Prefer Lamport distributed-system quotation as more distinctive; also keeps cumulative same-page modern quotation shorter."
+        },
+        {
+          "group": "c",
+          "quoteStarts": "He who does not make friendship",
+          "reason": "Longer Astell passage; priority reserve compared with her compact equality/sovreignty lines."
+        }
+      ],
+      "rightsAssessment": "Translation-era hints appropriately conservative in sampledA; Hilbert/Cantor uncertain rather than assumingPDfromauthor age. Montessori1948/1949 translations and Weil twentieth-century English quotations appropriately in-copyright. DuBois1898/1909 entries correctlyPD-era.",
+      "result": "Acceptable harvest leads subject to the one remaining Wright rights-hint correction; no unsupported definitive verification verdicts identified. Full ingestion research/audit still required."
+    }
+  ],
+  "receipts": [
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "You manage things, you lead people.",
+        "creditedTo": "Grace Hopper",
+        "trueOrigin": "Grace Hopper",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote gives the leadership contrast in The Wit and Wisdom of Grace Hopper (1987).",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Grace_Hopper#Quotes",
+        "magnetAuthor": "Grace Hopper"
+      },
+      "evidence": [
+        {
+          "quote": "You manage things, you lead people.",
+          "url": "https://en.wikiquote.org/wiki/Grace_Hopper#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote gives the leadership contrast in The Wit and Wisdom of Grace Hopper (1987).",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962124+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "One accurate measurement is worth a thousand expert opinions.",
+        "creditedTo": "Grace Hopper",
+        "trueOrigin": "",
+        "category": "disputed",
+        "whyNotable": "Wikiquote labels this popular Hopper maxim unsourced: useful documented uncertainty target.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Grace_Hopper#Disputed",
+        "magnetAuthor": "Grace Hopper"
+      },
+      "evidence": [
+        {
+          "quote": "One accurate measurement is worth a thousand expert opinions.",
+          "url": "https://en.wikiquote.org/wiki/Grace_Hopper#Disputed",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote labels this popular Hopper maxim unsourced: useful documented uncertainty target. No originator established; not a verified Hopper quotation.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962165+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Beware of bugs in the above code; I have only proved it correct, not tried it.",
+        "creditedTo": "Donald Knuth",
+        "trueOrigin": "Donald Knuth",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote cites Knuth’s own Stanford page identifying a 1977 memo; iconic proof-versus-testing joke.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Donald_Knuth#Quotes",
+        "magnetAuthor": "Donald Knuth"
+      },
+      "evidence": [
+        {
+          "quote": "Beware of bugs in the above code; I have only proved it correct, not tried it.",
+          "url": "https://en.wikiquote.org/wiki/Donald_Knuth#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote cites Knuth’s own Stanford page identifying a 1977 memo; iconic proof-versus-testing joke.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962166+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "To live effectively is to live with adequate information.",
+        "creditedTo": "Norbert Wiener",
+        "trueOrigin": "Norbert Wiener",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies The Human Use of Human Beings,1950,pp17–18; compact cybernetics insight.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Norbert_Wiener#Quotes",
+        "magnetAuthor": "Norbert Wiener"
+      },
+      "evidence": [
+        {
+          "quote": "To live effectively is to live with adequate information.",
+          "url": "https://en.wikiquote.org/wiki/Norbert_Wiener#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies The Human Use of Human Beings,1950,pp17–18; compact cybernetics insight.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962168+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "There are no answers, only cross-references.",
+        "creditedTo": "Norbert Wiener",
+        "trueOrigin": "Norbert Wiener",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote labels Wiener’s Law of Libraries and cites a1990 biographical source,p337; earliest wording needs investigation.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Norbert_Wiener#Quotes",
+        "magnetAuthor": "Norbert Wiener"
+      },
+      "evidence": [
+        {
+          "quote": "There are no answers, only cross-references.",
+          "url": "https://en.wikiquote.org/wiki/Norbert_Wiener#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote labels Wiener’s Law of Libraries and cites a1990 biographical source,p337; earliest wording needs investigation.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962169+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Science is built up with facts, as a house is with stones. But a collection of facts is no more a science than a heap of stones is a house.",
+        "creditedTo": "Henri Poincaré",
+        "trueOrigin": "Henri Poincaré",
+        "category": "genuine-famous",
+        "whyNotable": "Science and Hypothesis,chIX,George Bruce Halsted1913 translation explicitly identified; enduring facts-versus-explanation distinction.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Henri_Poincar%C3%A9#Quotes",
+        "magnetAuthor": "Henri Poincaré"
+      },
+      "evidence": [
+        {
+          "quote": "Science is built up with facts, as a house is with stones. But a collection of facts is no more a science than a heap of stones is a house.",
+          "url": "https://en.wikiquote.org/wiki/Henri_Poincar%C3%A9#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Science and Hypothesis,chIX,George Bruce Halsted1913 translation explicitly identified; enduring facts-versus-explanation distinction.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962170+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "It is by logic that we prove, but by intuition that we discover.",
+        "creditedTo": "Henri Poincaré",
+        "trueOrigin": "Henri Poincaré",
+        "category": "genuine-famous",
+        "whyNotable": "Science and Method1908,Francis Maitland1914 translation,p129; canonical intuition-versus-proof contrast.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Henri_Poincar%C3%A9#Quotes",
+        "magnetAuthor": "Henri Poincaré"
+      },
+      "evidence": [
+        {
+          "quote": "It is by logic that we prove, but by intuition that we discover.",
+          "url": "https://en.wikiquote.org/wiki/Henri_Poincar%C3%A9#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Science and Method1908,Francis Maitland1914 translation,p129; canonical intuition-versus-proof contrast.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962171+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "I think I have already said somewhere that mathematics is the art of giving the same name to different things.",
+        "creditedTo": "Henri Poincaré",
+        "trueOrigin": "Henri Poincaré",
+        "category": "genuine-famous",
+        "whyNotable": "Science and Method1908,Maitland1914,p31; explains abstraction through a widely repeated mathematical aphorism.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Henri_Poincar%C3%A9#Quotes",
+        "magnetAuthor": "Henri Poincaré"
+      },
+      "evidence": [
+        {
+          "quote": "I think I have already said somewhere that mathematics is the art of giving the same name to different things.",
+          "url": "https://en.wikiquote.org/wiki/Henri_Poincar%C3%A9#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Science and Method1908,Maitland1914,p31; explains abstraction through a widely repeated mathematical aphorism.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962172+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "We must know — we will know!",
+        "creditedTo": "David Hilbert",
+        "trueOrigin": "David Hilbert",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote gives German original and English rendering of the1930 address; famous mathematical optimism.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/David_Hilbert#Quotes",
+        "magnetAuthor": "David Hilbert"
+      },
+      "evidence": [
+        {
+          "quote": "We must know — we will know!",
+          "url": "https://en.wikiquote.org/wiki/David_Hilbert#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote gives German original and English rendering of the1930 address; famous mathematical optimism.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962173+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "No one shall expel us from the paradise that Cantor has created.",
+        "creditedTo": "David Hilbert",
+        "trueOrigin": "David Hilbert",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Über das Unendliche1926 and German original; exact English translator must be established.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/David_Hilbert#Quotes",
+        "magnetAuthor": "David Hilbert"
+      },
+      "evidence": [
+        {
+          "quote": "No one shall expel us from the paradise that Cantor has created.",
+          "url": "https://en.wikiquote.org/wiki/David_Hilbert#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Über das Unendliche1926 and German original; exact English translator must be established.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962174+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "All models are wrong; some models are useful.",
+        "creditedTo": "George E. P. Box",
+        "trueOrigin": "George E. P. Box",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote cites Statistics for Experimenters,second edition2005,p440; high-demand modeling maxim.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/George_E._P._Box#Quotes",
+        "magnetAuthor": "George E. P. Box"
+      },
+      "evidence": [
+        {
+          "quote": "All models are wrong; some models are useful.",
+          "url": "https://en.wikiquote.org/wiki/George_E._P._Box#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote cites Statistics for Experimenters,second edition2005,p440; high-demand modeling maxim.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962175+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "The beauty of mathematics only shows itself to more patient followers.",
+        "creditedTo": "Maryam Mirzakhani",
+        "trueOrigin": "Maryam Mirzakhani",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote cites13August2014 Guardian interview; celebrated persistence-and-discovery line.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Maryam_Mirzakhani#Quotes",
+        "magnetAuthor": "Maryam Mirzakhani"
+      },
+      "evidence": [
+        {
+          "quote": "The beauty of mathematics only shows itself to more patient followers.",
+          "url": "https://en.wikiquote.org/wiki/Maryam_Mirzakhani#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote cites13August2014 Guardian interview; celebrated persistence-and-discovery line.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962175+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously.",
+        "creditedTo": "Emmy Noether",
+        "trueOrigin": "Emmy Noether",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies1931 Hasse letter in Auguste Dick1981,H.I.Blocher translation,p61; translation remains copyrighted.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Emmy_Noether#Quotes",
+        "magnetAuthor": "Emmy Noether"
+      },
+      "evidence": [
+        {
+          "quote": "My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously.",
+          "url": "https://en.wikiquote.org/wiki/Emmy_Noether#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies1931 Hasse letter in Auguste Dick1981,H.I.Blocher translation,p61; translation remains copyrighted.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962176+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Sir, an equation has no meaning for me unless it expresses a thought of GOD.",
+        "creditedTo": "Srinivasa Ramanujan",
+        "trueOrigin": "Srinivasa Ramanujan",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Ranganathan1967,p88 reporting a statement to a friend; important mathematics-and-belief attribution, not a pinned original document.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Srinivasa_Ramanujan#Quotes",
+        "magnetAuthor": "Srinivasa Ramanujan"
+      },
+      "evidence": [
+        {
+          "quote": "Sir, an equation has no meaning for me unless it expresses a thought of GOD.",
+          "url": "https://en.wikiquote.org/wiki/Srinivasa_Ramanujan#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Ranganathan1967,p88 reporting a statement to a friend; important mathematics-and-belief attribution, not a pinned original document.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:12:57.962177+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Being a language, mathematics may be used not only to inform but also, among other things, to seduce.",
+        "creditedTo": "Benoît Mandelbrot",
+        "trueOrigin": "Benoît Mandelbrot",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Fractals: Form,Chance and Dimension1977; memorable warning about mathematical persuasion.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Beno%C3%AEt_Mandelbrot#Quotes",
+        "magnetAuthor": "Benoît Mandelbrot"
+      },
+      "evidence": [
+        {
+          "quote": "Being a language, mathematics may be used not only to inform but also, among other things, to seduce.",
+          "url": "https://en.wikiquote.org/wiki/Beno%C3%AEt_Mandelbrot#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Fractals: Form,Chance and Dimension1977; memorable warning about mathematical persuasion.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049052+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Another roof, another proof.",
+        "creditedTo": "Paul Erdős",
+        "trueOrigin": "Paul Erdős",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies A Tribute to Paul Erdős1990,pix as his traveling motto.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Paul_Erd%C5%91s#Quotes",
+        "magnetAuthor": "Paul Erdős"
+      },
+      "evidence": [
+        {
+          "quote": "Another roof, another proof.",
+          "url": "https://en.wikiquote.org/wiki/Paul_Erd%C5%91s#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies A Tribute to Paul Erdős1990,pix as his traveling motto.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049102+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "God exists since mathematics is consistent, and the Devil exists since we cannot prove it.",
+        "creditedTo": "André Weil",
+        "trueOrigin": "André Weil",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Howard Eves,Mathematical Circles Adieu1977; provocative logic aphorism, recollection requires confirmation.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Andr%C3%A9_Weil#Quotes",
+        "magnetAuthor": "André Weil"
+      },
+      "evidence": [
+        {
+          "quote": "God exists since mathematics is consistent, and the Devil exists since we cannot prove it.",
+          "url": "https://en.wikiquote.org/wiki/Andr%C3%A9_Weil#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Howard Eves,Mathematical Circles Adieu1977; provocative logic aphorism, recollection requires confirmation.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049104+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Either mathematics is too big for the human mind, or the human mind is more than a machine.",
+        "creditedTo": "Kurt Gödel",
+        "trueOrigin": "Kurt Gödel",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Robert Goldblatt,Topoi1979,p13; influential incompleteness-and-mind dilemma.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Kurt_G%C3%B6del#Quotes",
+        "magnetAuthor": "Kurt Gödel"
+      },
+      "evidence": [
+        {
+          "quote": "Either mathematics is too big for the human mind, or the human mind is more than a machine.",
+          "url": "https://en.wikiquote.org/wiki/Kurt_G%C3%B6del#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Robert Goldblatt,Topoi1979,p13; influential incompleteness-and-mind dilemma.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049105+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "In mathematics the art of asking questions is more valuable than solving problems.",
+        "creditedTo": "Georg Cantor",
+        "trueOrigin": "Georg Cantor",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Latin original in1867 doctoral thesis; English translation provenance remains to pin.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Georg_Cantor#Quotes",
+        "magnetAuthor": "Georg Cantor"
+      },
+      "evidence": [
+        {
+          "quote": "In mathematics the art of asking questions is more valuable than solving problems.",
+          "url": "https://en.wikiquote.org/wiki/Georg_Cantor#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Latin original in1867 doctoral thesis; English translation provenance remains to pin.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049106+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "It is shameful that there are so few women in science.",
+        "creditedTo": "Chien-Shiung Wu",
+        "trueOrigin": "Chien-Shiung Wu",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Newsweek20May1963,Queen of Physics,p20; famous challenge to scientific exclusion.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Chien-Shiung_Wu#Quotes",
+        "magnetAuthor": "Chien-Shiung Wu"
+      },
+      "evidence": [
+        {
+          "quote": "It is shameful that there are so few women in science.",
+          "url": "https://en.wikiquote.org/wiki/Chien-Shiung_Wu#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Newsweek20May1963,Queen of Physics,p20; famous challenge to scientific exclusion.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049107+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Science progresses best when observations force us to alter our preconceptions.",
+        "creditedTo": "Vera Rubin",
+        "trueOrigin": "Vera Rubin",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies In Quest of the Universe2007,p583; signature observational-science principle.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Vera_Rubin#Quotes",
+        "magnetAuthor": "Vera Rubin"
+      },
+      "evidence": [
+        {
+          "quote": "Science progresses best when observations force us to alter our preconceptions.",
+          "url": "https://en.wikiquote.org/wiki/Vera_Rubin#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies In Quest of the Universe2007,p583; signature observational-science principle.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:13:35.049109+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "If numbers aren't beautiful, I don't know what is.",
+        "creditedTo": "Paul Erdős",
+        "trueOrigin": "Paul Erdős",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Schechter,My Brain Is Open1998,p14 as a frequent remark.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Paul_Erd%C5%91s#Quotes",
+        "magnetAuthor": "Paul Erdős"
+      },
+      "evidence": [
+        {
+          "quote": "If numbers aren't beautiful, I don't know what is.",
+          "url": "https://en.wikiquote.org/wiki/Paul_Erd%C5%91s#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Schechter,My Brain Is Open1998,p14 as a frequent remark.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678746+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "My brain is open!",
+        "creditedTo": "Paul Erdős",
+        "trueOrigin": "Paul Erdős",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Schechter,My Brain Is Open1998,p10 as his greeting to fellow mathematicians.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Paul_Erd%C5%91s#Quotes",
+        "magnetAuthor": "Paul Erdős"
+      },
+      "evidence": [
+        {
+          "quote": "My brain is open!",
+          "url": "https://en.wikiquote.org/wiki/Paul_Erd%C5%91s#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Schechter,My Brain Is Open1998,p10 as his greeting to fellow mathematicians.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678793+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Space tells matter how to move. Matter tells space how to curve.",
+        "creditedTo": "John Archibald Wheeler",
+        "trueOrigin": "Charles W. Misner, Kip S. Thorne and John Archibald Wheeler; exact individual priority unconfirmed",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Gravitation1973,p5; wording credited jointly to Misner,Thorne and Wheeler in earliest cited publication, individual priority needs care.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/John_Archibald_Wheeler#Quotes",
+        "magnetAuthor": "John Archibald Wheeler"
+      },
+      "evidence": [
+        {
+          "quote": "Space tells matter how to move. Matter tells space how to curve.",
+          "url": "https://en.wikiquote.org/wiki/John_Archibald_Wheeler#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Gravitation1973,p5; wording credited jointly to Misner,Thorne and Wheeler in earliest cited publication, individual priority needs care.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678794+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "The best of ideas is hurt by uncritical acceptance and thrives on critical examination.",
+        "creditedTo": "George Pólya",
+        "trueOrigin": "George Pólya",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies How to Solve It,expanded2004 edition,p100; classic critical-thinking maxim.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/George_P%C3%B3lya#Quotes",
+        "magnetAuthor": "George Pólya"
+      },
+      "evidence": [
+        {
+          "quote": "The best of ideas is hurt by uncritical acceptance and thrives on critical examination.",
+          "url": "https://en.wikiquote.org/wiki/George_P%C3%B3lya#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies How to Solve It,expanded2004 edition,p100; classic critical-thinking maxim.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678795+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Mathematics is the only true metaphysics.",
+        "creditedTo": "William Thomson",
+        "trueOrigin": "William Thomson",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote cites Silvanus Phillips Thompson,Life of William Thomson1910,vol2,p1124.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Thomson#Quotes",
+        "magnetAuthor": "William Thomson"
+      },
+      "evidence": [
+        {
+          "quote": "Mathematics is the only true metaphysics.",
+          "url": "https://en.wikiquote.org/wiki/William_Thomson#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote cites Silvanus Phillips Thompson,Life of William Thomson1910,vol2,p1124.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678797+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "In every branch of knowledge the progress is proportional to the amount of facts on which to build, and therefore to the facility of obtaining data.",
+        "creditedTo": "James Clerk Maxwell",
+        "trueOrigin": "James Clerk Maxwell",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies9November1851 letter to Lewis Campbell,Life of James Clerk Maxwell1882,p159.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/James_Clerk_Maxwell#Quotes",
+        "magnetAuthor": "James Clerk Maxwell"
+      },
+      "evidence": [
+        {
+          "quote": "In every branch of knowledge the progress is proportional to the amount of facts on which to build, and therefore to the facility of obtaining data.",
+          "url": "https://en.wikiquote.org/wiki/James_Clerk_Maxwell#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies9November1851 letter to Lewis Campbell,Life of James Clerk Maxwell1882,p159.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678800+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Mathematicians may flatter themselves that they possess new ideas which mere human language is yet unable to express.",
+        "creditedTo": "James Clerk Maxwell",
+        "trueOrigin": "James Clerk Maxwell",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies27March1873 Nature review of Thomson and Tait; famous challenge to explaining symbolic thought in words.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/James_Clerk_Maxwell#Quotes",
+        "magnetAuthor": "James Clerk Maxwell"
+      },
+      "evidence": [
+        {
+          "quote": "Mathematicians may flatter themselves that they possess new ideas which mere human language is yet unable to express.",
+          "url": "https://en.wikiquote.org/wiki/James_Clerk_Maxwell#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies27March1873 Nature review of Thomson and Tait; famous challenge to explaining symbolic thought in words.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678802+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "Read Euler, read Euler, he is the master of us all.",
+        "creditedTo": "Pierre-Simon Laplace",
+        "trueOrigin": "Pierre-Simon Laplace",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies Guglielmo Libri,Journal des Savants January1846,p51 reporting direct hearing; English translation needs identification.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Pierre-Simon_Laplace#Quotes",
+        "magnetAuthor": "Pierre-Simon Laplace"
+      },
+      "evidence": [
+        {
+          "quote": "Read Euler, read Euler, he is the master of us all.",
+          "url": "https://en.wikiquote.org/wiki/Pierre-Simon_Laplace#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies Guglielmo Libri,Journal des Savants January1846,p51 reporting direct hearing; English translation needs identification.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678803+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "I had no need of that hypothesis.",
+        "creditedTo": "Pierre-Simon Laplace",
+        "trueOrigin": "Pierre-Simon Laplace",
+        "category": "disputed",
+        "whyNotable": "Wikiquote places the Napoleon exchange in Disputed and cites Augustus De Morgan1872; historical anecdote needs careful provenance.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Pierre-Simon_Laplace#Disputed",
+        "magnetAuthor": "Pierre-Simon Laplace"
+      },
+      "evidence": [
+        {
+          "quote": "I had no need of that hypothesis.",
+          "url": "https://en.wikiquote.org/wiki/Pierre-Simon_Laplace#Disputed",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote places the Napoleon exchange in Disputed and cites Augustus De Morgan1872; historical anecdote needs careful provenance.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678804+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "This isn't right. This isn't even wrong.",
+        "creditedTo": "Wolfgang Pauli",
+        "trueOrigin": "Wolfgang Pauli",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote cites Prochnow1966,p350; iconic criticism separating unfalsifiable claims from simple mistakes.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Wolfgang_Pauli#Quotes",
+        "magnetAuthor": "Wolfgang Pauli"
+      },
+      "evidence": [
+        {
+          "quote": "This isn't right. This isn't even wrong.",
+          "url": "https://en.wikiquote.org/wiki/Wolfgang_Pauli#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote cites Prochnow1966,p350; iconic criticism separating unfalsifiable claims from simple mistakes.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678805+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "I don't mind your thinking slowly; I mind your publishing faster than you think.",
+        "creditedTo": "Wolfgang Pauli",
+        "trueOrigin": "Wolfgang Pauli",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote gives German and Mackay,The Harvest of a Quiet Eye1977,p117; caution about premature publication.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Wolfgang_Pauli#Quotes",
+        "magnetAuthor": "Wolfgang Pauli"
+      },
+      "evidence": [
+        {
+          "quote": "I don't mind your thinking slowly; I mind your publishing faster than you think.",
+          "url": "https://en.wikiquote.org/wiki/Wolfgang_Pauli#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote gives German and Mackay,The Harvest of a Quiet Eye1977,p117; caution about premature publication.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678805+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "If you want to understand function, study structure.",
+        "creditedTo": "Francis Crick",
+        "trueOrigin": "Francis Crick",
+        "category": "genuine-famous",
+        "whyNotable": "Wikiquote identifies What Mad Pursuit1988; Crick’s own account treats the exact circumstances cautiously.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Francis_Crick#Quotes",
+        "magnetAuthor": "Francis Crick"
+      },
+      "evidence": [
+        {
+          "quote": "If you want to understand function, study structure.",
+          "url": "https://en.wikiquote.org/wiki/Francis_Crick#Quotes",
+          "access": "Read through web tool; direct shell fetch403, not used as evidence",
+          "evidence": "Wikiquote identifies What Mad Pursuit1988; Crick’s own account treats the exact circumstances cautiously.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678808+00:00"
+        }
+      ]
+    },
+    {
+      "group": "a",
+      "candidate": {
+        "quote": "A distributed system is one in which the failure of a computer you didn't even know existed can render your own computer unusable.",
+        "creditedTo": "Leslie Lamport",
+        "trueOrigin": "Leslie Lamport",
+        "category": "genuine-famous",
+        "whyNotable": "Lamport’s own archived28May1987email supplies exact wording and date; foundational distributed-systems joke.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://lamport.azurewebsites.net/pubs/distributed-system.txt",
+        "magnetAuthor": "Leslie Lamport"
+      },
+      "evidence": [
+        {
+          "quote": "A distributed system is one in which the failure of a computer you didn't even know existed can render your own computer unusable.",
+          "url": "https://lamport.azurewebsites.net/pubs/distributed-system.txt",
+          "access": "Primary text read through web tool,complete34-line email.",
+          "evidence": "Lamport’s own archived28May1987email supplies exact wording and date; foundational distributed-systems joke.",
+          "agent": "/root/harvest_nov30_a",
+          "completedAt": "2026-12-01T04:14:46.678809+00:00"
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "My first act of free will shall be to believe in free will.",
+        "creditedTo": "William James",
+        "trueOrigin": "William James",
+        "category": "genuine-famous",
+        "whyNotable": "His memorable statement of choosing belief after his personal crisis.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_James",
+        "magnetAuthor": "William James",
+        "sourceWork": "Diary, 30 April 1870, published Letters (1920)"
+      },
+      "evidence": [
+        {
+          "quote": "My first act of free will shall be to believe in free will.",
+          "url": "https://en.wikiquote.org/wiki/William_James",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view0 lines161–172",
+            "turn660view0 lines665–667"
+          ],
+          "support": "Diary, 30 April 1870, published Letters (1920); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "All our scientific and philosophic ideals are altars to unknown gods.",
+        "creditedTo": "William James",
+        "trueOrigin": "William James",
+        "category": "genuine-famous",
+        "whyNotable": "A compact challenge to certainty in both science and philosophy.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_James",
+        "magnetAuthor": "William James",
+        "sourceWork": "The Dilemma of Determinism (1884)"
+      },
+      "evidence": [
+        {
+          "quote": "All our scientific and philosophic ideals are altars to unknown gods.",
+          "url": "https://en.wikiquote.org/wiki/William_James",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view0 lines161–172",
+            "turn660view0 lines665–667"
+          ],
+          "support": "The Dilemma of Determinism (1884); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The deadliest enemies of nations are not their foreign foes; they always dwell within their borders.",
+        "creditedTo": "William James",
+        "trueOrigin": "William James",
+        "category": "genuine-famous",
+        "whyNotable": "A pointed civic-warning line from his Shaw memorial speech.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_James",
+        "magnetAuthor": "William James",
+        "sourceWork": "Robert Gould Shaw oration (1897), collected Memories and Studies (1911)"
+      },
+      "evidence": [
+        {
+          "quote": "The deadliest enemies of nations are not their foreign foes; they always dwell within their borders.",
+          "url": "https://en.wikiquote.org/wiki/William_James",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view0 lines161–172",
+            "turn660view0 lines665–667"
+          ],
+          "support": "Robert Gould Shaw oration (1897), collected Memories and Studies (1911); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "It does not matter much whom we live with in this world, but it matters a great deal whom we dream of.",
+        "creditedTo": "Willa Cather",
+        "trueOrigin": "Willa Cather",
+        "category": "genuine-famous",
+        "whyNotable": "A distinctive contrast between ordinary company and imaginative attachment.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Willa_Cather",
+        "magnetAuthor": "Willa Cather",
+        "sourceWork": "Youth and the Bright Medusa, A Gold Slipper (1920)"
+      },
+      "evidence": [
+        {
+          "quote": "It does not matter much whom we live with in this world, but it matters a great deal whom we dream of.",
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view2 lines140–151",
+            "turn664view3 lines196–228"
+          ],
+          "support": "Youth and the Bright Medusa, A Gold Slipper (1920); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The dead might as well try to speak to the living as the old to the young.",
+        "creditedTo": "Willa Cather",
+        "trueOrigin": "Willa Cather",
+        "category": "genuine-famous",
+        "whyNotable": "Her sharp comparison captures the gulf between generations.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Willa_Cather",
+        "magnetAuthor": "Willa Cather",
+        "sourceWork": "One of Ours (1922), Book II, chapter6"
+      },
+      "evidence": [
+        {
+          "quote": "The dead might as well try to speak to the living as the old to the young.",
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view2 lines140–151",
+            "turn664view3 lines196–228"
+          ],
+          "support": "One of Ours (1922), Book II, chapter6; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "There’s nothing so dangerous as sitting still.",
+        "creditedTo": "Willa Cather",
+        "trueOrigin": "Willa Cather",
+        "category": "genuine-famous",
+        "whyNotable": "A recognizable warning against letting one’s life pass unused.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Willa_Cather",
+        "magnetAuthor": "Willa Cather",
+        "sourceWork": "The Bohemian Girl (1912)"
+      },
+      "evidence": [
+        {
+          "quote": "There’s nothing so dangerous as sitting still.",
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view2 lines140–151",
+            "turn664view3 lines196–228"
+          ],
+          "support": "The Bohemian Girl (1912); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "No insect hangs its nest on threads as frail as those which will sustain the weight of human vanity.",
+        "creditedTo": "Edith Wharton",
+        "trueOrigin": "Edith Wharton",
+        "category": "genuine-famous",
+        "whyNotable": "An unusually vivid image for the resilience of vanity.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Edith_Wharton",
+        "magnetAuthor": "Edith Wharton",
+        "sourceWork": "The House of Mirth (1905), chapterX"
+      },
+      "evidence": [
+        {
+          "quote": "No insect hangs its nest on threads as frail as those which will sustain the weight of human vanity.",
+          "url": "https://en.wikiquote.org/wiki/Edith_Wharton",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view3 lines162–186"
+          ],
+          "support": "The House of Mirth (1905), chapterX; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "True originality consists not in a new manner but in a new vision.",
+        "creditedTo": "Edith Wharton",
+        "trueOrigin": "Edith Wharton",
+        "category": "genuine-famous",
+        "whyNotable": "Her defining distinction between superficial novelty and artistic originality.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Edith_Wharton",
+        "magnetAuthor": "Edith Wharton",
+        "sourceWork": "The Writing of Fiction (1925), chapterI"
+      },
+      "evidence": [
+        {
+          "quote": "True originality consists not in a new manner but in a new vision.",
+          "url": "https://en.wikiquote.org/wiki/Edith_Wharton",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view3 lines162–186"
+          ],
+          "support": "The Writing of Fiction (1925), chapterI; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "When people ask for time, it’s always for time to say no.",
+        "creditedTo": "Edith Wharton",
+        "trueOrigin": "Edith Wharton",
+        "category": "genuine-famous",
+        "whyNotable": "A much-quoted observation about hesitation and refusal.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Edith_Wharton",
+        "magnetAuthor": "Edith Wharton",
+        "sourceWork": "The Children (1928), chapterXXV"
+      },
+      "evidence": [
+        {
+          "quote": "When people ask for time, it’s always for time to say no.",
+          "url": "https://en.wikiquote.org/wiki/Edith_Wharton",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view3 lines162–186"
+          ],
+          "support": "The Children (1928), chapterXXV; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "We do not see nature with our eyes, but with our understandings and our hearts.",
+        "creditedTo": "William Hazlitt",
+        "trueOrigin": "William Hazlitt",
+        "category": "genuine-famous",
+        "whyNotable": "A compact statement of how feeling and interpretation shape perception.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Hazlitt",
+        "magnetAuthor": "William Hazlitt",
+        "sourceWork": "Thoughts on Taste (1818)"
+      },
+      "evidence": [
+        {
+          "quote": "We do not see nature with our eyes, but with our understandings and our hearts.",
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view0 lines158–178",
+            "turn664view0 lines209–215,280–281"
+          ],
+          "support": "Thoughts on Taste (1818); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "You know more of a road by having travelled it than by all the conjectures and descriptions in the world.",
+        "creditedTo": "William Hazlitt",
+        "trueOrigin": "William Hazlitt",
+        "category": "genuine-famous",
+        "whyNotable": "His experiential-learning maxim has a specific essay source.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Hazlitt",
+        "magnetAuthor": "William Hazlitt",
+        "sourceWork": "On the Conduct of Life (1822)"
+      },
+      "evidence": [
+        {
+          "quote": "You know more of a road by having travelled it than by all the conjectures and descriptions in the world.",
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view0 lines158–178",
+            "turn664view0 lines209–215,280–281"
+          ],
+          "support": "On the Conduct of Life (1822); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The art of life is to know how to enjoy a little and to endure much.",
+        "creditedTo": "William Hazlitt",
+        "trueOrigin": "William Hazlitt",
+        "category": "genuine-famous",
+        "whyNotable": "A durable one-line philosophy of enjoyment and endurance.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Hazlitt",
+        "magnetAuthor": "William Hazlitt",
+        "sourceWork": "Common Places, No1 (1823)"
+      },
+      "evidence": [
+        {
+          "quote": "The art of life is to know how to enjoy a little and to endure much.",
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view0 lines158–178",
+            "turn664view0 lines209–215,280–281"
+          ],
+          "support": "Common Places, No1 (1823); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Man is a make-believe animal — he is never so truly himself as when he is acting a part.",
+        "creditedTo": "William Hazlitt",
+        "trueOrigin": "William Hazlitt",
+        "category": "genuine-famous",
+        "whyNotable": "A striking paradox about identity and performance.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Hazlitt",
+        "magnetAuthor": "William Hazlitt",
+        "sourceWork": "Notes of a Journey through France and Italy (1824), chapterXVI"
+      },
+      "evidence": [
+        {
+          "quote": "Man is a make-believe animal — he is never so truly himself as when he is acting a part.",
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view0 lines158–178",
+            "turn664view0 lines209–215,280–281"
+          ],
+          "support": "Notes of a Journey through France and Italy (1824), chapterXVI; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The greatest foe to art is luxury, art cannot live in its atmosphere.",
+        "creditedTo": "William Morris",
+        "trueOrigin": "William Morris",
+        "category": "genuine-famous",
+        "whyNotable": "A provocative Arts and Crafts argument against confusing art with luxury.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Morris",
+        "magnetAuthor": "William Morris",
+        "sourceWork": "The Beauty of Life (1880)"
+      },
+      "evidence": [
+        {
+          "quote": "The greatest foe to art is luxury, art cannot live in its atmosphere.",
+          "url": "https://en.wikiquote.org/wiki/William_Morris",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view2 lines184–188",
+            "turn664view2 lines216–217"
+          ],
+          "support": "The Beauty of Life (1880); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The monuments of wit survive the monuments of power.",
+        "creditedTo": "Francis Bacon",
+        "trueOrigin": "Francis Bacon",
+        "category": "genuine-famous",
+        "whyNotable": "A striking comparison between intellectual achievement and political power.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Francis_Bacon",
+        "magnetAuthor": "Francis Bacon",
+        "sourceWork": "Essex’s Device (1595)"
+      },
+      "evidence": [
+        {
+          "quote": "The monuments of wit survive the monuments of power.",
+          "url": "https://en.wikiquote.org/wiki/Francis_Bacon",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn660view2 lines191–192"
+          ],
+          "support": "Essex’s Device (1595); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "No small misery is caused by overworked and unhappy people, in the dark views which they necessarily take up themselves, and force upon others, of work itself.",
+        "creditedTo": "John Ruskin",
+        "trueOrigin": "John Ruskin",
+        "category": "genuine-famous",
+        "whyNotable": "An early argument linking overwork, unhappiness and the meaning of work.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/John_Ruskin",
+        "magnetAuthor": "John Ruskin",
+        "sourceWork": "Pre-Raphaelitism (1851), section1"
+      },
+      "evidence": [
+        {
+          "quote": "No small misery is caused by overworked and unhappy people, in the dark views which they necessarily take up themselves, and force upon others, of work itself.",
+          "url": "https://en.wikiquote.org/wiki/John_Ruskin",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view1 lines164–165",
+            "turn664view1 lines311–320,348–349"
+          ],
+          "support": "Pre-Raphaelitism (1851), section1; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Were all men equal to-night, some would get the start by rising an hour earlier to-morrow.",
+        "creditedTo": "Elizabeth Gaskell",
+        "trueOrigin": "Elizabeth Gaskell",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable challenge to simple assumptions about equality.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+        "magnetAuthor": "Elizabeth Gaskell",
+        "sourceWork": "Mary Barton (1848), chapter37"
+      },
+      "evidence": [
+        {
+          "quote": "Were all men equal to-night, some would get the start by rising an hour earlier to-morrow.",
+          "url": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view0 lines130–163"
+          ],
+          "support": "Mary Barton (1848), chapter37; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "A wise parent humours the desire for independent action, so as to become the friend and adviser when his absolute rule shall cease.",
+        "creditedTo": "Elizabeth Gaskell",
+        "trueOrigin": "Elizabeth Gaskell",
+        "category": "genuine-famous",
+        "whyNotable": "A sourceable parenting maxim about independence and changing relationships.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+        "magnetAuthor": "Elizabeth Gaskell",
+        "sourceWork": "North and South (1854–1855), chapter15"
+      },
+      "evidence": [
+        {
+          "quote": "A wise parent humours the desire for independent action, so as to become the friend and adviser when his absolute rule shall cease.",
+          "url": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view0 lines130–163"
+          ],
+          "support": "North and South (1854–1855), chapter15; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "I’ll not listen to reason…Reason always means what someone else has got to say.",
+        "creditedTo": "Elizabeth Gaskell",
+        "trueOrigin": "Elizabeth Gaskell",
+        "category": "genuine-famous",
+        "whyNotable": "A comic reversal of appeals to reason.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+        "magnetAuthor": "Elizabeth Gaskell",
+        "sourceWork": "Cranford (1851–1853), chapter14"
+      },
+      "evidence": [
+        {
+          "quote": "I’ll not listen to reason…Reason always means what someone else has got to say.",
+          "url": "https://en.wikiquote.org/wiki/Elizabeth_Gaskell",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view0 lines130–163"
+          ],
+          "support": "Cranford (1851–1853), chapter14; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Those who have courage to love should have courage to suffer.",
+        "creditedTo": "Anthony Trollope",
+        "trueOrigin": "Anthony Trollope",
+        "category": "genuine-famous",
+        "whyNotable": "A compact literary connection between love, courage and suffering.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Anthony_Trollope",
+        "magnetAuthor": "Anthony Trollope",
+        "sourceWork": "The Bertrams (1859), chapter5"
+      },
+      "evidence": [
+        {
+          "quote": "Those who have courage to love should have courage to suffer.",
+          "url": "https://en.wikiquote.org/wiki/Anthony_Trollope",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view1 lines146–159"
+          ],
+          "support": "The Bertrams (1859), chapter5; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "No man thinks there is much ado about nothing when the ado is about himself.",
+        "creditedTo": "Anthony Trollope",
+        "trueOrigin": "Anthony Trollope",
+        "category": "genuine-famous",
+        "whyNotable": "His Shakespearean allusion becomes a sharp observation about self-importance.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Anthony_Trollope",
+        "magnetAuthor": "Anthony Trollope",
+        "sourceWork": "The Bertrams (1859), chapter27"
+      },
+      "evidence": [
+        {
+          "quote": "No man thinks there is much ado about nothing when the ado is about himself.",
+          "url": "https://en.wikiquote.org/wiki/Anthony_Trollope",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view1 lines146–159"
+          ],
+          "support": "The Bertrams (1859), chapter27; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Men who can succeed in deceiving no one else will succeed at last in deceiving themselves.",
+        "creditedTo": "Anthony Trollope",
+        "trueOrigin": "Anthony Trollope",
+        "category": "genuine-famous",
+        "whyNotable": "A distinctive maxim about the persistence of self-deception.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Anthony_Trollope",
+        "magnetAuthor": "Anthony Trollope",
+        "sourceWork": "Miss Mackenzie (1865), chapter13"
+      },
+      "evidence": [
+        {
+          "quote": "Men who can succeed in deceiving no one else will succeed at last in deceiving themselves.",
+          "url": "https://en.wikiquote.org/wiki/Anthony_Trollope",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view1 lines146–159"
+          ],
+          "support": "Miss Mackenzie (1865), chapter13; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Every man is his own doctor of divinity, in the last resort.",
+        "creditedTo": "Robert Louis Stevenson",
+        "trueOrigin": "Robert Louis Stevenson",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable declaration of individual responsibility in belief.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Robert_Louis_Stevenson",
+        "magnetAuthor": "Robert Louis Stevenson",
+        "sourceWork": "An Inland Voyage (1878)"
+      },
+      "evidence": [
+        {
+          "quote": "Every man is his own doctor of divinity, in the last resort.",
+          "url": "https://en.wikiquote.org/wiki/Robert_Louis_Stevenson",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view2 lines162–168"
+          ],
+          "support": "An Inland Voyage (1878); sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Quiet minds cannot be perplexed or frightened but go on in fortune or misfortune at their own private pace, like a clock during a thunderstorm.",
+        "creditedTo": "Robert Louis Stevenson",
+        "trueOrigin": "Robert Louis Stevenson",
+        "category": "genuine-famous",
+        "whyNotable": "A vivid clock-and-thunderstorm metaphor for equanimity.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Robert_Louis_Stevenson",
+        "magnetAuthor": "Robert Louis Stevenson",
+        "sourceWork": "An Inland Voyage (1878), La Fère of Cursed Memory"
+      },
+      "evidence": [
+        {
+          "quote": "Quiet minds cannot be perplexed or frightened but go on in fortune or misfortune at their own private pace, like a clock during a thunderstorm.",
+          "url": "https://en.wikiquote.org/wiki/Robert_Louis_Stevenson",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn669view2 lines162–168"
+          ],
+          "support": "An Inland Voyage (1878), La Fère of Cursed Memory; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "In painting as in eloquence, the greater your strength, the quieter your manner.",
+        "creditedTo": "John Ruskin",
+        "trueOrigin": "John Ruskin",
+        "category": "genuine-famous",
+        "whyNotable": "A widely portable statement about restraint as the expression of strength.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/John_Ruskin",
+        "magnetAuthor": "John Ruskin",
+        "sourceWork": "Modern Painters volumeV (1860), partVIII chapterIII"
+      },
+      "evidence": [
+        {
+          "quote": "In painting as in eloquence, the greater your strength, the quieter your manner.",
+          "url": "https://en.wikiquote.org/wiki/John_Ruskin",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view1 lines164–165",
+            "turn664view1 lines311–320,348–349"
+          ],
+          "support": "Modern Painters volumeV (1860), partVIII chapterIII; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "All true opinions are living, and show their life by being capable of nourishment; therefore of change.",
+        "creditedTo": "John Ruskin",
+        "trueOrigin": "John Ruskin",
+        "category": "genuine-famous",
+        "whyNotable": "An organic metaphor for the necessity of revising beliefs.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/John_Ruskin",
+        "magnetAuthor": "John Ruskin",
+        "sourceWork": "Modern Painters volumeV (1860), Preface"
+      },
+      "evidence": [
+        {
+          "quote": "All true opinions are living, and show their life by being capable of nourishment; therefore of change.",
+          "url": "https://en.wikiquote.org/wiki/John_Ruskin",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view1 lines164–165",
+            "turn664view1 lines311–320,348–349"
+          ],
+          "support": "Modern Painters volumeV (1860), Preface; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The rich have no right to the property of the poor.",
+        "creditedTo": "John Ruskin",
+        "trueOrigin": "John Ruskin",
+        "category": "genuine-famous",
+        "whyNotable": "A deliberate reversal of the familiar claim about property and the poor.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/John_Ruskin",
+        "magnetAuthor": "John Ruskin",
+        "sourceWork": "Unto This Last (1860), EssayIII section54"
+      },
+      "evidence": [
+        {
+          "quote": "The rich have no right to the property of the poor.",
+          "url": "https://en.wikiquote.org/wiki/John_Ruskin",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view1 lines164–165",
+            "turn664view1 lines311–320,348–349"
+          ],
+          "support": "Unto This Last (1860), EssayIII section54; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Wit is the salt of conversation, not the food.",
+        "creditedTo": "William Hazlitt",
+        "trueOrigin": "William Hazlitt",
+        "category": "genuine-famous",
+        "whyNotable": "An enduring distinction between wit and substantive conversation.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Hazlitt",
+        "magnetAuthor": "William Hazlitt",
+        "sourceWork": "Lectures on the English Comic Writers (1819), On Wit and Humour"
+      },
+      "evidence": [
+        {
+          "quote": "Wit is the salt of conversation, not the food.",
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view0 lines158–178",
+            "turn664view0 lines209–215,280–281"
+          ],
+          "support": "Lectures on the English Comic Writers (1819), On Wit and Humour; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "There is, however, no prejudice so strong as that which arises from a fancied exemption from all prejudice.",
+        "creditedTo": "William Hazlitt",
+        "trueOrigin": "William Hazlitt",
+        "category": "genuine-famous",
+        "whyNotable": "A particularly useful warning about believing oneself free of bias.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Hazlitt",
+        "magnetAuthor": "William Hazlitt",
+        "sourceWork": "The Round Table (1815–1817), On the Tendency of Sects"
+      },
+      "evidence": [
+        {
+          "quote": "There is, however, no prejudice so strong as that which arises from a fancied exemption from all prejudice.",
+          "url": "https://en.wikiquote.org/wiki/William_Hazlitt",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view0 lines158–178",
+            "turn664view0 lines209–215,280–281"
+          ],
+          "support": "The Round Table (1815–1817), On the Tendency of Sects; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "The reward of labour is life.",
+        "creditedTo": "William Morris",
+        "trueOrigin": "William Morris",
+        "category": "genuine-famous",
+        "whyNotable": "A concise expression of his alternative view of work and reward.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/William_Morris",
+        "magnetAuthor": "William Morris",
+        "sourceWork": "News from Nowhere (1891), chapter15"
+      },
+      "evidence": [
+        {
+          "quote": "The reward of labour is life.",
+          "url": "https://en.wikiquote.org/wiki/William_Morris",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn659view2 lines184–188",
+            "turn664view2 lines216–217"
+          ],
+          "support": "News from Nowhere (1891), chapter15; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "Every artist makes himself born. It is very much harder than the other time, and longer.",
+        "creditedTo": "Willa Cather",
+        "trueOrigin": "Willa Cather",
+        "category": "genuine-famous",
+        "whyNotable": "An arresting account of artistic development as a second birth.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Willa_Cather",
+        "magnetAuthor": "Willa Cather",
+        "sourceWork": "The Song of the Lark (1915), PartII chapter3"
+      },
+      "evidence": [
+        {
+          "quote": "Every artist makes himself born. It is very much harder than the other time, and longer.",
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view2 lines140–151",
+            "turn664view3 lines196–228"
+          ],
+          "support": "The Song of the Lark (1915), PartII chapter3; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "I like trees because they seem more resigned to the way they have to live than other things do.",
+        "creditedTo": "Willa Cather",
+        "trueOrigin": "Willa Cather",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable nature observation with a clear novel citation.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Willa_Cather",
+        "magnetAuthor": "Willa Cather",
+        "sourceWork": "O Pioneers! (1913), PartII chapter8"
+      },
+      "evidence": [
+        {
+          "quote": "I like trees because they seem more resigned to the way they have to live than other things do.",
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view2 lines140–151",
+            "turn664view3 lines196–228"
+          ],
+          "support": "O Pioneers! (1913), PartII chapter8; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "b",
+      "candidate": {
+        "quote": "There are some things you learn best in calm, and some in storm.",
+        "creditedTo": "Willa Cather",
+        "trueOrigin": "Willa Cather",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable line distinguishing preparation from learning through performance.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Willa_Cather",
+        "magnetAuthor": "Willa Cather",
+        "sourceWork": "The Song of the Lark (1915), PartVI chapter7"
+      },
+      "evidence": [
+        {
+          "quote": "There are some things you learn best in calm, and some in storm.",
+          "url": "https://en.wikiquote.org/wiki/Willa_Cather",
+          "access": "Fetched and read via web open; content available",
+          "toolReceipts": [
+            "turn658view2 lines140–151",
+            "turn664view3 lines196–228"
+          ],
+          "support": "The Song of the Lark (1915), PartVI chapter7; sourced Wikiquote entry reproduces this wording and supplies that work/chapter lead.",
+          "limitation": "Harvest lead only: full primary-text attribution, exact wording and rights verification still required during ingestion.",
+          "rightsBasis": "Pre-1931 English prose/work; preliminary US-public-domain hint, not final rights clearance."
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Virtue can only flourish amongst equals.",
+        "creditedTo": "Mary Wollstonecraft",
+        "trueOrigin": "Mary Wollstonecraft",
+        "category": "genuine-famous",
+        "whyNotable": "An economical statement connecting equality and moral character, useful for the equality theme.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Mary_Wollstonecraft",
+        "magnetAuthor": "Mary Wollstonecraft"
+      },
+      "evidence": [
+        {
+          "quote": "Virtue can only flourish amongst equals.",
+          "url": "https://en.wikiquote.org/wiki/Mary_Wollstonecraft",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "A Vindication of the Rights of Men (1790)",
+          "support": "Selected wording found in sourced entry; A Vindication of the Rights of Men (1790)",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "b0b9e75d1bf11b217c2371b0989a4aefed810ebec89ebd952794fb90d52068f1"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "It is justice, not charity, that is wanting in the world.",
+        "creditedTo": "Mary Wollstonecraft",
+        "trueOrigin": "Mary Wollstonecraft",
+        "category": "genuine-famous",
+        "whyNotable": "A widely reusable distinction between justice and charity with a named eighteenth-century source.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Mary_Wollstonecraft",
+        "magnetAuthor": "Mary Wollstonecraft"
+      },
+      "evidence": [
+        {
+          "quote": "It is justice, not charity, that is wanting in the world.",
+          "url": "https://en.wikiquote.org/wiki/Mary_Wollstonecraft",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "A Vindication of the Rights of Woman (1792), chapter 4/9 in Wikiquote",
+          "support": "Selected wording found in sourced entry; A Vindication of the Rights of Woman (1792), chapter 4/9 in Wikiquote",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "b0b9e75d1bf11b217c2371b0989a4aefed810ebec89ebd952794fb90d52068f1"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "He who dares not offend cannot be honest.",
+        "creditedTo": "Thomas Paine",
+        "trueOrigin": "Thomas Paine",
+        "category": "genuine-famous",
+        "whyNotable": "A compact honesty aphorism with a dated newspaper source.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Thomas_Paine",
+        "magnetAuthor": "Thomas Paine"
+      },
+      "evidence": [
+        {
+          "quote": "He who dares not offend cannot be honest.",
+          "url": "https://en.wikiquote.org/wiki/Thomas_Paine",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "The Forester’s Letters, Letter III: To Cato, Pennsylvania Journal (24 April 1776)",
+          "support": "Selected wording found in sourced entry; The Forester’s Letters, Letter III: To Cato, Pennsylvania Journal (24 April 1776)",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "7059e3054e1567e963802243264087bf0732374b81fc41bcff82cc4e1d7f5849"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Where knowledge is a duty, ignorance is a crime.",
+        "creditedTo": "Thomas Paine",
+        "trueOrigin": "Thomas Paine",
+        "category": "genuine-famous",
+        "whyNotable": "A sharp knowledge-and-responsibility line with a named pamphlet source.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Thomas_Paine",
+        "magnetAuthor": "Thomas Paine"
+      },
+      "evidence": [
+        {
+          "quote": "Where knowledge is a duty, ignorance is a crime.",
+          "url": "https://en.wikiquote.org/wiki/Thomas_Paine",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Public Good (Philadelphia: John Dunlap, 1780)",
+          "support": "Selected wording found in sourced entry; Public Good (Philadelphia: John Dunlap, 1780)",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "7059e3054e1567e963802243264087bf0732374b81fc41bcff82cc4e1d7f5849"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "We live to improve, or we live in vain",
+        "creditedTo": "Thomas Paine",
+        "trueOrigin": "Thomas Paine",
+        "category": "genuine-famous",
+        "whyNotable": "A short improvement maxim that can anchor a source-backed Paine page.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Thomas_Paine",
+        "magnetAuthor": "Thomas Paine"
+      },
+      "evidence": [
+        {
+          "quote": "We live to improve, or we live in vain",
+          "url": "https://en.wikiquote.org/wiki/Thomas_Paine",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Address and Declaration at a Select Meeting of the Friends of Universal Peace and Liberty (20 August 1791), page 5",
+          "support": "Selected wording found in sourced entry; Address and Declaration at a Select Meeting of the Friends of Universal Peace and Liberty (20 August 1791), page 5",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "7059e3054e1567e963802243264087bf0732374b81fc41bcff82cc4e1d7f5849"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The cure for the ills of Democracy is more Democracy.",
+        "creditedTo": "Jane Addams",
+        "trueOrigin": "Jane Addams",
+        "category": "genuine-famous",
+        "whyNotable": "A democratic-reform maxim that links a Nobel peace laureate with her social-ethics work.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Jane_Addams",
+        "magnetAuthor": "Jane Addams"
+      },
+      "evidence": [
+        {
+          "quote": "The cure for the ills of Democracy is more Democracy.",
+          "url": "https://en.wikiquote.org/wiki/Jane_Addams",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Democracy and Social Ethics (1902), chapter 1",
+          "support": "Selected wording found in sourced entry; Democracy and Social Ethics (1902), chapter 1",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "c7583effb45389cb37cfdf8e798d652f75a3f50034f857071cca25942ba855a7"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Civilization is a method of living, an attitude of equal respect for all men.",
+        "creditedTo": "Jane Addams",
+        "trueOrigin": "Jane Addams",
+        "category": "genuine-famous",
+        "whyNotable": "A frequently reproduced civic ideal whose late speech and later quotation-book trail need full ingestion checking.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Jane_Addams",
+        "magnetAuthor": "Jane Addams"
+      },
+      "evidence": [
+        {
+          "quote": "Civilization is a method of living, an attitude of equal respect for all men.",
+          "url": "https://en.wikiquote.org/wiki/Jane_Addams",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Speech, Honolulu (1933), cited in Encarta Book of Quotations (2000), page 6; Chicago Public Library inscription",
+          "support": "Selected wording found in sourced entry; Speech, Honolulu (1933), cited in Encarta Book of Quotations (2000), page 6; Chicago Public Library inscription",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "c7583effb45389cb37cfdf8e798d652f75a3f50034f857071cca25942ba855a7"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The people must know before they can act, and there is no educator to compare with the press.",
+        "creditedTo": "Ida B. Wells",
+        "trueOrigin": "Ida B. Wells",
+        "category": "genuine-famous",
+        "whyNotable": "A clear journalism-and-action line from Wells’s anti-lynching writing.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Ida_B._Wells",
+        "magnetAuthor": "Ida B. Wells"
+      },
+      "evidence": [
+        {
+          "quote": "The people must know before they can act, and there is no educator to compare with the press.",
+          "url": "https://en.wikiquote.org/wiki/Ida_B._Wells",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Southern Horrors and Other Writings (1892), sourced entry",
+          "support": "Selected wording found in sourced entry; Southern Horrors and Other Writings (1892), sourced entry",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "77053039182afd20a15c2f9b948a335bc90e1924071e8e598224fc12c182283e"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Tell the world the facts.",
+        "creditedTo": "Ida B. Wells",
+        "trueOrigin": "Ida B. Wells",
+        "category": "genuine-famous",
+        "whyNotable": "A concise statement of Wells’s evidence-led public mission, quoted as her answer to supporters.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Ida_B._Wells",
+        "magnetAuthor": "Ida B. Wells"
+      },
+      "evidence": [
+        {
+          "quote": "Tell the world the facts.",
+          "url": "https://en.wikiquote.org/wiki/Ida_B._Wells",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "The Red Record (1895), preface",
+          "support": "Selected wording found in sourced entry; The Red Record (1895), preface",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "77053039182afd20a15c2f9b948a335bc90e1924071e8e598224fc12c182283e"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "If labor is withdrawn capital will not remain.",
+        "creditedTo": "Ida B. Wells",
+        "trueOrigin": "Ida B. Wells",
+        "category": "genuine-famous",
+        "whyNotable": "A short labor-power argument that broadens coverage of Wells beyond the familiar truth aphorisms.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Ida_B._Wells",
+        "magnetAuthor": "Ida B. Wells"
+      },
+      "evidence": [
+        {
+          "quote": "If labor is withdrawn capital will not remain.",
+          "url": "https://en.wikiquote.org/wiki/Ida_B._Wells",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Southern Horrors and Other Writings (1892), sourced entry",
+          "support": "Selected wording found in sourced entry; Southern Horrors and Other Writings (1892), sourced entry",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "77053039182afd20a15c2f9b948a335bc90e1924071e8e598224fc12c182283e"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "There is but one coward on earth, and that is the coward that dare not know.",
+        "creditedTo": "W. E. B. Du Bois",
+        "trueOrigin": "W. E. B. Du Bois",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable intellectual-courage maxim with an early scholarly source.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/W._E._B._Du_Bois",
+        "magnetAuthor": "W. E. B. Du Bois"
+      },
+      "evidence": [
+        {
+          "quote": "There is but one coward on earth, and that is the coward that dare not know.",
+          "url": "https://en.wikiquote.org/wiki/W._E._B._Du_Bois",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "The Study of the Negro Problems (1898), paragraph 51",
+          "support": "Selected wording found in sourced entry; The Study of the Negro Problems (1898), paragraph 51",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "12757b10d77dcdb7bec7bdfff5ba3ab792b0f14ed63b2056af15e261303034cd"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The problem of the twentieth century is the problem of the color line.",
+        "creditedTo": "W. E. B. Du Bois",
+        "trueOrigin": "W. E. B. Du Bois",
+        "category": "genuine-famous",
+        "whyNotable": "A defining line in modern social thought, with a documented speech-to-book history.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/W._E._B._Du_Bois",
+        "magnetAuthor": "W. E. B. Du Bois"
+      },
+      "evidence": [
+        {
+          "quote": "The problem of the twentieth century is the problem of the color line.",
+          "url": "https://en.wikiquote.org/wiki/W._E._B._Du_Bois",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "To the Nations of the World (1900); The Souls of Black Folk (1903), chapter II",
+          "support": "Selected wording found in sourced entry; To the Nations of the World (1900); The Souls of Black Folk (1903), chapter II",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "12757b10d77dcdb7bec7bdfff5ba3ab792b0f14ed63b2056af15e261303034cd"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The cost of liberty is less than the price of repression.",
+        "creditedTo": "W. E. B. Du Bois",
+        "trueOrigin": "W. E. B. Du Bois",
+        "category": "genuine-famous",
+        "whyNotable": "A compact liberty maxim tied to a named biographical chapter.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/W._E._B._Du_Bois",
+        "magnetAuthor": "W. E. B. Du Bois"
+      },
+      "evidence": [
+        {
+          "quote": "The cost of liberty is less than the price of repression.",
+          "url": "https://en.wikiquote.org/wiki/W._E._B._Du_Bois",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "John Brown: A Biography (1909), The Legacy of John Brown",
+          "support": "Selected wording found in sourced entry; John Brown: A Biography (1909), The Legacy of John Brown",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "12757b10d77dcdb7bec7bdfff5ba3ab792b0f14ed63b2056af15e261303034cd"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Never help a child with a task at which he feels he can succeed.",
+        "creditedTo": "Maria Montessori",
+        "trueOrigin": "Maria Montessori",
+        "category": "genuine-famous",
+        "whyNotable": "A widely circulated teaching maxim whose original Montessori source is not identified by the cited anthology.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Maria_Montessori",
+        "magnetAuthor": "Maria Montessori"
+      },
+      "evidence": [
+        {
+          "quote": "Never help a child with a task at which he feels he can succeed.",
+          "url": "https://en.wikiquote.org/wiki/Maria_Montessori",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Attributed in Words of Wisdom (1990), edited by William Safire and Leonard Safir, page 58",
+          "support": "Selected wording found in sourced entry; Attributed in Words of Wisdom (1990), edited by William Safire and Leonard Safir, page 58",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "54b51632babe85221f5ee1528f1ba925f999ef4a3b45d8f6da083bc2bf1b7af7"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The children are now working as if I did not exist.",
+        "creditedTo": "Maria Montessori",
+        "trueOrigin": "Maria Montessori",
+        "category": "genuine-famous",
+        "whyNotable": "A distinctive test of successful teaching, documented within Montessori’s discussion of teacher preparation.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Maria_Montessori",
+        "magnetAuthor": "Maria Montessori"
+      },
+      "evidence": [
+        {
+          "quote": "The children are now working as if I did not exist.",
+          "url": "https://en.wikiquote.org/wiki/Maria_Montessori",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "The Absorbent Mind (1949), chapter 27, page 283; the short direct quotation within the longer teacher-success passage",
+          "support": "Selected wording found in sourced entry; The Absorbent Mind (1949), chapter 27, page 283; the short direct quotation within the longer teacher-success passage",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "54b51632babe85221f5ee1528f1ba925f999ef4a3b45d8f6da083bc2bf1b7af7"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Love is not consolation, it is light.",
+        "creditedTo": "Simone Weil",
+        "trueOrigin": "Simone Weil",
+        "category": "genuine-famous",
+        "whyNotable": "A compact love-and-truth maxim whose published secondary citation needs original-text checking.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Simone_Weil",
+        "magnetAuthor": "Simone Weil"
+      },
+      "evidence": [
+        {
+          "quote": "Love is not consolation, it is light.",
+          "url": "https://en.wikiquote.org/wiki/Simone_Weil",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "As quoted in Simone Weil (1954) by Eric Walter Frederick Tomlin, page 47",
+          "support": "Selected wording found in sourced entry; As quoted in Simone Weil (1954) by Eric Walter Frederick Tomlin, page 47",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "8d980ec33acf5e69d907de485c3877925f3bbd936aa596d66e675385a833ef69"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Whenever one tries to suppress doubt, there is tyranny.",
+        "creditedTo": "Simone Weil",
+        "trueOrigin": "Simone Weil",
+        "category": "genuine-famous",
+        "whyNotable": "A concise warning about intellectual freedom, with an identified translated edition.",
+        "likelyConfidence": "verified",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Simone_Weil",
+        "magnetAuthor": "Simone Weil"
+      },
+      "evidence": [
+        {
+          "quote": "Whenever one tries to suppress doubt, there is tyranny.",
+          "url": "https://en.wikiquote.org/wiki/Simone_Weil",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Lectures in Philosophy (1959), translated by Hugh Price, page 103",
+          "support": "Selected wording found in sourced entry; Lectures in Philosophy (1959), translated by Hugh Price, page 103",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "8d980ec33acf5e69d907de485c3877925f3bbd936aa596d66e675385a833ef69"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Forgiveness is the key to action and freedom.",
+        "creditedTo": "Hannah Arendt",
+        "trueOrigin": "Hannah Arendt",
+        "category": "genuine-famous",
+        "whyNotable": "A short action-and-forgiveness line whose source trail can test a popular Arendt attribution.",
+        "likelyConfidence": "attributed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://en.wikiquote.org/wiki/Hannah_Arendt",
+        "magnetAuthor": "Hannah Arendt"
+      },
+      "evidence": [
+        {
+          "quote": "Forgiveness is the key to action and freedom.",
+          "url": "https://en.wikiquote.org/wiki/Hannah_Arendt",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "As quoted in The Concise Columbia Dictionary of Quotations (1989), edited by Robert Andrews, page 114",
+          "support": "Selected wording found in sourced entry; As quoted in The Concise Columbia Dictionary of Quotations (1989), edited by Robert Andrews, page 114",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "97647bf1f7e4ed4efcd3fdf45cb25f4dd892f1526faeb0c928b16a1e6e5cd980"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "If all Men are born free, how is it that all Women are born slaves?",
+        "creditedTo": "Mary Astell",
+        "trueOrigin": "Mary Astell",
+        "category": "genuine-famous",
+        "whyNotable": "An early feminist challenge to the inconsistency between political liberty and domestic subjection.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Mary_Astell",
+        "magnetAuthor": "Mary Astell"
+      },
+      "evidence": [
+        {
+          "quote": "If all Men are born free, how is it that all Women are born slaves?",
+          "url": "https://en.wikiquote.org/wiki/Mary_Astell",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Some Reflections upon Marriage (1700), quoted in Astell: Political Writings (1996), page 18",
+          "support": "Selected wording found in sourced entry; Some Reflections upon Marriage (1700), quoted in Astell: Political Writings (1996), page 18",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "6d2af1fb7f84366834d422efb4103b44f9652a8d2203310c2b048990b08900eb"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "If a test of civilization be sought, none can be so sure as the condition of that half of society over which the other half has power.",
+        "creditedTo": "Harriet Martineau",
+        "trueOrigin": "Harriet Martineau",
+        "category": "genuine-famous",
+        "whyNotable": "A strong measure-of-civilization line from an early sociologist’s study of America.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Harriet_Martineau",
+        "magnetAuthor": "Harriet Martineau"
+      },
+      "evidence": [
+        {
+          "quote": "If a test of civilization be sought, none can be so sure as the condition of that half of society over which the other half has power.",
+          "url": "https://en.wikiquote.org/wiki/Harriet_Martineau",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Society in America (1837), volume 3, Women",
+          "support": "Selected wording found in sourced entry; Society in America (1837), volume 3, Women",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "5929e0a473dfb0f044beebcbe4bea1bb69d009212fc54c5159bb694112413729"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Fidelity to conscience is inconsistent with retiring modesty. If it be so, let the modesty succumb.",
+        "creditedTo": "Harriet Martineau",
+        "trueOrigin": "Harriet Martineau",
+        "category": "genuine-famous",
+        "whyNotable": "A distinctive call to put conscience before socially demanded female modesty.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Harriet_Martineau",
+        "magnetAuthor": "Harriet Martineau"
+      },
+      "evidence": [
+        {
+          "quote": "Fidelity to conscience is inconsistent with retiring modesty. If it be so, let the modesty succumb.",
+          "url": "https://en.wikiquote.org/wiki/Harriet_Martineau",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Society in America (1837), volume 3, Women",
+          "support": "Selected wording found in sourced entry; Society in America (1837), volume 3, Women",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "5929e0a473dfb0f044beebcbe4bea1bb69d009212fc54c5159bb694112413729"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "An opinion, right or wrong, can never constitute a moral offense, nor be in itself a moral obligation.",
+        "creditedTo": "Frances Wright",
+        "trueOrigin": "Frances Wright",
+        "category": "genuine-famous",
+        "whyNotable": "A crisp freedom-of-thought distinction from a radical reformer’s philosophical prose.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Frances_Wright",
+        "magnetAuthor": "Frances Wright"
+      },
+      "evidence": [
+        {
+          "quote": "An opinion, right or wrong, can never constitute a moral offense, nor be in itself a moral obligation.",
+          "url": "https://en.wikiquote.org/wiki/Frances_Wright",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "A Few Days in Athens (1822), volume II",
+          "support": "Selected wording found in sourced entry; A Few Days in Athens (1822), volume II",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "ab9b259f0293f872f48191daa37c9e9f7d38eac87c9d0a9e9badacc8cebb2ce6"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The mind has no sex but what habit and education give it",
+        "creditedTo": "Frances Wright",
+        "trueOrigin": "Frances Wright",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable education-and-sex-equality line, with a dated letter citation.",
+        "likelyConfidence": "verified",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Frances_Wright",
+        "magnetAuthor": "Frances Wright",
+        "notes": "1822 letter; cited publication 1996. Earlier publication and rights require ingestion verification."
+      },
+      "evidence": [
+        {
+          "quote": "The mind has no sex but what habit and education give it",
+          "url": "https://en.wikiquote.org/wiki/Frances_Wright",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Letter to Lafayette (11 February 1822), quoted in Lafayette in Two Worlds (1996), page 158",
+          "support": "Selected wording found in sourced entry; Letter to Lafayette (11 February 1822), quoted in Lafayette in Two Worlds (1996), page 158",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "ab9b259f0293f872f48191daa37c9e9f7d38eac87c9d0a9e9badacc8cebb2ce6"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "There is no female mind. The brain is not an organ of sex. As well speak of a female liver.",
+        "creditedTo": "Charlotte Perkins Gilman",
+        "trueOrigin": "Charlotte Perkins Gilman",
+        "category": "genuine-famous",
+        "whyNotable": "A striking challenge to sex-based assumptions about intellect in a feminist economics classic.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Charlotte_Perkins_Gilman",
+        "magnetAuthor": "Charlotte Perkins Gilman"
+      },
+      "evidence": [
+        {
+          "quote": "There is no female mind. The brain is not an organ of sex. As well speak of a female liver.",
+          "url": "https://en.wikiquote.org/wiki/Charlotte_Perkins_Gilman",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Women and Economics (1898), chapter 8",
+          "support": "Selected wording found in sourced entry; Women and Economics (1898), chapter 8",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "767193c51366c489e17a09bc65de9baf96c7f640d52d63debe54fad3b4ba8dbd"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Where young boys plan for what they will achieve and attain, young girls plan for whom they will achieve and attain.",
+        "creditedTo": "Charlotte Perkins Gilman",
+        "trueOrigin": "Charlotte Perkins Gilman",
+        "category": "genuine-famous",
+        "whyNotable": "A concise contrast of gendered ambition and economic dependence.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Charlotte_Perkins_Gilman",
+        "magnetAuthor": "Charlotte Perkins Gilman"
+      },
+      "evidence": [
+        {
+          "quote": "Where young boys plan for what they will achieve and attain, young girls plan for whom they will achieve and attain.",
+          "url": "https://en.wikiquote.org/wiki/Charlotte_Perkins_Gilman",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Women and Economics (1898), chapter 5",
+          "support": "Selected wording found in sourced entry; Women and Economics (1898), chapter 5",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "767193c51366c489e17a09bc65de9baf96c7f640d52d63debe54fad3b4ba8dbd"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The first and the simplest emotion which we discover in the human mind is Curiosity.",
+        "creditedTo": "Edmund Burke",
+        "trueOrigin": "Edmund Burke",
+        "category": "genuine-famous",
+        "whyNotable": "A familiar curiosity aphorism that shows Burke’s aesthetic philosophy rather than the usual fake political quotes.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Edmund_Burke",
+        "magnetAuthor": "Edmund Burke"
+      },
+      "evidence": [
+        {
+          "quote": "The first and the simplest emotion which we discover in the human mind is Curiosity.",
+          "url": "https://en.wikiquote.org/wiki/Edmund_Burke",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful (1757), part I, section I",
+          "support": "Selected wording found in sourced entry; A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful (1757), part I, section I",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "0dee306f943af2db17fac7dff3d5cddac0698dc7a16e20de5082446678fc52c4"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "No passion so effectually robs the mind of all its powers of acting and reasoning as fear.",
+        "creditedTo": "Edmund Burke",
+        "trueOrigin": "Edmund Burke",
+        "category": "genuine-famous",
+        "whyNotable": "A powerful fear-and-reason line with a specific eighteenth-century section citation.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Edmund_Burke",
+        "magnetAuthor": "Edmund Burke"
+      },
+      "evidence": [
+        {
+          "quote": "No passion so effectually robs the mind of all its powers of acting and reasoning as fear.",
+          "url": "https://en.wikiquote.org/wiki/Edmund_Burke",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful (1757), part II, section II",
+          "support": "Selected wording found in sourced entry; A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful (1757), part II, section II",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "0dee306f943af2db17fac7dff3d5cddac0698dc7a16e20de5082446678fc52c4"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Bad laws are the worst sort of tyranny.",
+        "creditedTo": "Edmund Burke",
+        "trueOrigin": "Edmund Burke",
+        "category": "genuine-famous",
+        "whyNotable": "A memorable rule-of-law warning tied to an identifiable election speech.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Edmund_Burke",
+        "magnetAuthor": "Edmund Burke"
+      },
+      "evidence": [
+        {
+          "quote": "Bad laws are the worst sort of tyranny.",
+          "url": "https://en.wikiquote.org/wiki/Edmund_Burke",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Speech at Bristol Previous to the Election (6 September 1780), Works (1855), volume II, page 148",
+          "support": "Selected wording found in sourced entry; Speech at Bristol Previous to the Election (6 September 1780), Works (1855), volume II, page 148",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "0dee306f943af2db17fac7dff3d5cddac0698dc7a16e20de5082446678fc52c4"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "There are two things which a democratic people will always find very difficult—to begin a war and to end it.",
+        "creditedTo": "Alexis de Tocqueville",
+        "trueOrigin": "Alexis de Tocqueville",
+        "category": "genuine-famous",
+        "whyNotable": "A much-cited observation connecting war and democratic government; exact English translation needs checking.",
+        "likelyConfidence": "verified",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville",
+        "magnetAuthor": "Alexis de Tocqueville"
+      },
+      "evidence": [
+        {
+          "quote": "There are two things which a democratic people will always find very difficult—to begin a war and to end it.",
+          "url": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Democracy in America (1840), book three, chapter XXII; translation not identified in Wikiquote entry",
+          "support": "Selected wording found in sourced entry; Democracy in America (1840), book three, chapter XXII; translation not identified in Wikiquote entry",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "fd07a3c634c464e07f0492fcd9258cea6484454d2163d17e47db829800f57efa"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Every central government worships uniformity: uniformity relieves it from inquiry into an infinity of details.",
+        "creditedTo": "Alexis de Tocqueville",
+        "trueOrigin": "Alexis de Tocqueville",
+        "category": "genuine-famous",
+        "whyNotable": "A compact warning about administrative uniformity and local knowledge; English edition must be pinned.",
+        "likelyConfidence": "verified",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville",
+        "magnetAuthor": "Alexis de Tocqueville"
+      },
+      "evidence": [
+        {
+          "quote": "Every central government worships uniformity: uniformity relieves it from inquiry into an infinity of details.",
+          "url": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Democracy in America (1840), book four, chapter III; translation not identified in Wikiquote entry",
+          "support": "Selected wording found in sourced entry; Democracy in America (1840), book four, chapter III; translation not identified in Wikiquote entry",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "fd07a3c634c464e07f0492fcd9258cea6484454d2163d17e47db829800f57efa"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "General ideas are no proof of the strength, but rather of the insufficiency of the human intellect.",
+        "creditedTo": "Alexis de Tocqueville",
+        "trueOrigin": "Alexis de Tocqueville",
+        "category": "genuine-famous",
+        "whyNotable": "A provocative reasoning aphorism from Tocqueville’s account of democratic thought.",
+        "likelyConfidence": "verified",
+        "rightsEra": "uncertain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville",
+        "magnetAuthor": "Alexis de Tocqueville"
+      },
+      "evidence": [
+        {
+          "quote": "General ideas are no proof of the strength, but rather of the insufficiency of the human intellect.",
+          "url": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Democracy in America (1840), book one, chapter III; translation not identified in Wikiquote entry",
+          "support": "Selected wording found in sourced entry; Democracy in America (1840), book one, chapter III; translation not identified in Wikiquote entry",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "fd07a3c634c464e07f0492fcd9258cea6484454d2163d17e47db829800f57efa"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "Give yourself peace of mind. You deserve to be happy. You deserve delight.",
+        "creditedTo": "Hannah Arendt",
+        "trueOrigin": "Mark Victor Hansen",
+        "category": "misattributed",
+        "whyNotable": "QI explicitly rejects the Arendt attribution and documents the motivational author behind this incongruous internet quotation.",
+        "likelyConfidence": "disputed",
+        "rightsEra": "in-copyright",
+        "documentedAt": "https://quoteinvestigator.com/2016/12/10/deserve-delight/",
+        "magnetAuthor": "Hannah Arendt"
+      },
+      "evidence": [
+        {
+          "quote": "Give yourself peace of mind. You deserve to be happy. You deserve delight.",
+          "url": "https://quoteinvestigator.com/2016/12/10/deserve-delight/",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "Quote Investigator (10 December 2016), traces a strong match to Mark Victor Hansen, Future Diary (1980), expanded form in 1996",
+          "support": "Selected wording found in sourced entry; Quote Investigator (10 December 2016), traces a strong match to Mark Victor Hansen, Future Diary (1980), expanded form in 1996",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "df2b87a50fa0f6b3e0652d9926750833b2c93ae6f37e25eab28ed736babee6cc"
+          }
+        }
+      ]
+    },
+    {
+      "group": "c",
+      "candidate": {
+        "quote": "The proper sphere for all human beings is the largest and highest which they are able to attain to.",
+        "creditedTo": "Harriet Taylor Mill",
+        "trueOrigin": "Harriet Taylor Mill",
+        "category": "genuine-famous",
+        "whyNotable": "A compact statement of equal opportunity that challenges the restrictive idea of women’s proper sphere.",
+        "likelyConfidence": "verified",
+        "rightsEra": "public-domain",
+        "documentedAt": "https://en.wikiquote.org/wiki/Harriet_Taylor_Mill",
+        "magnetAuthor": "Harriet Taylor Mill"
+      },
+      "evidence": [
+        {
+          "quote": "The proper sphere for all human beings is the largest and highest which they are able to attain to.",
+          "url": "https://en.wikiquote.org/wiki/Harriet_Taylor_Mill",
+          "access": "HTTP 200; page fetched and read",
+          "sourceCitation": "The Enfranchisement of Women (1851)",
+          "support": "Selected wording found in sourced entry; The Enfranchisement of Women (1851)",
+          "limitation": "Harvest lead only: full original-source verification, wording, date and rights adjudication remain for ingestion.",
+          "fetchReceipt": {
+            "status": 200,
+            "sha256": "45ea4df4e98c6fb15160301634f05c05867014439fe3d04299417ac57a6d0792"
+          }
+        }
+      ]
+    }
+  ]
+}
