@@ -1,3 +1,4 @@
+.cite-text { overflow-wrap:anywhere; }
 /* Shared controls for downloadable cards and the daily challenge. Brand tokens come from tokens.js. */
 [hidden] { display: none !important; }
 .aud-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 20px; border:1px solid var(--border-accent); border-radius:12px; background:var(--bg-card); color:var(--ink); font:600 .9rem 'DM Sans',sans-serif; text-decoration:none; cursor:pointer; }
@@ -9,7 +10,7 @@
 .card-dialog { width:min(600px,calc(100% - 28px)); max-height:90dvh; padding:24px; margin:auto; border:1px solid var(--border-accent); border-radius:20px; background:var(--cream); color:var(--ink); overflow:auto; }
 .card-dialog::backdrop { background:rgba(8,7,20,.78); }
 .card-dialog h2 { font:700 1.5rem 'Playfair Display',Georgia,serif; margin:0; }
-.card-dialog p { margin:12px 0; color:var(--slate); }
+.card-dialog p { margin:12px 0; color:var(--slate); overflow-wrap:anywhere; }
 .card-dialog img { display:block; max-width:100%; max-height:55dvh; width:auto; height:auto; margin:20px auto; border-radius:12px; }
 .card-dialog-header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .card-dialog-close { padding:8px 12px; }
