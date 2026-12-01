@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>(function(){try{var d=document.documentElement,ls=localStorage;var THEMES={light:1,dark:1,auto:1},SIZES={normal:1,large:1,xl:1,xxl:1};var u=new URL(location.href),q=u.searchParams,qth=q.get('qth'),qts=q.get('qts');if(qth||qts){if(THEMES[qth])ls.setItem('quotle-theme',qth);if(SIZES[qts])ls.setItem('quotle-text-size',qts);q.delete('qth');q.delete('qts');var qs=q.toString();history.replaceState(null,'',u.pathname+(qs?'?'+qs:'')+u.hash);}var t=ls.getItem('quotle-theme');if(t!=='light'&&t!=='dark'&&t!=='auto')t='auto';var dark=t==='dark'||(t==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);d.setAttribute('data-theme',dark?'dark':'light');var s=ls.getItem('quotle-text-size'),m={normal:'100%',large:'112.5%',xl:'125%',xxl:'140%'};if(m[s])d.style.fontSize=m[s];}catch(e){}})();</script>
     <title>Katalin Karikó — provenance traced to source · Quotle.info</title>
-    <meta name="description" content="Katalin Karikó: 1 quote traced to a primary source where one exists, with attribution verified and misattributions untangled.">
+    <meta name="description" content="Katalin Karikó: 2 quotes traced to a primary source where one exists, with attribution verified and misattributions untangled.">
     <link rel="canonical" href="https://quotle.info/authors/katalin-kariko/">
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Katalin Karikó — provenance traced to source">
@@ -27,6 +27,12 @@
         "name": "Katalin Karikó",
         "description": "Biochemist and mRNA researcher",
         "subjectOf": [
+          {
+            "@type": "Quotation",
+            "@id": "https://quotle.info/who-said/but-as-a-scientist-there-is-always-a-lot-of-failure-and-you/#quotation",
+            "text": "But as a scientist, there is always a lot of failure, and you have to be a champion of failure",
+            "url": "https://quotle.info/who-said/but-as-a-scientist-there-is-always-a-lot-of-failure-and-you/"
+          },
           {
             "@type": "Quotation",
             "@id": "https://quotle.info/who-said/every-night-i-was-working-grant-grant-grant-and-it-came/#quotation",
@@ -314,8 +320,12 @@
         </header>
         <div class="author-bio">Katalin Karikó is a biochemist whose work on modified messenger RNA contributed to vaccine technology. She shared the 2023 Nobel Prize in Physiology or Medicine with Drew Weissman.</div>
         <section aria-labelledby="q-h">
-            <div class="sec-head"><p class="kicker">Traced to source</p><h2 id="q-h">1 quote we&rsquo;ve traced</h2></div>
+            <div class="sec-head"><p class="kicker">Traced to source</p><h2 id="q-h">2 quotes we&rsquo;ve traced to Katalin Karikó</h2></div>
             <div class="q-grid">
+                <a class="q-card verified" href="/who-said/but-as-a-scientist-there-is-always-a-lot-of-failure-and-you/">
+                    <p class="q-text">&ldquo;But as a scientist, there is always a lot of failure, and you have to be a champion of failure&rdquo;</p>
+                    <span class="q-conf"><span class="dot" aria-hidden="true">✓</span>Verified</span>
+                </a>
                 <a class="q-card attributed" href="/who-said/every-night-i-was-working-grant-grant-grant-and-it-came/">
                     <p class="q-text">&ldquo;Every night I was working: grant, grant, grant. And it came back always no, no, no&rdquo;</p>
                     <span class="q-conf"><span class="dot" aria-hidden="true">≈</span>Attributed</span>
