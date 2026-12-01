@@ -1,0 +1,3845 @@
+{
+  "date": "2026-12-01",
+  "reason": "A new Robert Graves record exposed an existing synthetic joint-author hub. Independent source review also found a use-versus-origin verdict mismatch and a creation date belonging to a different wording.",
+  "scope": "One existing record plus generated rollups; remove obsolete synthetic author page. No new quotes, game fields or schedule, tools, workflows or assets changed.",
+  "sourceAudit": {
+    "status": "FINAL_SOURCE_AUDIT_COMPLETE",
+    "verdict": "FAIL",
+    "agent": "/root/harvest_nov30_b",
+    "completedAt": "2026-12-01T19:17:18.188027+00:00",
+    "recordPath": "/Users/davidstewart/Developer/quotle-info/data/quotes/the-future-aint-what-it-used-to-be.json",
+    "recordSha256": "8d262a722f67d643551c1461e1287e526af4dca0a21e28315090831f256da9a9",
+    "issues": [
+      {
+        "severity": "high",
+        "location": "meta.description;meta.ogDescription;answer.label;copyAttribution;context.pull;creditedTo",
+        "finding": "The record categorically says the displayed ain’t line is not Berra’s and treats him as false credit,while the actual anchor explicitly accepts his later use. Earlier circulation disproves exclusive invention,not documented use.",
+        "evidence": "FreshQI states Berra’s1998book claimed use and its conclusion explicitly says Berra and others used the expression later. QI supplies no original utterance date; modern exactbookpage not independently inspected.",
+        "recommendation": "Remove falseauthor creditedTo and blanket nothis language. Choose explicit unconfirmedexactorigin3with documentedBerra use,or exactdocumenteduse5onlyifactualbookwording is independently verified. Do not convert lack of coinage into falseuse."
+      },
+      {
+        "severity": "high",
+        "location": "answer.authorName;author.name;author.slug;author.kicker;author.heading",
+        "finding": "Two distinct authors are represented as one synthetic Person and as real originators of the exact colloquial display. Their1937piece uses isnot rather than ain’t; QI establishes earliest located source-family witness,not their invention of the exact1973form.",
+        "evidence": "FreshQI names joint1937authors Riding/Graves and quotes formalwording; colloquial1973form is attributed to GaryGoshgarian. No sole or jointoriginalcreation proof for modernform.",
+        "recommendation": "Use individual sourcecoauthorLauraRiding profile,explicitly jointwithRobertGraves. ExactmodernformcreatorUnknown; qualify hero as earlierformco-writtenby,not exactoriginalauthors. Portablecredit must distinguish1937formalprecursor,1973colloquialattestation andBerra lateruse."
+      },
+      {
+        "severity": "medium",
+        "location": "schema.dateCreated",
+        "finding": "1937 assigned to exact ain’t quotation despite source only documenting formal isnot wording then; exactcolloquialform appears in1973source.",
+        "evidence": "FreshQIchronology places formaljointarticleSpring1937 and exactain’tattestationSusanTrauschBostonGlobe29April1973pB41. Neither dates its actualcreation.",
+        "recommendation": "OmitdateCreated for exactmodernform; retain1937aspublicationofprecursor and1973asdocumentedattestation,notinventedcreation."
+      },
+      {
+        "severity": "medium",
+        "location": "context.lead[1]",
+        "finding": "Says Berra gave the saying its ain’t although the same record and source document that form underGoshgarian1973 and do not dateBerra’suse.",
+        "evidence": "FreshQI exactcolloquialattestation1973;1998bookshows1974photo but no preciseuseyear.",
+        "recommendation": "Say Berra laterembraced/popularized the colloquialform; do not assign him its linguisticinnovation or infer1974utterancefromphoto."
+      }
+    ],
+    "sourceReads": [
+      {
+        "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "fetchedAt": "2026-12-01T19:16:34.111634+00:00",
+        "status": 200,
+        "finalUrl": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "path": "/private/tmp/r70-graves-existing-0.html",
+        "bytes": 70746,
+        "sha256": "a2d64ff18d53750ef4cfe3c69b53c01a7738059464fb46c8aab3008148582123"
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "fetchedAt": "2026-12-01T19:16:34.112040+00:00",
+        "status": 200,
+        "finalUrl": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "path": "/private/tmp/r70-graves-existing-1.html",
+        "bytes": 160242,
+        "sha256": "c4a8fdd1f019201c332224960d2710d8d031bff9b327d7f196f6ccbe31bf4660"
+      }
+    ],
+    "sourceReadingPaths": [
+      "/private/tmp/r70-graves-existing-0.txt",
+      "/private/tmp/r70-graves-existing-1.txt"
+    ],
+    "confirmedFacts": {
+      "1937": "QI earliestlocatedEnglishformalversion,Spring1937EpilogueIIIjointRiding/Gravesarticle.FromaPrivateCorrespondenceonReality,verifiedbyQIin2001reprintp170.",
+      "1973": "Exactcolloquialform inSusanTrauschBostonGlobe29April1973pB41,creditedGaryGoshgarian;attestationnotcoinage.",
+      "1998": "QIsaysBerra’sbookpp118–119claimsuse,undated;1974photoisnotutterancedate.",
+      "wikiquote": "ActuallyunderMisattributedbutalsocites2002Berra-bookp159;categoryalonecannotoverruleQIacceptanceoflateruse."
+    },
+    "recommendedPresentation": {
+      "authorName": "Laura Riding",
+      "heroLabel": "Earlier form co-written by",
+      "creatorName": "Unknown",
+      "recommendedRating": 3,
+      "claimReviewed": "The exact colloquial saying has an established original author.",
+      "copyAttribution": "Unknown origin of the colloquial form; an earlier formal version was co-written by Laura Riding and Robert Graves (1937). The colloquial wording is documented under Gary Goshgarian (1973) and later used by Yogi Berra.",
+      "omitDateCreated": true,
+      "creditedToIfProvenFalse": null
+    },
+    "limitations": "Sourceauditonly,notfullrenderaudit. FreshQIandWQ200bodiesread. Physical1937journal,1973newspaper,1998Berrabookand2002booknotindependentlycollated;noguessaboutunseenbookwording,exactfirstcreationorcurrentcopyrightowner. Modernsourcesremainpost1930/uncertain;noPDupgrade."
+  },
+  "independentReview": {
+    "status": "INDEPENDENT_REVIEW_COMPLETE",
+    "agent": "/root/harvest_nov30_c",
+    "completedAt": "2026-12-01T19:17:27.946255+00:00",
+    "slug": "the-future-aint-what-it-used-to-be",
+    "recordSha256": "8d262a722f67d643551c1461e1287e526af4dca0a21e28315090831f256da9a9",
+    "htmlSha256": "b1f814262297aeddbe2adc053435f549401f6e1cbe55330a8688143011ca0e7b",
+    "sources": [
+      {
+        "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "finalUrl": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "status": 200,
+        "path": "/private/tmp/r70-c-src-ee91d29d9894",
+        "sha256": "a2d64ff18d53750ef4cfe3c69b53c01a7738059464fb46c8aab3008148582123",
+        "fetchedAt": "2026-12-01T19:16:50.802944+00:00",
+        "links": [
+          {
+            "url": "#content",
+            "text": "\n\t\tSkip to content\t"
+          },
+          {
+            "url": "https://quoteinvestigator.com/",
+            "text": "Quote Investigator®"
+          },
+          {
+            "url": "https://quoteinvestigator.com/search/",
+            "text": "Search"
+          },
+          {
+            "url": "https://quoteinvestigator.com/about/",
+            "text": "About the Website"
+          },
+          {
+            "url": "https://quoteinvestigator.com/resources/",
+            "text": "Resources"
+          },
+          {
+            "url": "https://quoteinvestigator.com/media/",
+            "text": "Media Coverage"
+          },
+          {
+            "url": "https://quoteinvestigator.com/privacy-policy/",
+            "text": "Privacy Policy"
+          },
+          {
+            "url": "https://quoteinvestigator.com/cookie-policy/",
+            "text": "Cookie Policy"
+          },
+          {
+            "url": "https://quoteinvestigator.com/author/garson/",
+            "text": "quoteresearch"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+            "text": "December 6, 2012January 10, 2025"
+          },
+          {
+            "url": "#c9d21c4c-a4fd-4e8a-819b-e2de5a4fe40a",
+            "text": "1"
+          },
+          {
+            "url": "#3ee44168-ae16-460c-8d7f-19cc71efc855",
+            "text": "2"
+          },
+          {
+            "url": "#bcbd93fd-0b6f-41e3-bf6d-07959f2b746a",
+            "text": "3"
+          },
+          {
+            "url": "#c05b8670-e964-494b-a081-011ee194c0cb",
+            "text": "4"
+          },
+          {
+            "url": "#b5c0ff70-3913-4372-8e5d-0a610afa61a2",
+            "text": "5"
+          },
+          {
+            "url": "#26a69f1d-068b-41b8-ab2a-3b16f93ad4ae",
+            "text": "6"
+          },
+          {
+            "url": "#e4450407-8cb9-4f3d-b5bc-463259447964",
+            "text": "7"
+          },
+          {
+            "url": "#2e532d84-a45d-4c9f-9a8c-ca1b1c14fe20",
+            "text": "8"
+          },
+          {
+            "url": "#c9d21c4c-a4fd-4e8a-819b-e2de5a4fe40a-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#3ee44168-ae16-460c-8d7f-19cc71efc855-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#bcbd93fd-0b6f-41e3-bf6d-07959f2b746a-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "http://www.jstor.org/stable/2018865",
+            "text": "link"
+          },
+          {
+            "url": "#c05b8670-e964-494b-a081-011ee194c0cb-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#b5c0ff70-3913-4372-8e5d-0a610afa61a2-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#26a69f1d-068b-41b8-ab2a-3b16f93ad4ae-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#e4450407-8cb9-4f3d-b5bc-463259447964-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#2e532d84-a45d-4c9f-9a8c-ca1b1c14fe20-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "https://quoteinvestigator.com/author/garson/",
+            "text": "quoteresearch"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+            "text": "December 6, 2012January 10, 2025"
+          },
+          {
+            "url": "https://quoteinvestigator.com/category/yogi-berra/",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "https://quoteinvestigator.com/tag/yogi-berra/",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/04/those-who-mind/",
+            "text": "Previous Post Previous post: Quote Origin: Those Who Mind Don’t Matter, and Those Who Matter Don’t Mind"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/11/cannot-read/",
+            "text": "Next Post Next post: Quote Origin: The Man Who Does Not Read Has No Advantage Over the Man Who Cannot Read"
+          },
+          {
+            "url": "https://quoteinvestigator.com/",
+            "text": "Quote Investigator®"
+          },
+          {
+            "url": "https://wordpress.org/",
+            "text": "\n\t\t\t\tProudly powered by WordPress.\t\t\t"
+          },
+          {
+            "url": "https://quoteinvestigator.com/privacy-policy/",
+            "text": "Privacy Policy"
+          }
+        ]
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "finalUrl": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "status": 200,
+        "path": "/private/tmp/r70-c-src-66467d7d1e88",
+        "sha256": "c4a8fdd1f019201c332224960d2710d8d031bff9b327d7f196f6ccbe31bf4660",
+        "fetchedAt": "2026-12-01T19:16:50.770310+00:00",
+        "links": [
+          {
+            "url": "#bodyContent",
+            "text": "Jump to content"
+          },
+          {
+            "url": "/wiki/Main_Page",
+            "text": "Main page"
+          },
+          {
+            "url": "/wiki/Wikiquote:Community_Portal",
+            "text": "Community portal"
+          },
+          {
+            "url": "/wiki/Wikiquote:Village_pump",
+            "text": "Village pump"
+          },
+          {
+            "url": "/wiki/Special:RecentChanges",
+            "text": "Recent changes"
+          },
+          {
+            "url": "/wiki/Special:Random",
+            "text": "Random page"
+          },
+          {
+            "url": "/wiki/Help:Contents",
+            "text": "Help"
+          },
+          {
+            "url": "/wiki/Wikiquote:Contact_us",
+            "text": "Contact Wikiquote"
+          },
+          {
+            "url": "/wiki/List_of_people_by_name",
+            "text": "People"
+          },
+          {
+            "url": "/wiki/List_of_literary_works",
+            "text": "Literary works"
+          },
+          {
+            "url": "/wiki/Category:Proverbs",
+            "text": "Proverbs"
+          },
+          {
+            "url": "/wiki/List_of_films",
+            "text": "Films"
+          },
+          {
+            "url": "/wiki/List_of_television_shows",
+            "text": "TV shows"
+          },
+          {
+            "url": "/wiki/Category:Themes",
+            "text": "Themes"
+          },
+          {
+            "url": "/wiki/Category:Categories",
+            "text": "Categories"
+          },
+          {
+            "url": "/wiki/Main_Page",
+            "text": "\n\t\n\t\n\t\t\n\t\n"
+          },
+          {
+            "url": "/wiki/Special:Search",
+            "text": "\n\nSearch\n\t"
+          },
+          {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikiquote.org&uselang=en",
+            "text": "Donate"
+          },
+          {
+            "url": "/w/index.php?title=Special:CreateAccount&returnto=Yogi+Berra",
+            "text": "Create account"
+          },
+          {
+            "url": "/w/index.php?title=Special:UserLogin&returnto=Yogi+Berra",
+            "text": "Log in"
+          },
+          {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikiquote.org&uselang=en",
+            "text": "\n\nDonate"
+          },
+          {
+            "url": "/w/index.php?title=Special:CreateAccount&returnto=Yogi+Berra",
+            "text": "\n\nCreate account"
+          },
+          {
+            "url": "/w/index.php?title=Special:UserLogin&returnto=Yogi+Berra",
+            "text": "\n\nLog in"
+          },
+          {
+            "url": "#",
+            "text": "\n\t\t\t\tBeginning\n\t\t\t"
+          },
+          {
+            "url": "#Quotes",
+            "text": "\n\t\t\t\n\t\t\t\t1\n\t\t\t\tQuotes\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#Yogiisms",
+            "text": "\n\t\t\t\t\n\t\t\t\t\t1.1\n\t\t\t\t\tYogiisms\n\t\t\t\t\n\t\t\t"
+          },
+          {
+            "url": "#Disputed",
+            "text": "\n\t\t\t\n\t\t\t\t2\n\t\t\t\tDisputed\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#Misattributed",
+            "text": "\n\t\t\t\t\n\t\t\t\t\t2.1\n\t\t\t\t\tMisattributed\n\t\t\t\t\n\t\t\t"
+          },
+          {
+            "url": "#Quotes_about_Berra",
+            "text": "\n\t\t\t\n\t\t\t\t3\n\t\t\t\tQuotes about Berra\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#External_links",
+            "text": "\n\t\t\t\n\t\t\t\t4\n\t\t\t\tExternal links\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "https://bg.wikiquote.org/wiki/%D0%99%D0%BE%D0%B3%D0%B8_%D0%91%D0%B5%D1%80%D0%B0",
+            "text": "Български"
+          },
+          {
+            "url": "https://de.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Deutsch"
+          },
+          {
+            "url": "https://es.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Español"
+          },
+          {
+            "url": "https://gl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Galego"
+          },
+          {
+            "url": "https://he.wikiquote.org/wiki/%D7%99%D7%95%D7%92%D7%99_%D7%91%D7%A8%D7%94",
+            "text": "עברית"
+          },
+          {
+            "url": "https://it.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Italiano"
+          },
+          {
+            "url": "https://ja.wikiquote.org/wiki/%E3%83%A8%E3%82%AE%E3%83%BB%E3%83%99%E3%83%A9",
+            "text": "日本語"
+          },
+          {
+            "url": "https://ko.wikiquote.org/wiki/%EC%9A%94%EA%B8%B0_%EB%B2%A0%EB%9D%BC",
+            "text": "한국어"
+          },
+          {
+            "url": "https://pl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Polski"
+          },
+          {
+            "url": "https://ru.wikiquote.org/wiki/%D0%99%D0%BE%D0%B3%D0%B8_%D0%91%D0%B5%D1%80%D1%80%D0%B0",
+            "text": "Русский"
+          },
+          {
+            "url": "https://sl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Slovenščina"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q367566#sitelinks-wikiquote",
+            "text": "Edit links"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "Page"
+          },
+          {
+            "url": "/wiki/Talk:Yogi_Berra",
+            "text": "Discussion"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "Read"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit",
+            "text": "Edit"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=history",
+            "text": "View history"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "\n\nRead"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit",
+            "text": "\n\nEdit"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=history",
+            "text": "\n\nView history"
+          },
+          {
+            "url": "/wiki/Special:WhatLinksHere/Yogi_Berra",
+            "text": "What links here"
+          },
+          {
+            "url": "/wiki/Special:RecentChangesLinked/Yogi_Berra",
+            "text": "Related changes"
+          },
+          {
+            "url": "//commons.wikimedia.org/wiki/Special:UploadWizard",
+            "text": "Upload file"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&oldid=3915169",
+            "text": "Permanent link"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=info",
+            "text": "Page information"
+          },
+          {
+            "url": "/w/index.php?title=Special:CiteThisPage&page=Yogi_Berra&id=3915169&wpFormIdentifier=titleform",
+            "text": "Cite this page"
+          },
+          {
+            "url": "/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikiquote.org%2Fwiki%2FYogi_Berra",
+            "text": "Get shortened URL"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&useparsoid=0",
+            "text": "Switch to legacy parser"
+          },
+          {
+            "url": "/w/index.php?title=Special:Book&bookcmd=book_creator&referer=Yogi+Berra",
+            "text": "Create a book"
+          },
+          {
+            "url": "/w/index.php?title=Special:DownloadAsPdf&page=Yogi_Berra&action=show-download-screen",
+            "text": "Download as PDF"
+          },
+          {
+            "url": "javascript:print();",
+            "text": "Printable version"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/Category:Yogi_Berra",
+            "text": "Wikimedia Commons"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi_Berra",
+            "text": "Wikipedia"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q367566",
+            "text": "Wikidata item"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1956.png",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:1953_Bowman_Yogi_Berra_(cropped).jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi%20Berra",
+            "text": "Lawrence Peter \"Yogi\" Berra"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/May_12",
+            "text": "May 12"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/1925",
+            "text": "1925"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/September_22",
+            "text": "September 22"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/2015",
+            "text": "2015"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Manager",
+            "text": "manager"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_baseball_(B)#bad-ball_hitter",
+            "text": "bad-ball hitting"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/clutch%20hitting",
+            "text": "ability to perform in the clutch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Zen_proverbs",
+            "text": "Zen koans"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Malapropism",
+            "text": "malapropisms"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=1",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Danny_Murtaugh_1949_Bowman.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1949%20Major%20League%20Baseball%20All-Star%20Game",
+            "text": "All-Star-Game"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/69696307/",
+            "text": "\"Point Blank\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The%20Hill,%20St.%20Louis",
+            "text": "the Hill"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=ykIaAAAAIBAJ&sjid=tCMEAAAAIBAJ&pg=6640%2C6523488",
+            "text": "\"Yogi Credits Dickey For His Climb\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Al%20Abrams",
+            "text": "Al Abrams"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=kpJRAAAAIBAJ&sjid=pGoDAAAAIBAJ&pg=1705%2C4055373",
+            "text": "\"Sidelight on Sports: A New One on Yogi\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=PYlOAAAAIBAJ&sjid=ggAEAAAAIBAJ&pg=3406%2C3629240",
+            "text": "\"Hogan Isn't Done, Warns Little; How Does Berra Like School? Closed, Naturally\""
+          },
+          {
+            "url": "https://en.wiktionary.org/wiki/kindling",
+            "text": "kindling"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Fred%20Hutchinson",
+            "text": "Fred Hutchinson"
+          },
+          {
+            "url": "https://archive.org/details/sim_sports-illustrated_1957-08-26_7_9/page/34/mode/2up?q=%22always+know+how+hutch+did%22",
+            "text": "\"In Sunshine or Shadow,\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Rock%20Hudson",
+            "text": "Rock Hudson"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/12048270/",
+            "text": "\"Yogi Battles Third and Finds It Hot\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1949_World_Series#Game_5",
+            "text": "the playoff game"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Vic%20Raschi",
+            "text": "Raschi"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Toots%20Shor",
+            "text": "Toots Shor"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Lopat",
+            "text": "Lopat"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Danny%20Murtaugh",
+            "text": "Danny Murtaugh"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=pMAbAAAAIBAJ&sjid=kU4EAAAAIBAJ&pg=2519%2C1822388",
+            "text": "\"The Village Smithyː Bobby Bragan Gets Good Seat To See 'My Boys' In Series; Yogi 'Better Looking' Than Danny\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/1960_World_Series",
+            "text": "1960 World Series"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=PtpaAAAAIBAJ&sjid=uWwDAAAAIBAJ&pg=3807%2C3562090",
+            "text": "\"We Flattened 'Em, Yet We're Only Tied'\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Alex%20Kellner",
+            "text": "Alex Kellner"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Phil%20Rizzuto",
+            "text": "Phil"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/National%20Baseball%20Hall%20of%20Fame%20and%20Museum",
+            "text": "Hall of Fame"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Roger%20Maris",
+            "text": "Maris"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=2",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:HOF_Berra_Yogi_plaque.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bill%20Dickey",
+            "text": "Dickey"
+          },
+          {
+            "url": "http://www.mediafire.com/view/byo24p3a4kb04p7/.png",
+            "text": "\"This Morning\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743237684",
+            "text": "ISBN 0743237684"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1969.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikiquote:Citing_sources",
+            "text": "citation needed"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikiquote:Citing_sources",
+            "text": "citation needed"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yankee%20Stadium",
+            "text": "Yankee Stadium"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/New%20York%20Yankees",
+            "text": "Yankees"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/9780470079928",
+            "text": "ISBN 9780470079928"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=3",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2014/10/30/stop-em/",
+            "text": "http://quoteinvestigator.com/2014/10/30/stop-em/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Déjà_vu",
+            "text": "déjà vu"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/08/deja-vu-again/",
+            "text": "http://quoteinvestigator.com/2013/10/08/deja-vu-again/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Danny%20Ozark",
+            "text": "Danny Ozark"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jim%20Wohlford",
+            "text": "Jim Wohlford"
+          },
+          {
+            "url": "http://articles.chicagotribune.com/2003-09-21/features/0309210321_1_notable-quotables-words-contracts",
+            "text": "Words of Wisdom - Former Big Leaguer Jim Wohlford - Took the words right out of his mouth"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Chicago_Tribune?action=edit&redlink=1",
+            "text": "Chicago Tribune"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Barry%20Popik",
+            "text": "Barry Popik"
+          },
+          {
+            "url": "http://www.barrypopik.com/index.php/new_york_city/entry/baseball_is_ninety_percent_mental_and_the_other_half_is_physical/",
+            "text": "Entry dated September 23, 2015"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=4",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Punch%20(magazine)",
+            "text": "Punch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb",
+            "text": "Nassim Nicholas Taleb"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Walter%20Savitch",
+            "text": "Walter J. Savitch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Jan_L._A._van_de_Snepscheut",
+            "text": "Jan L. A. van de Snepscheut"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Anonymous",
+            "text": "anonymous"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/13/anon-letter/",
+            "text": "Quote Investigator"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/20/no-predict/",
+            "text": "http://quoteinvestigator.com/2013/10/20/no-predict/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0-7611-1090-9",
+            "text": "ISBN 0-7611-1090-9"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2014/08/29/too-crowded/",
+            "text": "http://quoteinvestigator.com/2014/08/29/too-crowded/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/07/25/fork-road/",
+            "text": "http://quoteinvestigator.com/2013/07/25/fork-road/"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=5",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Dale_Berra_Pirates.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1981.JPG",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Newk"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roy_Campanella",
+            "text": "Roy Campanella"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Paul_Richards_1953.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Dale%20Berra",
+            "text": "Dale Berra"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=zEENAAAAIBAJ&sjid=n20DAAAAIBAJ&pg=7039%2C5582222&dq=similarities-different",
+            "text": "\"Berra: A Name for Himself\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Newk"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mickey%20Mantle",
+            "text": "Mantle"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roy_Campanella",
+            "text": "Roy Campanella"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1956_World_Series#Game_7",
+            "text": "Game 7 of the 1956 World Series"
+          },
+          {
+            "url": "https://books.google.com/books?id=ri5p1xDVnzkC&pg=PT63&lpg=PT63&dq=%22Sure+his+control+wasn't+perfect%22&source=bl&ots=oOjWZ1r5AE&sig=ItFu3PYkrFzrCu2NlNeBeo-y_D0&hl=en&sa=X&ved=0CBQQ6AEwAGoVChMI6NDjrt-NyAIVCJ2ACh0AFwDk#v=onepage&q=%22Sure%20his%20control%20wasn't%20perfect%22&f=false",
+            "text": "Yogi Berra: An American Original"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Samuel_Goldwyn",
+            "text": "Sam Goldwyn"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jimmy%20Cannon",
+            "text": "Jimmy Cannon"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Del%20Crandall",
+            "text": "Del Crandall"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Lou_Gehrig",
+            "text": "Lou Gehrig"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Don Newcombe"
+          },
+          {
+            "url": "https://books.google.com/books?id=ri5p1xDVnzkC&pg=PT62&lpg=PT62&dq=%22This+gave+Yogi+10+RBIs%22&source=bl&ots=oOjWZ1s8EG&sig=dNEosrzsMla5HoPjTQjJ7PGj-Uo&hl=en&sa=X&ved=0CBQQ6AEwAGoVChMIo6bdruSNyAIVCfI-Ch1wDQkN#v=onepage&q=%22This%20gave%20Yogi%2010%20RBIs%22&f=false",
+            "text": "record-breaking performance"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1956%20World%20Series",
+            "text": "1956 World Series"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Dizzy%20Dean",
+            "text": "Dizzy Dean"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1955%20World%20Series",
+            "text": "1955 World Series"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/12395005/",
+            "text": "\"Yanks Lack Punch, Says Dean\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Detroit%20Tigers",
+            "text": "Tigers"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bill%20Dickey",
+            "text": "Bill Dickey"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bob%20Friend",
+            "text": "Bob Friend"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=uqcfAAAAIBAJ&sjid=VtYEAAAAIBAJ&pg=943%2C1350340",
+            "text": "\"Garagiola Looks At His Best Friend Yogi\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Vic%20Raschi",
+            "text": "Raschi"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Allie%20Reynolds",
+            "text": "Reynolds"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Lopat",
+            "text": "Lopat"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The%20Hill,St.%20Louis",
+            "text": "The Hill"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Harry%20Grayson",
+            "text": "Harry Grayson"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Hector%20Lopez",
+            "text": "Hector Lopez"
+          },
+          {
+            "url": "https://books.google.com/books?id=r_rfS1mKpacC&pg=PA31&dq=%22yogi+had+the+fastest+bat%22&hl=en&sa=X&ved=0CCUQ6AEwAWoVChMI9evvmfSQyAIVhxg-Ch3OEQ32#v=onepage&q=%22yogi%20had%20the%20fastest%20bat%22&f=false",
+            "text": "The 50 Greatest Players in New York Yankees History"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mel%20Ott",
+            "text": "Ottie"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Larry%20MacPhail",
+            "text": "Larry MacPhail"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=0QcqAAAAIBAJ&sjid=9CgEAAAAIBAJ&pg=7256%2C3878965",
+            "text": "\"Yogi Berra's Humor—a Story With a Catch\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mel%20Ott",
+            "text": "Mel Ott"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Horace%20Stoneham",
+            "text": "Horace Stoneham"
+          },
+          {
+            "url": "http://archives.chicagotribune.com/1984/02/24/page/53/article/in-the-wake-of-the-news",
+            "text": "\"In the Wake of the News: Yogi Sitting Pretty in Yanks' Hot Seat\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Del%20Rice",
+            "text": "Del  Rice"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Paul%20Richards%20(baseball)",
+            "text": "Paul Richards"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Phil%20Rizzuto",
+            "text": "Phil Rizzuto"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Spec%20Shea",
+            "text": "Frank Shea"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Al%20Rosen",
+            "text": "Rosen"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Early%20Wynn",
+            "text": "Early Wynn"
+          },
+          {
+            "url": "https://books.google.com/books?id=W-EI-7OhJ9QC&pg=PA174",
+            "text": "October Men: Reggie Jackson, George Steinbrenner, Billy Martin, and the Yankees' Miraculous Finish in 1978"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roberto_Clemente",
+            "text": "Clemente"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Yost",
+            "text": "Eddie Yost"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=sFAfAAAAIBAJ&sjid=2dEEAAAAIBAJ&pg=3450%2C5574563",
+            "text": "baseball's \"Walking Man\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Glossary%20of%20baseball%20(B)#bad-ball_hitter",
+            "text": "bad-ball hitters"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=6",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Wikipedia-logo-v2.svg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikipedia",
+            "text": "Wikipedia"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi%20Berra",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "http://www.yogiberra.com",
+            "text": "Yogi Berra.com"
+          },
+          {
+            "url": "http://www.yogiberramuseum.org",
+            "text": "Yogi Berra Museum & Learning Center"
+          },
+          {
+            "url": "https://en.wikiquote.org/w/index.php?title=Yogi_Berra&oldid=3915169",
+            "text": "https://en.wikiquote.org/w/index.php?title=Yogi_Berra&oldid=3915169"
+          },
+          {
+            "url": "/wiki/Special:Categories",
+            "text": "Categories"
+          },
+          {
+            "url": "/wiki/Category:Baseball_players_from_the_United_States",
+            "text": "Baseball players from the United States"
+          },
+          {
+            "url": "/wiki/Category:Baseball_coaches_from_the_United_States",
+            "text": "Baseball coaches from the United States"
+          },
+          {
+            "url": "/wiki/Category:Non-fiction_authors_from_the_United_States",
+            "text": "Non-fiction authors from the United States"
+          },
+          {
+            "url": "/wiki/Category:People_from_St._Louis",
+            "text": "People from St. Louis"
+          },
+          {
+            "url": "/wiki/Category:1925_births",
+            "text": "1925 births"
+          },
+          {
+            "url": "/wiki/Category:2015_deaths",
+            "text": "2015 deaths"
+          },
+          {
+            "url": "/wiki/Category:Presidential_Medal_of_Freedom_recipients",
+            "text": "Presidential Medal of Freedom recipients"
+          },
+          {
+            "url": "/wiki/Category:National_Baseball_Hall_of_Fame_inductees",
+            "text": "National Baseball Hall of Fame inductees"
+          },
+          {
+            "url": "/wiki/Category:Articles_with_unsourced_statements",
+            "text": "Articles with unsourced statements"
+          },
+          {
+            "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid",
+            "text": "Parsoid"
+          },
+          {
+            "url": "//creativecommons.org/licenses/by-sa/4.0/",
+            "text": "Creative Commons Attribution-ShareAlike License"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use",
+            "text": "Terms of Use"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+            "text": "Privacy Policy."
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+            "text": "Privacy policy"
+          },
+          {
+            "url": "/wiki/Wikiquote:About",
+            "text": "About Wikiquote"
+          },
+          {
+            "url": "/wiki/Wikiquote:General_disclaimer",
+            "text": "Disclaimers"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information",
+            "text": "Legal & safety contacts"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct",
+            "text": "Code of Conduct"
+          },
+          {
+            "url": "https://developer.wikimedia.org",
+            "text": "Developers"
+          },
+          {
+            "url": "https://stats.wikimedia.org/#/en.wikiquote.org",
+            "text": "Statistics"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement",
+            "text": "Cookie statement"
+          },
+          {
+            "url": "//en.wikiquote.org/w/index.php?title=Yogi_Berra&mobileaction=toggle_view_mobile",
+            "text": "Mobile view"
+          },
+          {
+            "url": "https://www.wikimedia.org/",
+            "text": ""
+          },
+          {
+            "url": "https://www.mediawiki.org/",
+            "text": ""
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\nAdd topic\n\t\t\t"
+          }
+        ]
+      }
+    ],
+    "webReaderReceipt": {
+      "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+      "reference": "turn1048view0",
+      "specificSupport": "Joint byline and earliest located English variant in 1937; Susan Trausch’s 1973 Boston Globe report credits Goshgarian with colloquial wording; Berra’s 1998 book claim of use is undated. QI concludes that Berra and others were later users, not that he never said it."
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "location": "Rendered ClaimReview.claimReviewed/reviewRating and FAQPage.acceptedAnswer; meta.description; copyAttribution; context second paragraph",
+        "finding": "The page rates the claim that Berra said the sentence False1 and answers No, although QI expressly reports his1998book claim of use and concludes he used it in later years. It also says he gave the saying its colloquial wording despite the1973earlier witness.",
+        "standsUp": true,
+        "supportedBy": "QI lines30,53–60,64–70; actual downloaded body independently read.",
+        "recommendation": "Choose and state one claim: documented later recorded use (5 scoped to the1998book witness) or unconfirmed exact-wording coinage (3). Do not issue categoricalFalse for use or assert he supplied the colloquial word."
+      },
+      {
+        "severity": "medium",
+        "location": "schema.dateCreated=1937 for quotationText containing ain’t",
+        "finding": "The1937Riding/Graves witness uses different noncolloquial wording. QI dates its first located colloquial witness to1973 and gives no actual composition date.",
+        "standsUp": true,
+        "recommendation": "Omit dateCreated. Keep1937as publication date of the distinct related sourcework only, with wording distinction."
+      },
+      {
+        "severity": "medium",
+        "location": "answer.authorName/authorHref and author.name/slug/kicker/heading",
+        "finding": "The record uses LauraRiding&RobertGraves as one author identity/hub and labels them real originators, although QI establishes joint earliestlocatedEnglish use of a different version, not proven coinage of the displayedcolloquial sentence. CurrentrenderedQuotationalreadyomitscreator, so thisfindingconcernstherecord/hubandreadercredit,notanexistentPersoncreatornode.",
+        "standsUp": true,
+        "recommendation": "Do not represent the joint name as a singlePerson or redirect a standaloneGravesrecord to it. Preserve both names in the1937sourceworkcitation/trail, and separate the exactwording’sunknowncreator from Berra’sreporteduse."
+      }
+    ],
+    "recommendedPresentation": {
+      "creatorName": "Unknown",
+      "omitDateCreated": true,
+      "identity": "One documented person per author identity; preserve Riding and Graves jointly as sourcework contributors in prose and citation. A Berra recorded-use presentation can be a separate single-person identity while creator staysUnknown.",
+      "claimOptionA": {
+        "claimReviewed": "Yogi Berra’s 1998 book records his use of the displayed sentence.",
+        "recommendedRating": 5,
+        "copyAttribution": "Yogi Berra, as recorded in The Yogi Book (1998); earlier colloquial use is documented in 1973, exact coinage unknown."
+      },
+      "claimOptionB": {
+        "claimReviewed": "Yogi Berra originated the exact displayed colloquial sentence.",
+        "recommendedRating": 3,
+        "copyAttribution": "Exact colloquial sentence’s origin unconfirmed; used by Yogi Berra in The Yogi Book (1998), with an earlier 1973 reported use.",
+        "warning": "Earlier 1973 use plus undated Berra book use does not prove Berra never used or coined it earlier."
+      },
+      "sourceCitation": "Laura Riding and Robert Graves, “From a Private Correspondence on Reality,” Epilogue: A Critical Summary 3 (Spring 1937), reprinted in Essays from Epilogue 1935–1937, edited by Mark Jacobs (2001), p. 170. QI explicitly states that it verified the 2001 reprint; no fresh inspection of the 1937 original is claimed.",
+      "scopeCritique": "The parent’s proposed documented-later-use hero and verified rating 5 are supported, if the claim remains explicitly the 1998 book’s record of use. Prefer an unknown creator for the exact colloquial wording, with Berra as the recorded user; an unqualified creator identity can imply more than the evidence establishes."
+    },
+    "limitations": [
+      "Did not inspect physical1937journal,1973newspaperor1998book; their exact witness details are anchored to QI’s explicit paper/scan-based chronology.",
+      "Wikiquote section labels may accurately report that site’s classification, but that is not independent disproof of Berra’s documented later use.",
+      "No repository edits or tool changes."
+    ]
+  },
+  "skeptic": {
+    "agent": "/root",
+    "completedAt": "2026-12-01T19:21:04.528107+00:00",
+    "verdicts": [
+      {
+        "slug": "the-future-aint-what-it-used-to-be",
+        "location": "meta.description;meta.ogDescription;answer.label;copyAttribution;context.pull;creditedTo",
+        "finding": "The record categorically says the displayed ain’t line is not Berra’s and treats him as false credit,while the actual anchor explicitly accepts his later use. Earlier circulation disproves exclusive invention,not documented use.",
+        "standsUp": true,
+        "reasoning": "Root independently read current source record and QI full chronology (webreader turn1049view0), plus WQ exact2002bookwitness (turn1050view1). QI explicitly accepts laterBerrause and identifies1937jointauthors ofa differentform; neither supportscategoricalnon-useoronecombinedPerson. Preserveoriginationuncertainty andindividualdocumentedlateruser."
+      },
+      {
+        "slug": "the-future-aint-what-it-used-to-be",
+        "location": "answer.authorName;author.name;author.slug;author.kicker;author.heading",
+        "finding": "Two distinct authors are represented as one synthetic Person and as real originators of the exact colloquial display. Their1937piece uses isnot rather than ain’t; QI establishes earliest located source-family witness,not their invention of the exact1973form.",
+        "standsUp": true,
+        "reasoning": "Root independently read current source record and QI full chronology (webreader turn1049view0), plus WQ exact2002bookwitness (turn1050view1). QI explicitly accepts laterBerrause and identifies1937jointauthors ofa differentform; neither supportscategoricalnon-useoronecombinedPerson. Preserveoriginationuncertainty andindividualdocumentedlateruser."
+      }
+    ],
+    "sourceReceipts": [
+      "/private/tmp/r70-graves-existing-audit-b.json",
+      "/private/tmp/r70-graves-existing-review-c.json"
+    ],
+    "webReaderReferences": [
+      "turn1049view0",
+      "turn1050view1"
+    ]
+  },
+  "repair": {
+    "slug": "the-future-aint-what-it-used-to-be",
+    "beforeSHA256": "8d262a722f67d643551c1461e1287e526af4dca0a21e28315090831f256da9a9",
+    "afterSHA256": "e2ecade06a16b543a3761eb700f4b0f5e3471fdc9aaf36778c2784977f6b5a15",
+    "scope": "Recorded later use only; exact originUnknown; preserve1937jointauthors/1973witness; nofalsecredit/creationdate/syntheticjointPerson."
+  },
+  "initialRecheck": {
+    "status": "INITIAL_RECHECK_COMPLETE_TWO_FOLLOWUPS",
+    "agent": "/root/harvest_nov30_c",
+    "completedAt": "2026-12-01T19:21:28.473992+00:00",
+    "rows": [
+      {
+        "slug": "the-future-aint-what-it-used-to-be",
+        "verdict": "PASS_WITH_FINDINGS",
+        "recordSha256": "e2ecade06a16b543a3761eb700f4b0f5e3471fdc9aaf36778c2784977f6b5a15",
+        "htmlSha256": "911b4c3050a15191eda84d9bd17c64b125ea5b709d45315614e605ec303f936b",
+        "issues": [
+          {
+            "severity": "medium",
+            "location": "JSON-LD Quotation.disambiguatingDescription",
+            "finding": "Generic primary-source attribution verdict omits the actual claim scope: documented later use, checked through sourced secondary accounts, not established coinage.",
+            "fix": "Use the existing schema.verdictNote override to preserve the recorded-use scope and access limitation in this standalone node."
+          },
+          {
+            "severity": "minor",
+            "location": "meta.description and meta.ogDescription",
+            "finding": "Earlier forms predate him is ambiguous beside the otherwise precise distinction between publication witnesses and unknown actual first use.",
+            "fix": "Specify that the earlier forms predate his books, without implying a proven earlier-than-Berrra-utterance chronology."
+          }
+        ],
+        "originalHighAndTwoMediumFindingsResolved": true,
+        "checked": [
+          "Full visible prose",
+          "All record fields",
+          "Quotation/ClaimReview/FAQ/Breadcrumb JSON-LD",
+          "Fact-check-card payload",
+          "Portable quote credit",
+          "Both source-local link descriptions",
+          "Coauthor source preservation",
+          "No dateCreated/creditedTo flag",
+          "Unknown origin distinct from Berra recorded use"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "finalUrl": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "status": 200,
+        "path": "/private/tmp/r70-c-src-ee91d29d9894",
+        "sha256": "a2d64ff18d53750ef4cfe3c69b53c01a7738059464fb46c8aab3008148582123",
+        "fetchedAt": "2026-12-01T19:16:50.802944+00:00",
+        "links": [
+          {
+            "url": "#content",
+            "text": "\n\t\tSkip to content\t"
+          },
+          {
+            "url": "https://quoteinvestigator.com/",
+            "text": "Quote Investigator®"
+          },
+          {
+            "url": "https://quoteinvestigator.com/search/",
+            "text": "Search"
+          },
+          {
+            "url": "https://quoteinvestigator.com/about/",
+            "text": "About the Website"
+          },
+          {
+            "url": "https://quoteinvestigator.com/resources/",
+            "text": "Resources"
+          },
+          {
+            "url": "https://quoteinvestigator.com/media/",
+            "text": "Media Coverage"
+          },
+          {
+            "url": "https://quoteinvestigator.com/privacy-policy/",
+            "text": "Privacy Policy"
+          },
+          {
+            "url": "https://quoteinvestigator.com/cookie-policy/",
+            "text": "Cookie Policy"
+          },
+          {
+            "url": "https://quoteinvestigator.com/author/garson/",
+            "text": "quoteresearch"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+            "text": "December 6, 2012January 10, 2025"
+          },
+          {
+            "url": "#c9d21c4c-a4fd-4e8a-819b-e2de5a4fe40a",
+            "text": "1"
+          },
+          {
+            "url": "#3ee44168-ae16-460c-8d7f-19cc71efc855",
+            "text": "2"
+          },
+          {
+            "url": "#bcbd93fd-0b6f-41e3-bf6d-07959f2b746a",
+            "text": "3"
+          },
+          {
+            "url": "#c05b8670-e964-494b-a081-011ee194c0cb",
+            "text": "4"
+          },
+          {
+            "url": "#b5c0ff70-3913-4372-8e5d-0a610afa61a2",
+            "text": "5"
+          },
+          {
+            "url": "#26a69f1d-068b-41b8-ab2a-3b16f93ad4ae",
+            "text": "6"
+          },
+          {
+            "url": "#e4450407-8cb9-4f3d-b5bc-463259447964",
+            "text": "7"
+          },
+          {
+            "url": "#2e532d84-a45d-4c9f-9a8c-ca1b1c14fe20",
+            "text": "8"
+          },
+          {
+            "url": "#c9d21c4c-a4fd-4e8a-819b-e2de5a4fe40a-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#3ee44168-ae16-460c-8d7f-19cc71efc855-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#bcbd93fd-0b6f-41e3-bf6d-07959f2b746a-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "http://www.jstor.org/stable/2018865",
+            "text": "link"
+          },
+          {
+            "url": "#c05b8670-e964-494b-a081-011ee194c0cb-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#b5c0ff70-3913-4372-8e5d-0a610afa61a2-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#26a69f1d-068b-41b8-ab2a-3b16f93ad4ae-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#e4450407-8cb9-4f3d-b5bc-463259447964-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#2e532d84-a45d-4c9f-9a8c-ca1b1c14fe20-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "https://quoteinvestigator.com/author/garson/",
+            "text": "quoteresearch"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+            "text": "December 6, 2012January 10, 2025"
+          },
+          {
+            "url": "https://quoteinvestigator.com/category/yogi-berra/",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "https://quoteinvestigator.com/tag/yogi-berra/",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/04/those-who-mind/",
+            "text": "Previous Post Previous post: Quote Origin: Those Who Mind Don’t Matter, and Those Who Matter Don’t Mind"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/11/cannot-read/",
+            "text": "Next Post Next post: Quote Origin: The Man Who Does Not Read Has No Advantage Over the Man Who Cannot Read"
+          },
+          {
+            "url": "https://quoteinvestigator.com/",
+            "text": "Quote Investigator®"
+          },
+          {
+            "url": "https://wordpress.org/",
+            "text": "\n\t\t\t\tProudly powered by WordPress.\t\t\t"
+          },
+          {
+            "url": "https://quoteinvestigator.com/privacy-policy/",
+            "text": "Privacy Policy"
+          }
+        ]
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "finalUrl": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "status": 200,
+        "path": "/private/tmp/r70-c-src-66467d7d1e88",
+        "sha256": "c4a8fdd1f019201c332224960d2710d8d031bff9b327d7f196f6ccbe31bf4660",
+        "fetchedAt": "2026-12-01T19:16:50.770310+00:00",
+        "links": [
+          {
+            "url": "#bodyContent",
+            "text": "Jump to content"
+          },
+          {
+            "url": "/wiki/Main_Page",
+            "text": "Main page"
+          },
+          {
+            "url": "/wiki/Wikiquote:Community_Portal",
+            "text": "Community portal"
+          },
+          {
+            "url": "/wiki/Wikiquote:Village_pump",
+            "text": "Village pump"
+          },
+          {
+            "url": "/wiki/Special:RecentChanges",
+            "text": "Recent changes"
+          },
+          {
+            "url": "/wiki/Special:Random",
+            "text": "Random page"
+          },
+          {
+            "url": "/wiki/Help:Contents",
+            "text": "Help"
+          },
+          {
+            "url": "/wiki/Wikiquote:Contact_us",
+            "text": "Contact Wikiquote"
+          },
+          {
+            "url": "/wiki/List_of_people_by_name",
+            "text": "People"
+          },
+          {
+            "url": "/wiki/List_of_literary_works",
+            "text": "Literary works"
+          },
+          {
+            "url": "/wiki/Category:Proverbs",
+            "text": "Proverbs"
+          },
+          {
+            "url": "/wiki/List_of_films",
+            "text": "Films"
+          },
+          {
+            "url": "/wiki/List_of_television_shows",
+            "text": "TV shows"
+          },
+          {
+            "url": "/wiki/Category:Themes",
+            "text": "Themes"
+          },
+          {
+            "url": "/wiki/Category:Categories",
+            "text": "Categories"
+          },
+          {
+            "url": "/wiki/Main_Page",
+            "text": "\n\t\n\t\n\t\t\n\t\n"
+          },
+          {
+            "url": "/wiki/Special:Search",
+            "text": "\n\nSearch\n\t"
+          },
+          {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikiquote.org&uselang=en",
+            "text": "Donate"
+          },
+          {
+            "url": "/w/index.php?title=Special:CreateAccount&returnto=Yogi+Berra",
+            "text": "Create account"
+          },
+          {
+            "url": "/w/index.php?title=Special:UserLogin&returnto=Yogi+Berra",
+            "text": "Log in"
+          },
+          {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikiquote.org&uselang=en",
+            "text": "\n\nDonate"
+          },
+          {
+            "url": "/w/index.php?title=Special:CreateAccount&returnto=Yogi+Berra",
+            "text": "\n\nCreate account"
+          },
+          {
+            "url": "/w/index.php?title=Special:UserLogin&returnto=Yogi+Berra",
+            "text": "\n\nLog in"
+          },
+          {
+            "url": "#",
+            "text": "\n\t\t\t\tBeginning\n\t\t\t"
+          },
+          {
+            "url": "#Quotes",
+            "text": "\n\t\t\t\n\t\t\t\t1\n\t\t\t\tQuotes\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#Yogiisms",
+            "text": "\n\t\t\t\t\n\t\t\t\t\t1.1\n\t\t\t\t\tYogiisms\n\t\t\t\t\n\t\t\t"
+          },
+          {
+            "url": "#Disputed",
+            "text": "\n\t\t\t\n\t\t\t\t2\n\t\t\t\tDisputed\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#Misattributed",
+            "text": "\n\t\t\t\t\n\t\t\t\t\t2.1\n\t\t\t\t\tMisattributed\n\t\t\t\t\n\t\t\t"
+          },
+          {
+            "url": "#Quotes_about_Berra",
+            "text": "\n\t\t\t\n\t\t\t\t3\n\t\t\t\tQuotes about Berra\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#External_links",
+            "text": "\n\t\t\t\n\t\t\t\t4\n\t\t\t\tExternal links\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "https://bg.wikiquote.org/wiki/%D0%99%D0%BE%D0%B3%D0%B8_%D0%91%D0%B5%D1%80%D0%B0",
+            "text": "Български"
+          },
+          {
+            "url": "https://de.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Deutsch"
+          },
+          {
+            "url": "https://es.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Español"
+          },
+          {
+            "url": "https://gl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Galego"
+          },
+          {
+            "url": "https://he.wikiquote.org/wiki/%D7%99%D7%95%D7%92%D7%99_%D7%91%D7%A8%D7%94",
+            "text": "עברית"
+          },
+          {
+            "url": "https://it.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Italiano"
+          },
+          {
+            "url": "https://ja.wikiquote.org/wiki/%E3%83%A8%E3%82%AE%E3%83%BB%E3%83%99%E3%83%A9",
+            "text": "日本語"
+          },
+          {
+            "url": "https://ko.wikiquote.org/wiki/%EC%9A%94%EA%B8%B0_%EB%B2%A0%EB%9D%BC",
+            "text": "한국어"
+          },
+          {
+            "url": "https://pl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Polski"
+          },
+          {
+            "url": "https://ru.wikiquote.org/wiki/%D0%99%D0%BE%D0%B3%D0%B8_%D0%91%D0%B5%D1%80%D1%80%D0%B0",
+            "text": "Русский"
+          },
+          {
+            "url": "https://sl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Slovenščina"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q367566#sitelinks-wikiquote",
+            "text": "Edit links"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "Page"
+          },
+          {
+            "url": "/wiki/Talk:Yogi_Berra",
+            "text": "Discussion"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "Read"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit",
+            "text": "Edit"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=history",
+            "text": "View history"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "\n\nRead"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit",
+            "text": "\n\nEdit"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=history",
+            "text": "\n\nView history"
+          },
+          {
+            "url": "/wiki/Special:WhatLinksHere/Yogi_Berra",
+            "text": "What links here"
+          },
+          {
+            "url": "/wiki/Special:RecentChangesLinked/Yogi_Berra",
+            "text": "Related changes"
+          },
+          {
+            "url": "//commons.wikimedia.org/wiki/Special:UploadWizard",
+            "text": "Upload file"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&oldid=3915169",
+            "text": "Permanent link"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=info",
+            "text": "Page information"
+          },
+          {
+            "url": "/w/index.php?title=Special:CiteThisPage&page=Yogi_Berra&id=3915169&wpFormIdentifier=titleform",
+            "text": "Cite this page"
+          },
+          {
+            "url": "/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikiquote.org%2Fwiki%2FYogi_Berra",
+            "text": "Get shortened URL"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&useparsoid=0",
+            "text": "Switch to legacy parser"
+          },
+          {
+            "url": "/w/index.php?title=Special:Book&bookcmd=book_creator&referer=Yogi+Berra",
+            "text": "Create a book"
+          },
+          {
+            "url": "/w/index.php?title=Special:DownloadAsPdf&page=Yogi_Berra&action=show-download-screen",
+            "text": "Download as PDF"
+          },
+          {
+            "url": "javascript:print();",
+            "text": "Printable version"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/Category:Yogi_Berra",
+            "text": "Wikimedia Commons"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi_Berra",
+            "text": "Wikipedia"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q367566",
+            "text": "Wikidata item"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1956.png",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:1953_Bowman_Yogi_Berra_(cropped).jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi%20Berra",
+            "text": "Lawrence Peter \"Yogi\" Berra"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/May_12",
+            "text": "May 12"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/1925",
+            "text": "1925"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/September_22",
+            "text": "September 22"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/2015",
+            "text": "2015"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Manager",
+            "text": "manager"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_baseball_(B)#bad-ball_hitter",
+            "text": "bad-ball hitting"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/clutch%20hitting",
+            "text": "ability to perform in the clutch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Zen_proverbs",
+            "text": "Zen koans"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Malapropism",
+            "text": "malapropisms"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=1",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Danny_Murtaugh_1949_Bowman.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1949%20Major%20League%20Baseball%20All-Star%20Game",
+            "text": "All-Star-Game"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/69696307/",
+            "text": "\"Point Blank\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The%20Hill,%20St.%20Louis",
+            "text": "the Hill"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=ykIaAAAAIBAJ&sjid=tCMEAAAAIBAJ&pg=6640%2C6523488",
+            "text": "\"Yogi Credits Dickey For His Climb\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Al%20Abrams",
+            "text": "Al Abrams"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=kpJRAAAAIBAJ&sjid=pGoDAAAAIBAJ&pg=1705%2C4055373",
+            "text": "\"Sidelight on Sports: A New One on Yogi\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=PYlOAAAAIBAJ&sjid=ggAEAAAAIBAJ&pg=3406%2C3629240",
+            "text": "\"Hogan Isn't Done, Warns Little; How Does Berra Like School? Closed, Naturally\""
+          },
+          {
+            "url": "https://en.wiktionary.org/wiki/kindling",
+            "text": "kindling"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Fred%20Hutchinson",
+            "text": "Fred Hutchinson"
+          },
+          {
+            "url": "https://archive.org/details/sim_sports-illustrated_1957-08-26_7_9/page/34/mode/2up?q=%22always+know+how+hutch+did%22",
+            "text": "\"In Sunshine or Shadow,\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Rock%20Hudson",
+            "text": "Rock Hudson"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/12048270/",
+            "text": "\"Yogi Battles Third and Finds It Hot\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1949_World_Series#Game_5",
+            "text": "the playoff game"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Vic%20Raschi",
+            "text": "Raschi"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Toots%20Shor",
+            "text": "Toots Shor"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Lopat",
+            "text": "Lopat"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Danny%20Murtaugh",
+            "text": "Danny Murtaugh"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=pMAbAAAAIBAJ&sjid=kU4EAAAAIBAJ&pg=2519%2C1822388",
+            "text": "\"The Village Smithyː Bobby Bragan Gets Good Seat To See 'My Boys' In Series; Yogi 'Better Looking' Than Danny\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/1960_World_Series",
+            "text": "1960 World Series"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=PtpaAAAAIBAJ&sjid=uWwDAAAAIBAJ&pg=3807%2C3562090",
+            "text": "\"We Flattened 'Em, Yet We're Only Tied'\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Alex%20Kellner",
+            "text": "Alex Kellner"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Phil%20Rizzuto",
+            "text": "Phil"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/National%20Baseball%20Hall%20of%20Fame%20and%20Museum",
+            "text": "Hall of Fame"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Roger%20Maris",
+            "text": "Maris"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=2",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:HOF_Berra_Yogi_plaque.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bill%20Dickey",
+            "text": "Dickey"
+          },
+          {
+            "url": "http://www.mediafire.com/view/byo24p3a4kb04p7/.png",
+            "text": "\"This Morning\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743237684",
+            "text": "ISBN 0743237684"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1969.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikiquote:Citing_sources",
+            "text": "citation needed"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikiquote:Citing_sources",
+            "text": "citation needed"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yankee%20Stadium",
+            "text": "Yankee Stadium"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/New%20York%20Yankees",
+            "text": "Yankees"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/9780470079928",
+            "text": "ISBN 9780470079928"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=3",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2014/10/30/stop-em/",
+            "text": "http://quoteinvestigator.com/2014/10/30/stop-em/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Déjà_vu",
+            "text": "déjà vu"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/08/deja-vu-again/",
+            "text": "http://quoteinvestigator.com/2013/10/08/deja-vu-again/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Danny%20Ozark",
+            "text": "Danny Ozark"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jim%20Wohlford",
+            "text": "Jim Wohlford"
+          },
+          {
+            "url": "http://articles.chicagotribune.com/2003-09-21/features/0309210321_1_notable-quotables-words-contracts",
+            "text": "Words of Wisdom - Former Big Leaguer Jim Wohlford - Took the words right out of his mouth"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Chicago_Tribune?action=edit&redlink=1",
+            "text": "Chicago Tribune"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Barry%20Popik",
+            "text": "Barry Popik"
+          },
+          {
+            "url": "http://www.barrypopik.com/index.php/new_york_city/entry/baseball_is_ninety_percent_mental_and_the_other_half_is_physical/",
+            "text": "Entry dated September 23, 2015"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=4",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Punch%20(magazine)",
+            "text": "Punch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb",
+            "text": "Nassim Nicholas Taleb"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Walter%20Savitch",
+            "text": "Walter J. Savitch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Jan_L._A._van_de_Snepscheut",
+            "text": "Jan L. A. van de Snepscheut"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Anonymous",
+            "text": "anonymous"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/13/anon-letter/",
+            "text": "Quote Investigator"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/20/no-predict/",
+            "text": "http://quoteinvestigator.com/2013/10/20/no-predict/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0-7611-1090-9",
+            "text": "ISBN 0-7611-1090-9"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2014/08/29/too-crowded/",
+            "text": "http://quoteinvestigator.com/2014/08/29/too-crowded/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/07/25/fork-road/",
+            "text": "http://quoteinvestigator.com/2013/07/25/fork-road/"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=5",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Dale_Berra_Pirates.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1981.JPG",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Newk"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roy_Campanella",
+            "text": "Roy Campanella"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Paul_Richards_1953.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Dale%20Berra",
+            "text": "Dale Berra"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=zEENAAAAIBAJ&sjid=n20DAAAAIBAJ&pg=7039%2C5582222&dq=similarities-different",
+            "text": "\"Berra: A Name for Himself\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Newk"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mickey%20Mantle",
+            "text": "Mantle"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roy_Campanella",
+            "text": "Roy Campanella"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1956_World_Series#Game_7",
+            "text": "Game 7 of the 1956 World Series"
+          },
+          {
+            "url": "https://books.google.com/books?id=ri5p1xDVnzkC&pg=PT63&lpg=PT63&dq=%22Sure+his+control+wasn't+perfect%22&source=bl&ots=oOjWZ1r5AE&sig=ItFu3PYkrFzrCu2NlNeBeo-y_D0&hl=en&sa=X&ved=0CBQQ6AEwAGoVChMI6NDjrt-NyAIVCJ2ACh0AFwDk#v=onepage&q=%22Sure%20his%20control%20wasn't%20perfect%22&f=false",
+            "text": "Yogi Berra: An American Original"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Samuel_Goldwyn",
+            "text": "Sam Goldwyn"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jimmy%20Cannon",
+            "text": "Jimmy Cannon"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Del%20Crandall",
+            "text": "Del Crandall"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Lou_Gehrig",
+            "text": "Lou Gehrig"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Don Newcombe"
+          },
+          {
+            "url": "https://books.google.com/books?id=ri5p1xDVnzkC&pg=PT62&lpg=PT62&dq=%22This+gave+Yogi+10+RBIs%22&source=bl&ots=oOjWZ1s8EG&sig=dNEosrzsMla5HoPjTQjJ7PGj-Uo&hl=en&sa=X&ved=0CBQQ6AEwAGoVChMIo6bdruSNyAIVCfI-Ch1wDQkN#v=onepage&q=%22This%20gave%20Yogi%2010%20RBIs%22&f=false",
+            "text": "record-breaking performance"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1956%20World%20Series",
+            "text": "1956 World Series"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Dizzy%20Dean",
+            "text": "Dizzy Dean"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1955%20World%20Series",
+            "text": "1955 World Series"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/12395005/",
+            "text": "\"Yanks Lack Punch, Says Dean\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Detroit%20Tigers",
+            "text": "Tigers"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bill%20Dickey",
+            "text": "Bill Dickey"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bob%20Friend",
+            "text": "Bob Friend"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=uqcfAAAAIBAJ&sjid=VtYEAAAAIBAJ&pg=943%2C1350340",
+            "text": "\"Garagiola Looks At His Best Friend Yogi\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Vic%20Raschi",
+            "text": "Raschi"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Allie%20Reynolds",
+            "text": "Reynolds"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Lopat",
+            "text": "Lopat"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The%20Hill,St.%20Louis",
+            "text": "The Hill"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Harry%20Grayson",
+            "text": "Harry Grayson"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Hector%20Lopez",
+            "text": "Hector Lopez"
+          },
+          {
+            "url": "https://books.google.com/books?id=r_rfS1mKpacC&pg=PA31&dq=%22yogi+had+the+fastest+bat%22&hl=en&sa=X&ved=0CCUQ6AEwAWoVChMI9evvmfSQyAIVhxg-Ch3OEQ32#v=onepage&q=%22yogi%20had%20the%20fastest%20bat%22&f=false",
+            "text": "The 50 Greatest Players in New York Yankees History"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mel%20Ott",
+            "text": "Ottie"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Larry%20MacPhail",
+            "text": "Larry MacPhail"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=0QcqAAAAIBAJ&sjid=9CgEAAAAIBAJ&pg=7256%2C3878965",
+            "text": "\"Yogi Berra's Humor—a Story With a Catch\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mel%20Ott",
+            "text": "Mel Ott"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Horace%20Stoneham",
+            "text": "Horace Stoneham"
+          },
+          {
+            "url": "http://archives.chicagotribune.com/1984/02/24/page/53/article/in-the-wake-of-the-news",
+            "text": "\"In the Wake of the News: Yogi Sitting Pretty in Yanks' Hot Seat\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Del%20Rice",
+            "text": "Del  Rice"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Paul%20Richards%20(baseball)",
+            "text": "Paul Richards"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Phil%20Rizzuto",
+            "text": "Phil Rizzuto"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Spec%20Shea",
+            "text": "Frank Shea"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Al%20Rosen",
+            "text": "Rosen"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Early%20Wynn",
+            "text": "Early Wynn"
+          },
+          {
+            "url": "https://books.google.com/books?id=W-EI-7OhJ9QC&pg=PA174",
+            "text": "October Men: Reggie Jackson, George Steinbrenner, Billy Martin, and the Yankees' Miraculous Finish in 1978"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roberto_Clemente",
+            "text": "Clemente"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Yost",
+            "text": "Eddie Yost"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=sFAfAAAAIBAJ&sjid=2dEEAAAAIBAJ&pg=3450%2C5574563",
+            "text": "baseball's \"Walking Man\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Glossary%20of%20baseball%20(B)#bad-ball_hitter",
+            "text": "bad-ball hitters"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=6",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Wikipedia-logo-v2.svg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikipedia",
+            "text": "Wikipedia"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi%20Berra",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "http://www.yogiberra.com",
+            "text": "Yogi Berra.com"
+          },
+          {
+            "url": "http://www.yogiberramuseum.org",
+            "text": "Yogi Berra Museum & Learning Center"
+          },
+          {
+            "url": "https://en.wikiquote.org/w/index.php?title=Yogi_Berra&oldid=3915169",
+            "text": "https://en.wikiquote.org/w/index.php?title=Yogi_Berra&oldid=3915169"
+          },
+          {
+            "url": "/wiki/Special:Categories",
+            "text": "Categories"
+          },
+          {
+            "url": "/wiki/Category:Baseball_players_from_the_United_States",
+            "text": "Baseball players from the United States"
+          },
+          {
+            "url": "/wiki/Category:Baseball_coaches_from_the_United_States",
+            "text": "Baseball coaches from the United States"
+          },
+          {
+            "url": "/wiki/Category:Non-fiction_authors_from_the_United_States",
+            "text": "Non-fiction authors from the United States"
+          },
+          {
+            "url": "/wiki/Category:People_from_St._Louis",
+            "text": "People from St. Louis"
+          },
+          {
+            "url": "/wiki/Category:1925_births",
+            "text": "1925 births"
+          },
+          {
+            "url": "/wiki/Category:2015_deaths",
+            "text": "2015 deaths"
+          },
+          {
+            "url": "/wiki/Category:Presidential_Medal_of_Freedom_recipients",
+            "text": "Presidential Medal of Freedom recipients"
+          },
+          {
+            "url": "/wiki/Category:National_Baseball_Hall_of_Fame_inductees",
+            "text": "National Baseball Hall of Fame inductees"
+          },
+          {
+            "url": "/wiki/Category:Articles_with_unsourced_statements",
+            "text": "Articles with unsourced statements"
+          },
+          {
+            "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid",
+            "text": "Parsoid"
+          },
+          {
+            "url": "//creativecommons.org/licenses/by-sa/4.0/",
+            "text": "Creative Commons Attribution-ShareAlike License"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use",
+            "text": "Terms of Use"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+            "text": "Privacy Policy."
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+            "text": "Privacy policy"
+          },
+          {
+            "url": "/wiki/Wikiquote:About",
+            "text": "About Wikiquote"
+          },
+          {
+            "url": "/wiki/Wikiquote:General_disclaimer",
+            "text": "Disclaimers"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information",
+            "text": "Legal & safety contacts"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct",
+            "text": "Code of Conduct"
+          },
+          {
+            "url": "https://developer.wikimedia.org",
+            "text": "Developers"
+          },
+          {
+            "url": "https://stats.wikimedia.org/#/en.wikiquote.org",
+            "text": "Statistics"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement",
+            "text": "Cookie statement"
+          },
+          {
+            "url": "//en.wikiquote.org/w/index.php?title=Yogi_Berra&mobileaction=toggle_view_mobile",
+            "text": "Mobile view"
+          },
+          {
+            "url": "https://www.wikimedia.org/",
+            "text": ""
+          },
+          {
+            "url": "https://www.mediawiki.org/",
+            "text": ""
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\nAdd topic\n\t\t\t"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Primary1998/2002books,1973newspaperand1937journalnotdirectlyinspected;thepageaccuratelydisclosesthatsourcedsecondarywitnesseswereread.",
+      "Originalinitialfindingspreservedat/private/tmp/r70-graves-existing-review-c.json."
+    ],
+    "repoEdits": false
+  },
+  "finalRecheck": {
+    "status": "FINAL_COMPLETE",
+    "agent": "/root/harvest_nov30_c",
+    "completedAt": "2026-12-01T19:22:41.345652+00:00",
+    "rows": [
+      {
+        "slug": "the-future-aint-what-it-used-to-be",
+        "verdict": "PASS",
+        "recordSha256": "4ed68108426a39344fdfff4207d2e5258329b0c3264a49a7b80b752b0f02a22a",
+        "htmlSha256": "f32f9f561c5c31f6aff0e92a0a52f3c95a222c8f0c2dd6e23efc94658c1a8533",
+        "issues": [],
+        "checkedSurfaces": [
+          "Full rendered page and record read in round 1; final changed metadata/schema re-read",
+          "Quotation creator Unknown, scoped verdict note, no dateCreated",
+          "ClaimReview 5 expressly concerns recorded later use, not coinage",
+          "FAQ and card preserve source limits",
+          "Portable credit qualified",
+          "Both 1937 source coauthors retained separately from author identity",
+          "2002 Wikiquote witness and 1998 QI claim accurately distinguished",
+          "Synthetic joint-author directory absent"
+        ],
+        "sourceSupport": "Fresh QI and Wikiquote bodies independently fetched and read. QI’s 1998 book claim and Wikiquote’s 2002 exact-sentence citation support recorded later use. The 1973 colloquial attestation does not establish coinage."
+      }
+    ],
+    "issues": [],
+    "resolvedFindings": {
+      "originalReview": "/private/tmp/r70-graves-existing-review-c.json",
+      "round1": "/private/tmp/r70-graves-existing-recheck-c-round1.json",
+      "allConfirmedFindingsResolved": true,
+      "round1MediumSchemaScopeResolved": true,
+      "round1MinorMetadataScopeResolved": true
+    },
+    "sources": [
+      {
+        "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "finalUrl": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+        "status": 200,
+        "path": "/private/tmp/r70-c-src-ee91d29d9894",
+        "sha256": "a2d64ff18d53750ef4cfe3c69b53c01a7738059464fb46c8aab3008148582123",
+        "fetchedAt": "2026-12-01T19:16:50.802944+00:00",
+        "links": [
+          {
+            "url": "#content",
+            "text": "\n\t\tSkip to content\t"
+          },
+          {
+            "url": "https://quoteinvestigator.com/",
+            "text": "Quote Investigator®"
+          },
+          {
+            "url": "https://quoteinvestigator.com/search/",
+            "text": "Search"
+          },
+          {
+            "url": "https://quoteinvestigator.com/about/",
+            "text": "About the Website"
+          },
+          {
+            "url": "https://quoteinvestigator.com/resources/",
+            "text": "Resources"
+          },
+          {
+            "url": "https://quoteinvestigator.com/media/",
+            "text": "Media Coverage"
+          },
+          {
+            "url": "https://quoteinvestigator.com/privacy-policy/",
+            "text": "Privacy Policy"
+          },
+          {
+            "url": "https://quoteinvestigator.com/cookie-policy/",
+            "text": "Cookie Policy"
+          },
+          {
+            "url": "https://quoteinvestigator.com/author/garson/",
+            "text": "quoteresearch"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+            "text": "December 6, 2012January 10, 2025"
+          },
+          {
+            "url": "#c9d21c4c-a4fd-4e8a-819b-e2de5a4fe40a",
+            "text": "1"
+          },
+          {
+            "url": "#3ee44168-ae16-460c-8d7f-19cc71efc855",
+            "text": "2"
+          },
+          {
+            "url": "#bcbd93fd-0b6f-41e3-bf6d-07959f2b746a",
+            "text": "3"
+          },
+          {
+            "url": "#c05b8670-e964-494b-a081-011ee194c0cb",
+            "text": "4"
+          },
+          {
+            "url": "#b5c0ff70-3913-4372-8e5d-0a610afa61a2",
+            "text": "5"
+          },
+          {
+            "url": "#26a69f1d-068b-41b8-ab2a-3b16f93ad4ae",
+            "text": "6"
+          },
+          {
+            "url": "#e4450407-8cb9-4f3d-b5bc-463259447964",
+            "text": "7"
+          },
+          {
+            "url": "#2e532d84-a45d-4c9f-9a8c-ca1b1c14fe20",
+            "text": "8"
+          },
+          {
+            "url": "#c9d21c4c-a4fd-4e8a-819b-e2de5a4fe40a-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#3ee44168-ae16-460c-8d7f-19cc71efc855-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#bcbd93fd-0b6f-41e3-bf6d-07959f2b746a-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "http://www.jstor.org/stable/2018865",
+            "text": "link"
+          },
+          {
+            "url": "#c05b8670-e964-494b-a081-011ee194c0cb-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#b5c0ff70-3913-4372-8e5d-0a610afa61a2-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#26a69f1d-068b-41b8-ab2a-3b16f93ad4ae-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#e4450407-8cb9-4f3d-b5bc-463259447964-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "#2e532d84-a45d-4c9f-9a8c-ca1b1c14fe20-link",
+            "text": "↩︎"
+          },
+          {
+            "url": "https://quoteinvestigator.com/author/garson/",
+            "text": "quoteresearch"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/06/future-not-used/",
+            "text": "December 6, 2012January 10, 2025"
+          },
+          {
+            "url": "https://quoteinvestigator.com/category/yogi-berra/",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "https://quoteinvestigator.com/tag/yogi-berra/",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/04/those-who-mind/",
+            "text": "Previous Post Previous post: Quote Origin: Those Who Mind Don’t Matter, and Those Who Matter Don’t Mind"
+          },
+          {
+            "url": "https://quoteinvestigator.com/2012/12/11/cannot-read/",
+            "text": "Next Post Next post: Quote Origin: The Man Who Does Not Read Has No Advantage Over the Man Who Cannot Read"
+          },
+          {
+            "url": "https://quoteinvestigator.com/",
+            "text": "Quote Investigator®"
+          },
+          {
+            "url": "https://wordpress.org/",
+            "text": "\n\t\t\t\tProudly powered by WordPress.\t\t\t"
+          },
+          {
+            "url": "https://quoteinvestigator.com/privacy-policy/",
+            "text": "Privacy Policy"
+          }
+        ]
+      },
+      {
+        "url": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "finalUrl": "https://en.wikiquote.org/wiki/Yogi_Berra",
+        "status": 200,
+        "path": "/private/tmp/r70-c-src-66467d7d1e88",
+        "sha256": "c4a8fdd1f019201c332224960d2710d8d031bff9b327d7f196f6ccbe31bf4660",
+        "fetchedAt": "2026-12-01T19:16:50.770310+00:00",
+        "links": [
+          {
+            "url": "#bodyContent",
+            "text": "Jump to content"
+          },
+          {
+            "url": "/wiki/Main_Page",
+            "text": "Main page"
+          },
+          {
+            "url": "/wiki/Wikiquote:Community_Portal",
+            "text": "Community portal"
+          },
+          {
+            "url": "/wiki/Wikiquote:Village_pump",
+            "text": "Village pump"
+          },
+          {
+            "url": "/wiki/Special:RecentChanges",
+            "text": "Recent changes"
+          },
+          {
+            "url": "/wiki/Special:Random",
+            "text": "Random page"
+          },
+          {
+            "url": "/wiki/Help:Contents",
+            "text": "Help"
+          },
+          {
+            "url": "/wiki/Wikiquote:Contact_us",
+            "text": "Contact Wikiquote"
+          },
+          {
+            "url": "/wiki/List_of_people_by_name",
+            "text": "People"
+          },
+          {
+            "url": "/wiki/List_of_literary_works",
+            "text": "Literary works"
+          },
+          {
+            "url": "/wiki/Category:Proverbs",
+            "text": "Proverbs"
+          },
+          {
+            "url": "/wiki/List_of_films",
+            "text": "Films"
+          },
+          {
+            "url": "/wiki/List_of_television_shows",
+            "text": "TV shows"
+          },
+          {
+            "url": "/wiki/Category:Themes",
+            "text": "Themes"
+          },
+          {
+            "url": "/wiki/Category:Categories",
+            "text": "Categories"
+          },
+          {
+            "url": "/wiki/Main_Page",
+            "text": "\n\t\n\t\n\t\t\n\t\n"
+          },
+          {
+            "url": "/wiki/Special:Search",
+            "text": "\n\nSearch\n\t"
+          },
+          {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikiquote.org&uselang=en",
+            "text": "Donate"
+          },
+          {
+            "url": "/w/index.php?title=Special:CreateAccount&returnto=Yogi+Berra",
+            "text": "Create account"
+          },
+          {
+            "url": "/w/index.php?title=Special:UserLogin&returnto=Yogi+Berra",
+            "text": "Log in"
+          },
+          {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikiquote.org&uselang=en",
+            "text": "\n\nDonate"
+          },
+          {
+            "url": "/w/index.php?title=Special:CreateAccount&returnto=Yogi+Berra",
+            "text": "\n\nCreate account"
+          },
+          {
+            "url": "/w/index.php?title=Special:UserLogin&returnto=Yogi+Berra",
+            "text": "\n\nLog in"
+          },
+          {
+            "url": "#",
+            "text": "\n\t\t\t\tBeginning\n\t\t\t"
+          },
+          {
+            "url": "#Quotes",
+            "text": "\n\t\t\t\n\t\t\t\t1\n\t\t\t\tQuotes\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#Yogiisms",
+            "text": "\n\t\t\t\t\n\t\t\t\t\t1.1\n\t\t\t\t\tYogiisms\n\t\t\t\t\n\t\t\t"
+          },
+          {
+            "url": "#Disputed",
+            "text": "\n\t\t\t\n\t\t\t\t2\n\t\t\t\tDisputed\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#Misattributed",
+            "text": "\n\t\t\t\t\n\t\t\t\t\t2.1\n\t\t\t\t\tMisattributed\n\t\t\t\t\n\t\t\t"
+          },
+          {
+            "url": "#Quotes_about_Berra",
+            "text": "\n\t\t\t\n\t\t\t\t3\n\t\t\t\tQuotes about Berra\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "#External_links",
+            "text": "\n\t\t\t\n\t\t\t\t4\n\t\t\t\tExternal links\n\t\t\t\n\t\t"
+          },
+          {
+            "url": "https://bg.wikiquote.org/wiki/%D0%99%D0%BE%D0%B3%D0%B8_%D0%91%D0%B5%D1%80%D0%B0",
+            "text": "Български"
+          },
+          {
+            "url": "https://de.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Deutsch"
+          },
+          {
+            "url": "https://es.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Español"
+          },
+          {
+            "url": "https://gl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Galego"
+          },
+          {
+            "url": "https://he.wikiquote.org/wiki/%D7%99%D7%95%D7%92%D7%99_%D7%91%D7%A8%D7%94",
+            "text": "עברית"
+          },
+          {
+            "url": "https://it.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Italiano"
+          },
+          {
+            "url": "https://ja.wikiquote.org/wiki/%E3%83%A8%E3%82%AE%E3%83%BB%E3%83%99%E3%83%A9",
+            "text": "日本語"
+          },
+          {
+            "url": "https://ko.wikiquote.org/wiki/%EC%9A%94%EA%B8%B0_%EB%B2%A0%EB%9D%BC",
+            "text": "한국어"
+          },
+          {
+            "url": "https://pl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Polski"
+          },
+          {
+            "url": "https://ru.wikiquote.org/wiki/%D0%99%D0%BE%D0%B3%D0%B8_%D0%91%D0%B5%D1%80%D1%80%D0%B0",
+            "text": "Русский"
+          },
+          {
+            "url": "https://sl.wikiquote.org/wiki/Yogi_Berra",
+            "text": "Slovenščina"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q367566#sitelinks-wikiquote",
+            "text": "Edit links"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "Page"
+          },
+          {
+            "url": "/wiki/Talk:Yogi_Berra",
+            "text": "Discussion"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "Read"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit",
+            "text": "Edit"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=history",
+            "text": "View history"
+          },
+          {
+            "url": "/wiki/Yogi_Berra",
+            "text": "\n\nRead"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit",
+            "text": "\n\nEdit"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=history",
+            "text": "\n\nView history"
+          },
+          {
+            "url": "/wiki/Special:WhatLinksHere/Yogi_Berra",
+            "text": "What links here"
+          },
+          {
+            "url": "/wiki/Special:RecentChangesLinked/Yogi_Berra",
+            "text": "Related changes"
+          },
+          {
+            "url": "//commons.wikimedia.org/wiki/Special:UploadWizard",
+            "text": "Upload file"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&oldid=3915169",
+            "text": "Permanent link"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=info",
+            "text": "Page information"
+          },
+          {
+            "url": "/w/index.php?title=Special:CiteThisPage&page=Yogi_Berra&id=3915169&wpFormIdentifier=titleform",
+            "text": "Cite this page"
+          },
+          {
+            "url": "/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikiquote.org%2Fwiki%2FYogi_Berra",
+            "text": "Get shortened URL"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&useparsoid=0",
+            "text": "Switch to legacy parser"
+          },
+          {
+            "url": "/w/index.php?title=Special:Book&bookcmd=book_creator&referer=Yogi+Berra",
+            "text": "Create a book"
+          },
+          {
+            "url": "/w/index.php?title=Special:DownloadAsPdf&page=Yogi_Berra&action=show-download-screen",
+            "text": "Download as PDF"
+          },
+          {
+            "url": "javascript:print();",
+            "text": "Printable version"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/Category:Yogi_Berra",
+            "text": "Wikimedia Commons"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi_Berra",
+            "text": "Wikipedia"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q367566",
+            "text": "Wikidata item"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1956.png",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:1953_Bowman_Yogi_Berra_(cropped).jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi%20Berra",
+            "text": "Lawrence Peter \"Yogi\" Berra"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/May_12",
+            "text": "May 12"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/1925",
+            "text": "1925"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/September_22",
+            "text": "September 22"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/2015",
+            "text": "2015"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Manager",
+            "text": "manager"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_baseball_(B)#bad-ball_hitter",
+            "text": "bad-ball hitting"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/clutch%20hitting",
+            "text": "ability to perform in the clutch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Zen_proverbs",
+            "text": "Zen koans"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Malapropism",
+            "text": "malapropisms"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=1",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Danny_Murtaugh_1949_Bowman.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1949%20Major%20League%20Baseball%20All-Star%20Game",
+            "text": "All-Star-Game"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/69696307/",
+            "text": "\"Point Blank\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The%20Hill,%20St.%20Louis",
+            "text": "the Hill"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=ykIaAAAAIBAJ&sjid=tCMEAAAAIBAJ&pg=6640%2C6523488",
+            "text": "\"Yogi Credits Dickey For His Climb\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Al%20Abrams",
+            "text": "Al Abrams"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=kpJRAAAAIBAJ&sjid=pGoDAAAAIBAJ&pg=1705%2C4055373",
+            "text": "\"Sidelight on Sports: A New One on Yogi\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=PYlOAAAAIBAJ&sjid=ggAEAAAAIBAJ&pg=3406%2C3629240",
+            "text": "\"Hogan Isn't Done, Warns Little; How Does Berra Like School? Closed, Naturally\""
+          },
+          {
+            "url": "https://en.wiktionary.org/wiki/kindling",
+            "text": "kindling"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Fred%20Hutchinson",
+            "text": "Fred Hutchinson"
+          },
+          {
+            "url": "https://archive.org/details/sim_sports-illustrated_1957-08-26_7_9/page/34/mode/2up?q=%22always+know+how+hutch+did%22",
+            "text": "\"In Sunshine or Shadow,\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Rock%20Hudson",
+            "text": "Rock Hudson"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/12048270/",
+            "text": "\"Yogi Battles Third and Finds It Hot\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1949_World_Series#Game_5",
+            "text": "the playoff game"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Vic%20Raschi",
+            "text": "Raschi"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Toots%20Shor",
+            "text": "Toots Shor"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Lopat",
+            "text": "Lopat"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Danny%20Murtaugh",
+            "text": "Danny Murtaugh"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=pMAbAAAAIBAJ&sjid=kU4EAAAAIBAJ&pg=2519%2C1822388",
+            "text": "\"The Village Smithyː Bobby Bragan Gets Good Seat To See 'My Boys' In Series; Yogi 'Better Looking' Than Danny\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/1960_World_Series",
+            "text": "1960 World Series"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=PtpaAAAAIBAJ&sjid=uWwDAAAAIBAJ&pg=3807%2C3562090",
+            "text": "\"We Flattened 'Em, Yet We're Only Tied'\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Alex%20Kellner",
+            "text": "Alex Kellner"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Phil%20Rizzuto",
+            "text": "Phil"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/National%20Baseball%20Hall%20of%20Fame%20and%20Museum",
+            "text": "Hall of Fame"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Roger%20Maris",
+            "text": "Maris"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=2",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:HOF_Berra_Yogi_plaque.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bill%20Dickey",
+            "text": "Dickey"
+          },
+          {
+            "url": "http://www.mediafire.com/view/byo24p3a4kb04p7/.png",
+            "text": "\"This Morning\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743237684",
+            "text": "ISBN 0743237684"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1969.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikiquote:Citing_sources",
+            "text": "citation needed"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikiquote:Citing_sources",
+            "text": "citation needed"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yankee%20Stadium",
+            "text": "Yankee Stadium"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/New%20York%20Yankees",
+            "text": "Yankees"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/9780470079928",
+            "text": "ISBN 9780470079928"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=3",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2014/10/30/stop-em/",
+            "text": "http://quoteinvestigator.com/2014/10/30/stop-em/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Déjà_vu",
+            "text": "déjà vu"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/08/deja-vu-again/",
+            "text": "http://quoteinvestigator.com/2013/10/08/deja-vu-again/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Danny%20Ozark",
+            "text": "Danny Ozark"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jim%20Wohlford",
+            "text": "Jim Wohlford"
+          },
+          {
+            "url": "http://articles.chicagotribune.com/2003-09-21/features/0309210321_1_notable-quotables-words-contracts",
+            "text": "Words of Wisdom - Former Big Leaguer Jim Wohlford - Took the words right out of his mouth"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Chicago_Tribune?action=edit&redlink=1",
+            "text": "Chicago Tribune"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Barry%20Popik",
+            "text": "Barry Popik"
+          },
+          {
+            "url": "http://www.barrypopik.com/index.php/new_york_city/entry/baseball_is_ninety_percent_mental_and_the_other_half_is_physical/",
+            "text": "Entry dated September 23, 2015"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=4",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Punch%20(magazine)",
+            "text": "Punch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb",
+            "text": "Nassim Nicholas Taleb"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Walter%20Savitch",
+            "text": "Walter J. Savitch"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Jan_L._A._van_de_Snepscheut",
+            "text": "Jan L. A. van de Snepscheut"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Anonymous",
+            "text": "anonymous"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/13/anon-letter/",
+            "text": "Quote Investigator"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/10/20/no-predict/",
+            "text": "http://quoteinvestigator.com/2013/10/20/no-predict/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0-7611-1090-9",
+            "text": "ISBN 0-7611-1090-9"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2014/08/29/too-crowded/",
+            "text": "http://quoteinvestigator.com/2014/08/29/too-crowded/"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0786867752",
+            "text": "ISBN 0786867752"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0743244532",
+            "text": "ISBN 0743244532"
+          },
+          {
+            "url": "http://quoteinvestigator.com/2013/07/25/fork-road/",
+            "text": "http://quoteinvestigator.com/2013/07/25/fork-road/"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=5",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Dale_Berra_Pirates.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Yogi_Berra_1981.JPG",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Newk"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roy_Campanella",
+            "text": "Roy Campanella"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Paul_Richards_1953.jpg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Dale%20Berra",
+            "text": "Dale Berra"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=zEENAAAAIBAJ&sjid=n20DAAAAIBAJ&pg=7039%2C5582222&dq=similarities-different",
+            "text": "\"Berra: A Name for Himself\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Newk"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mickey%20Mantle",
+            "text": "Mantle"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roy_Campanella",
+            "text": "Roy Campanella"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1956_World_Series#Game_7",
+            "text": "Game 7 of the 1956 World Series"
+          },
+          {
+            "url": "https://books.google.com/books?id=ri5p1xDVnzkC&pg=PT63&lpg=PT63&dq=%22Sure+his+control+wasn't+perfect%22&source=bl&ots=oOjWZ1r5AE&sig=ItFu3PYkrFzrCu2NlNeBeo-y_D0&hl=en&sa=X&ved=0CBQQ6AEwAGoVChMI6NDjrt-NyAIVCJ2ACh0AFwDk#v=onepage&q=%22Sure%20his%20control%20wasn't%20perfect%22&f=false",
+            "text": "Yogi Berra: An American Original"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Samuel_Goldwyn",
+            "text": "Sam Goldwyn"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Jimmy%20Cannon",
+            "text": "Jimmy Cannon"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Del%20Crandall",
+            "text": "Del Crandall"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Lou_Gehrig",
+            "text": "Lou Gehrig"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Don%20Newcombe",
+            "text": "Don Newcombe"
+          },
+          {
+            "url": "https://books.google.com/books?id=ri5p1xDVnzkC&pg=PT62&lpg=PT62&dq=%22This+gave+Yogi+10+RBIs%22&source=bl&ots=oOjWZ1s8EG&sig=dNEosrzsMla5HoPjTQjJ7PGj-Uo&hl=en&sa=X&ved=0CBQQ6AEwAGoVChMIo6bdruSNyAIVCfI-Ch1wDQkN#v=onepage&q=%22This%20gave%20Yogi%2010%20RBIs%22&f=false",
+            "text": "record-breaking performance"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1956%20World%20Series",
+            "text": "1956 World Series"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Dizzy%20Dean",
+            "text": "Dizzy Dean"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/1955%20World%20Series",
+            "text": "1955 World Series"
+          },
+          {
+            "url": "http://www.newspapers.com/newspage/12395005/",
+            "text": "\"Yanks Lack Punch, Says Dean\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Detroit%20Tigers",
+            "text": "Tigers"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bill%20Dickey",
+            "text": "Bill Dickey"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Bob%20Friend",
+            "text": "Bob Friend"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Joe%20Garagiola",
+            "text": "Joe Garagiola"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=uqcfAAAAIBAJ&sjid=VtYEAAAAIBAJ&pg=943%2C1350340",
+            "text": "\"Garagiola Looks At His Best Friend Yogi\""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Special:BookSources/0761110909",
+            "text": "ISBN 0761110909"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Vic%20Raschi",
+            "text": "Raschi"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Allie%20Reynolds",
+            "text": "Reynolds"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Lopat",
+            "text": "Lopat"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/The%20Hill,St.%20Louis",
+            "text": "The Hill"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Harry%20Grayson",
+            "text": "Harry Grayson"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2rEfAAAAIBAJ&sjid=PdcEAAAAIBAJ&pg=1965%2C6170607",
+            "text": "\"Raschi Was Best Hurler: Yogi\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Hector%20Lopez",
+            "text": "Hector Lopez"
+          },
+          {
+            "url": "https://books.google.com/books?id=r_rfS1mKpacC&pg=PA31&dq=%22yogi+had+the+fastest+bat%22&hl=en&sa=X&ved=0CCUQ6AEwAWoVChMI9evvmfSQyAIVhxg-Ch3OEQ32#v=onepage&q=%22yogi%20had%20the%20fastest%20bat%22&f=false",
+            "text": "The 50 Greatest Players in New York Yankees History"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mel%20Ott",
+            "text": "Ottie"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Larry%20MacPhail",
+            "text": "Larry MacPhail"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=0QcqAAAAIBAJ&sjid=9CgEAAAAIBAJ&pg=7256%2C3878965",
+            "text": "\"Yogi Berra's Humor—a Story With a Catch\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mel%20Ott",
+            "text": "Mel Ott"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Horace%20Stoneham",
+            "text": "Horace Stoneham"
+          },
+          {
+            "url": "http://archives.chicagotribune.com/1984/02/24/page/53/article/in-the-wake-of-the-news",
+            "text": "\"In the Wake of the News: Yogi Sitting Pretty in Yanks' Hot Seat\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Del%20Rice",
+            "text": "Del  Rice"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Paul%20Richards%20(baseball)",
+            "text": "Paul Richards"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Phil%20Rizzuto",
+            "text": "Phil Rizzuto"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=2ykxAAAAIBAJ&sjid=MhAEAAAAIBAJ&pg=4563%2C4702173",
+            "text": "\"Stupid, You Say?\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Spec%20Shea",
+            "text": "Frank Shea"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Al%20Rosen",
+            "text": "Rosen"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Early%20Wynn",
+            "text": "Early Wynn"
+          },
+          {
+            "url": "https://books.google.com/books?id=W-EI-7OhJ9QC&pg=PA174",
+            "text": "October Men: Reggie Jackson, George Steinbrenner, Billy Martin, and the Yankees' Miraculous Finish in 1978"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Roberto_Clemente",
+            "text": "Clemente"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eddie%20Yost",
+            "text": "Eddie Yost"
+          },
+          {
+            "url": "https://news.google.com/newspapers?id=sFAfAAAAIBAJ&sjid=2dEEAAAAIBAJ&pg=3450%2C5574563",
+            "text": "baseball's \"Walking Man\""
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Glossary%20of%20baseball%20(B)#bad-ball_hitter",
+            "text": "bad-ball hitters"
+          },
+          {
+            "url": "/w/index.php?title=Yogi_Berra&action=edit&section=6",
+            "text": "edit"
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/File:Wikipedia-logo-v2.svg",
+            "text": ""
+          },
+          {
+            "url": "https://en.wikiquote.org/wiki/Wikipedia",
+            "text": "Wikipedia"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Yogi%20Berra",
+            "text": "Yogi Berra"
+          },
+          {
+            "url": "http://www.yogiberra.com",
+            "text": "Yogi Berra.com"
+          },
+          {
+            "url": "http://www.yogiberramuseum.org",
+            "text": "Yogi Berra Museum & Learning Center"
+          },
+          {
+            "url": "https://en.wikiquote.org/w/index.php?title=Yogi_Berra&oldid=3915169",
+            "text": "https://en.wikiquote.org/w/index.php?title=Yogi_Berra&oldid=3915169"
+          },
+          {
+            "url": "/wiki/Special:Categories",
+            "text": "Categories"
+          },
+          {
+            "url": "/wiki/Category:Baseball_players_from_the_United_States",
+            "text": "Baseball players from the United States"
+          },
+          {
+            "url": "/wiki/Category:Baseball_coaches_from_the_United_States",
+            "text": "Baseball coaches from the United States"
+          },
+          {
+            "url": "/wiki/Category:Non-fiction_authors_from_the_United_States",
+            "text": "Non-fiction authors from the United States"
+          },
+          {
+            "url": "/wiki/Category:People_from_St._Louis",
+            "text": "People from St. Louis"
+          },
+          {
+            "url": "/wiki/Category:1925_births",
+            "text": "1925 births"
+          },
+          {
+            "url": "/wiki/Category:2015_deaths",
+            "text": "2015 deaths"
+          },
+          {
+            "url": "/wiki/Category:Presidential_Medal_of_Freedom_recipients",
+            "text": "Presidential Medal of Freedom recipients"
+          },
+          {
+            "url": "/wiki/Category:National_Baseball_Hall_of_Fame_inductees",
+            "text": "National Baseball Hall of Fame inductees"
+          },
+          {
+            "url": "/wiki/Category:Articles_with_unsourced_statements",
+            "text": "Articles with unsourced statements"
+          },
+          {
+            "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid",
+            "text": "Parsoid"
+          },
+          {
+            "url": "//creativecommons.org/licenses/by-sa/4.0/",
+            "text": "Creative Commons Attribution-ShareAlike License"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use",
+            "text": "Terms of Use"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+            "text": "Privacy Policy."
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+            "text": "Privacy policy"
+          },
+          {
+            "url": "/wiki/Wikiquote:About",
+            "text": "About Wikiquote"
+          },
+          {
+            "url": "/wiki/Wikiquote:General_disclaimer",
+            "text": "Disclaimers"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information",
+            "text": "Legal & safety contacts"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct",
+            "text": "Code of Conduct"
+          },
+          {
+            "url": "https://developer.wikimedia.org",
+            "text": "Developers"
+          },
+          {
+            "url": "https://stats.wikimedia.org/#/en.wikiquote.org",
+            "text": "Statistics"
+          },
+          {
+            "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement",
+            "text": "Cookie statement"
+          },
+          {
+            "url": "//en.wikiquote.org/w/index.php?title=Yogi_Berra&mobileaction=toggle_view_mobile",
+            "text": "Mobile view"
+          },
+          {
+            "url": "https://www.wikimedia.org/",
+            "text": ""
+          },
+          {
+            "url": "https://www.mediawiki.org/",
+            "text": ""
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\n\n\t\t\t"
+          },
+          {
+            "url": "#",
+            "text": "\n\nAdd topic\n\t\t\t"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "The original 1998 and 2002 books, 1973 newspaper and 1937 journal were not directly inspected. Sourced accounts of those witnesses were read; the final page explicitly discloses this.",
+      "Verified rating 5 applies only to recorded later use, not first coinage or an exact first utterance date."
+    ],
+    "repoEdits": false
+  },
+  "validation": {
+    "build": "18existingtests and51corpusinvariants passed",
+    "scan": "No newfindings",
+    "jsonl": "passed",
+    "reviewSpine": "16offlinechecks passed; optional live/admin checks notrun",
+    "browser": {
+      "mobilePages": 1,
+      "expandedTranscripts": 1,
+      "PNGDownloads": 1,
+      "scriptErrors": 0,
+      "horizontalOverflow": 0
+    },
+    "publication": "PendingCI/Pages/liveverification"
+  },
+  "sourceLimitations": "QI and Wikiquote were freshly read; original books were not independently collated. The5verdict concerns recorded lateruse,not firstcoinage. Exactorigin remainsUnknown."
+}
