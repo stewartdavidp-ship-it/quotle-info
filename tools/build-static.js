@@ -265,7 +265,9 @@ const privacyBody = `        <section aria-labelledby="p-sum">
             <h3 class="sub">Community features (voting, reporting &amp; nominating)</h3>
             <p>If you vote a quote up, report a correction, or nominate one for review, those are optional actions. To keep them free of bots and spam we use <a href="https://www.cloudflare.com/products/turnstile/" rel="nofollow">Cloudflare Turnstile</a> and we store a <strong>salted, one-way hash of your IP address</strong> to enforce rate limits &mdash; we never store your raw IP, and the hash can&rsquo;t be reversed back to it. Anything you type into a report or nomination (the quote, a name, a link, a note) is stored so a human can review it before anything is published.</p>
             <h3 class="sub">Your email, if you give us one</h3>
-            <p>The report and nomination forms have an <strong>optional</strong> email field. It is used for one thing: <strong>replying to you once, if we act on what you sent</strong> &mdash; that is, if we verify a correction and change a record, or add a quote you sent to our research list. If we look into it and nothing changes, we don&rsquo;t write; we&rsquo;d rather send you nothing than send you noise. It is stored alongside the report, never sold, never shared, never added to a mailing list, and never used to contact you about anything else. Leave it blank and the report still counts.</p>
+            <p>The report and nomination forms have an <strong>optional</strong> email field. It is used for one thing: <strong>replying to you once, if we act on what you sent</strong> &mdash; that is, if we verify a correction and change a record, or add a quote you sent to our research list. If we look into it and nothing changes, we don&rsquo;t write; we&rsquo;d rather send you nothing than send you noise. It is stored alongside the report and erased within a day of our closing it, or after 90 days if the report is still open (after that we can&rsquo;t write back), and sooner if you ask us. It is never sold, never added to a mailing list, and never used to contact you about anything else. <strong>Resend</strong> delivers that one reply, so it sees your address and the message. Leave it blank and the report still counts.</p>
+            <h3 class="sub">Backups</h3>
+            <p>What the community features store (votes, reports, nominations, the emails above and the IP hashes) is backed up every night, so it can be restored if something breaks. The encrypted nightly copies are kept for 14 days on runMast&rsquo;s own computer, and the newest two are also kept in Apple&rsquo;s iCloud Drive, which can&rsquo;t read them. Something you delete can stay in a backup for up to 30 days.</p>
         </section>
 
         <section aria-labelledby="p-not">
@@ -280,13 +282,13 @@ const privacyBody = `        <section aria-labelledby="p-sum">
 
         <section aria-labelledby="p-third">
             <h2 id="p-third">Service providers</h2>
-            <p>The site is static and runs on infrastructure from <strong>GitHub Pages</strong> (hosting) and <strong>Cloudflare</strong> (the community API, Turnstile, and network), with <strong>GoatCounter</strong> for analytics. These providers process requests on our behalf; standard server logs may briefly hold IP addresses for security, per their own policies.</p>
+            <p>The site is static and runs on infrastructure from <strong>GitHub Pages</strong> (hosting) and <strong>Cloudflare</strong> (the community API, Turnstile, and network), with <strong>GoatCounter</strong> for analytics. <strong>Resend</strong> delivers the one reply described above, and emails you send to us arrive in <strong>Microsoft 365</strong>. Encrypted backup copies are kept on runMast&rsquo;s own computer and in Apple&rsquo;s <strong>iCloud Drive</strong>. These providers process requests on our behalf; standard server logs may briefly hold IP addresses for security, per their own policies.</p>
         </section>
 
         <section aria-labelledby="p-contact">
             <h2 id="p-contact">Contact &amp; changes</h2>
             <p>Quotle.info is operated by <strong>runMast&nbsp;LLC</strong>. Privacy questions or requests: <a href="mailto:${EMAIL}">${EMAIL}</a>. If this policy changes, we&rsquo;ll update it here with a new date.</p>
-            <p class="updated">Last updated 28 July 2026.</p>
+            <p class="updated">Last updated 9 December 2026.</p>
         </section>`;
 
 // ---- /terms ---------------------------------------------------------------

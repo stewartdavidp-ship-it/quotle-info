@@ -23,6 +23,7 @@ CREATE TABLE IF NOT EXISTS nominations (
   author  TEXT,
   note    TEXT,
   email   TEXT,                              -- OPTIONAL reply-to. One purpose: telling them what we found.
+                                             -- Erased nightly (scheduled → forgetEmails) once closed, or 90 days open.
   status  TEXT NOT NULL DEFAULT 'pending',   -- pending | approved | rejected
   created TEXT,
   iphash  TEXT
@@ -50,6 +51,7 @@ CREATE TABLE IF NOT EXISTS source_submissions (
   reason  TEXT,                              -- wrong-person | wrong-wording | rights | dead-link | other
   note    TEXT,                              -- optional: what it shows / what is wrong
   email   TEXT,                              -- OPTIONAL reply-to. One purpose: telling them what we found.
+                                             -- Erased nightly (scheduled → forgetEmails) once closed, or 90 days open.
   status  TEXT NOT NULL DEFAULT 'pending',   -- pending | accepted | rejected
   triage  TEXT,                              -- the verdict + optional note, set by POST /triage
   triaged_at TEXT,                           -- ISO timestamp; set once, guarded on status='pending'

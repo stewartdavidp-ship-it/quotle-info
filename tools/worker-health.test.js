@@ -2,10 +2,21 @@
 // GET /healthz on the quotle-community Worker must be able to FAIL. Run: node --test tools/worker-health.test.js
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { pathToFileURL } = require('url');
 
-const workerUrl = pathToFileURL(path.resolve(__dirname, '../worker/src/index.js')).href;
+// The Worker is an ES module in a .js file, and this repo has no package.json. Node decides how to
+// read a .js file from the NEAREST package.json, so on a machine with one above the checkout that
+// says "type": "commonjs" (David's laptop has ~/package.json) every test died on `export default`
+// without ever reaching /healthz. Loading a .mjs copy makes the module type explicit everywhere.
+const workerUrl = (() => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'quotle-worker-'));
+  const file = path.join(dir, 'index.mjs');
+  fs.copyFileSync(path.resolve(__dirname, '../worker/src/index.js'), file);
+  return pathToFileURL(file).href;
+})();
 const get = async (env) => {
   const worker = (await import(workerUrl)).default;
   const res = await worker.fetch(new Request('https://quotle-community.example/healthz'), env);
