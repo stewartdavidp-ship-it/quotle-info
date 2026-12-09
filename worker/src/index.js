@@ -74,6 +74,17 @@ export default {
       return new Response(null, { status: 204, headers: oc });
     }
 
+    // HEALTH CHECK for the ServiceHouse watcher (servicehouse tools/ops/watch.py): HTTP 200 + ok:true
+    // only when a REAL D1 read succeeds now. The static site is watched by its home page; this
+    // Worker had no watcher, and D1 is the one thing every community route needs. No auth, no
+    // personal data, never a constant ok:true — an error or a slow read (>5 s; the watcher gives
+    // up at 15) is 503 {"ok":false,"database":false}. Turnstile and Resend are deliberately NOT
+    // probed: a health check must not spend a send or depend on a third party's uptime.
+    if (url.pathname === '/healthz' && req.method === 'GET') {
+      const database = await dbReachable(env);
+      return send({ ok: database, database }, database ? 200 : 503);
+    }
+
     try {
       // Public quote-verification API — open CORS, callable by any agent/app. Fetches the live
       // verdict index from quotle.info so it auto-tracks the corpus without a Worker redeploy.
@@ -566,6 +577,22 @@ export default {
 // Constant-time for both. /nominations and /sources previously used plain !== while their two
 // siblings used safeEq; nothing justified the split, and a reader seeing safeEq elsewhere would
 // reasonably assume it was used everywhere.
+// A real read of a real table: a missing binding, a dropped table or an unreachable database all
+// throw here, and so does a read that takes longer than the timeout. Never throws itself.
+async function dbReachable(env, timeoutMs = 5000) {
+  let timer;
+  try {
+    const read = env.DB.prepare('SELECT 1 FROM votes LIMIT 1').all();
+    const late = new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('timeout')), timeoutMs); });
+    await Promise.race([read, late]);
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 function isAdmin(req, env) {
   if (!env.ADMIN_TOKEN) return false;
   const header = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
