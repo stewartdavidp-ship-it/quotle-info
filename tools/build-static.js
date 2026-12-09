@@ -288,7 +288,7 @@ const privacyBody = `        <section aria-labelledby="p-sum">
         <section aria-labelledby="p-contact">
             <h2 id="p-contact">Contact &amp; changes</h2>
             <p>Quotle.info is operated by <strong>runMast&nbsp;LLC</strong>. Privacy questions or requests: <a href="mailto:${EMAIL}">${EMAIL}</a>. If this policy changes, we&rsquo;ll update it here with a new date.</p>
-            <p class="updated">Last updated 8 December 2026.</p>
+            <p class="updated">Last updated 9 December 2026.</p>
         </section>`;
 
 // ---- /terms ---------------------------------------------------------------
