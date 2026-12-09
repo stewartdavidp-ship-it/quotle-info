@@ -24,6 +24,9 @@
  * do not add a second use.
  *
  *   GET  /mail?token=&status=drafted → { mail, mode }        (ADMIN_TOKEN only — read the drafts)
+ *   GET  /healthz                    → 200 {ok:true,database:true} | 503 {ok:false,database:false}
+ *   scheduled (nightly cron)         → forgetEmails(): erases the address once a report is closed,
+ *                                      or after 90 days open — the promise on /privacy/
  *
  * SENDING is controlled by the `EMAIL_MODE` var in wrangler.jsonc ("send" | "draft"). Mail goes out
  * on exactly TWO events, both operator-initiated through the ADMIN-gated /triage:
@@ -557,7 +560,56 @@ export default {
       return send({ error: String((e && e.message) || e) }, 500);
     }
   },
+
+  // NIGHTLY, from the cron in wrangler.jsonc. /privacy/ promises that the optional email is erased
+  // once we close the report, or after EMAIL_KEEP_DAYS if it is still open (David, 2026-12-08).
+  // Throws on a D1 error so the run shows as failed in the Worker's logs rather than looking clean.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(forgetEmails(env, new Date(event && event.scheduledTime ? event.scheduledTime : Date.now())));
+  },
 };
+
+// A real read of a real table: a missing binding, a dropped table or an unreachable database all
+// throw here, and so does a read that takes longer than the timeout. Never throws itself.
+async function dbReachable(env, timeoutMs = 5000) {
+  let timer;
+  try {
+    const read = env.DB.prepare('SELECT 1 FROM votes LIMIT 1').all();
+    const late = new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('timeout')), timeoutMs); });
+    await Promise.race([read, late]);
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// THE RETENTION PROMISE on /privacy/: the reporter's address is kept only as long as it can still
+// be used for its one purpose. A report is CLOSED when /triage moves it off 'pending', and /triage
+// sends the one reply in that same request, BEFORE it returns — so by the time this runs, a closed
+// report's address has already done everything it will ever do. An open report keeps its address
+// for EMAIL_KEEP_DAYS; past that it is erased, and a later "accepted" simply has no one to write to
+// (replyToReport returns 'no-address'), which is the trade the page states.
+//
+// email_sends rows exist only for closed reports (replyToReport is called after the close), so the
+// recipient is blanked on every row. The ROW stays: its primary key is the one-reply guarantee, and
+// deleting it would let a re-triage send a second email. to_email is NOT NULL, hence '' not NULL.
+//
+// One D1 batch = one transaction, so the three tables never disagree about what was erased.
+const EMAIL_KEEP_DAYS = 90;
+async function forgetEmails(env, now = new Date()) {
+  const cutoff = new Date(now.getTime() - EMAIL_KEEP_DAYS * 86400000).toISOString();
+  const stale = "email IS NOT NULL AND email <> '' AND (status <> 'pending' OR created IS NULL OR created < ?)";
+  const res = await env.DB.batch([
+    env.DB.prepare(`UPDATE nominations SET email = NULL WHERE ${stale}`).bind(cutoff),
+    env.DB.prepare(`UPDATE source_submissions SET email = NULL WHERE ${stale}`).bind(cutoff),
+    env.DB.prepare("UPDATE email_sends SET to_email = '' WHERE to_email <> ''"),
+  ]);
+  const n = (i) => (res && res[i] && res[i].meta && res[i].meta.changes) || 0;
+  console.log(`forgetEmails: nominations ${n(0)}, reports ${n(1)}, sent-mail rows ${n(2)} (cutoff ${cutoff})`);
+  return { nominations: n(0), reports: n(1), mail: n(2), cutoff };
+}
 
 // Constant-time string compare for admin tokens. `a === b` leaks length and position through
 // timing; cheap to avoid, and /triage is a mutating endpoint.
@@ -577,22 +629,6 @@ export default {
 // Constant-time for both. /nominations and /sources previously used plain !== while their two
 // siblings used safeEq; nothing justified the split, and a reader seeing safeEq elsewhere would
 // reasonably assume it was used everywhere.
-// A real read of a real table: a missing binding, a dropped table or an unreachable database all
-// throw here, and so does a read that takes longer than the timeout. Never throws itself.
-async function dbReachable(env, timeoutMs = 5000) {
-  let timer;
-  try {
-    const read = env.DB.prepare('SELECT 1 FROM votes LIMIT 1').all();
-    const late = new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('timeout')), timeoutMs); });
-    await Promise.race([read, late]);
-    return true;
-  } catch {
-    return false;
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
 function isAdmin(req, env) {
   if (!env.ADMIN_TOKEN) return false;
   const header = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');

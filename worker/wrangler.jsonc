@@ -18,6 +18,10 @@
   // Revert to "draft" to stop all sending — it is one word and a deploy.
   "vars": { "EMAIL_MODE": "send" },
 
+  // Nightly at 08:17 UTC: scheduled() → forgetEmails(), which keeps the retention promise on
+  // /privacy/ (an email is erased once its report is closed, or after 90 days open).
+  "triggers": { "crons": ["17 8 * * *"] },
+
   // D1: create with `wrangler d1 create quotle-community`, then paste the printed
   // database_id below (it is NOT a secret — it's just an identifier).
   "d1_databases": [

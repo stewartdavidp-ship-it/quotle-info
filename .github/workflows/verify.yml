@@ -78,3 +78,16 @@ jobs:
             exit 1
           fi
           echo "Committed HTML, sitemap, search index and corpus-state match the generators."
+
+      # 5 · THE quotle-community WORKER — offline, no token, no deployed worker (D1 is stubbed).
+      #     /healthz must be able to FAIL: a D1 read that throws, a missing binding or a hang is
+      #     503 ok:false. ServiceHouse's watcher pages David on it, so a /healthz that drifted to a
+      #     constant ok:true would hide an outage. The nightly scheduled() must keep the promise on
+      #     /privacy/: an email is erased once its report is closed, or after 90 days open.
+      #     Node 22 here, not 20: the retention test runs the Worker's real SQL on node:sqlite.
+      #     Last, so swapping Node cannot affect the build and output checks above.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Worker tests (health check can fail; emails are erased on time)
+        run: node --test tools/worker-health.test.js tools/worker-retention.test.js
