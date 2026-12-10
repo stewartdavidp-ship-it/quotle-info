@@ -346,6 +346,52 @@ for (const r of require('./corpus').records) {
 check('no record is "falsely credited" to its own author', 0, selfCredit.length,
   `creditedTo names the record's own author under a different name form — /verify will answer misattributedTo with the true author, contradicting the page: ${selfCredit.slice(0, 3).join(' · ')}`);
 
+// ---- 4d-quinquies. one person, one spelling ----
+// WHY (2026-12-09): data/game/fields.json spelled C. S. Lewis two ways ("C.S. Lewis" and "C. S. Lewis"),
+// so the Quotle game listed him twice as an answer and scored the other spelling WRONG. The same
+// drift was in the records: 25 people or credits spelled more than one way (G.K./G. K. Chesterton,
+// Thich Nhat Hanh with and without accents, "&" vs "and" in co-credits).
+// The check groups every person-name field by a loose key (entities decoded, accents, case,
+// punctuation and spaces dropped, "&" = "and") and requires ONE spelling per key. Not differences:
+// entity vs literal character (&eacute; = é — that is storage, it renders the same), curly vs
+// straight quotes, and the case of the first letter ("the Bible" mid-sentence, "The Bible" as a hub
+// title). Anonymous placeholders ("Unknown — …") are prose, not names, and are skipped.
+// Which spelling wins: the game's, where the game has the person (gameshelf/quotle/index.html's
+// built-in list keeps its own spelling, and the game matches typed names letter for letter, with no
+// accent folding), otherwise the one most records use.
+let spellingDupes = [];
+check('one spelling per person across records, songs and the game', 0, (() => {
+  const loose = (s) => tplPlain(s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '');
+  const spelling = (s) => { const t = tplPlain(s).replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim(); return t.charAt(0).toLowerCase() + t.slice(1); };
+  const groups = new Map();
+  const add = (v, where) => {
+    if (Array.isArray(v)) { v.forEach((x) => add(x, where)); return; }
+    if (typeof v !== 'string' || !v.trim() || /^(unknown|anonymous)\b/i.test(tplPlain(v))) return;
+    const k = loose(v); if (!k) return;
+    if (!groups.has(k)) groups.set(k, new Map());
+    const g = groups.get(k); const sp = spelling(v);
+    if (!g.has(sp)) g.set(sp, { raw: tplPlain(v).trim(), where });
+  };
+  const get = (o, p) => p.split('.').reduce((x, k) => (x && typeof x === 'object' ? x[k] : undefined), o);
+  const { records, allSongs } = require('./corpus');
+  for (const r of records) {
+    for (const p of ['author.name', 'answer.authorName', 'answer.realAuthorName', 'schema.creator.name', 'creditedTo']) add(get(r, p), `${r.quoteSlug} ${p}`);
+    for (const x of r.related || []) add(x && x.author, `${r.quoteSlug} related.author`);
+  }
+  for (const s of allSongs) {
+    for (const p of ['answer.originalArtist', 'original.artist', 'schema.byArtist.name', 'creditedTo', 'writing.writer', 'schema.coverArtist']) add(get(s, p), `song ${s.songSlug} ${p}`);
+    for (const a of s.authors || []) add(a && a.name, `song ${s.songSlug} authors.name`);
+  }
+  for (const [slug, f] of Object.entries(readJson('data/game/fields.json') || {})) add(f.author, `game ${slug}`);
+  spellingDupes = [...groups.values()].filter((g) => g.size > 1)
+    .map((g) => [...g.values()].map((x) => `"${x.raw}" (${x.where})`).join(' vs '));
+  return spellingDupes.length;
+})(), (() => `${spellingDupes.slice(0, 6).join('\n        ')}${spellingDupes.length > 6 ? `\n        …and ${spellingDupes.length - 6} more` : ''}`
+  + `\n        -> pick one spelling and use it in every field listed: the game's spelling if the game has the person`
+  + `\n           (data/game/fields.json; a second spelling there shows the game's players a duplicate answer and scores`
+  + `\n           it wrong), otherwise the one most records use.`)());
+
 // ---- 4e. every inline <script> actually PARSES ----
 // Generators emit JS from inside JS template literals, so a backslash in the emitted code is eaten
 // as an escape at build time. `/\/who-said\/([a-z0-9-]+)\//` shipped as `//who-said/([a-z0-9-]+)//`
@@ -670,7 +716,7 @@ check('no record says works after the old PD cutoff are still in copyright', 0, 
 // checks.length here is the count BEFORE this one is added — hence the +1. Written this way round
 // because the number you compare against should be the number the build prints, not that number
 // minus one; the off-by-one version failed on its first run and cost ten minutes.
-const EXPECTED_CHECKS = 51; // 45 → 47: slide-kit banner checks (§4d-bis); → 48: rpww creator agreement (§4d-ter); → 49: one author hub per person; → 50: PD cutoff has not moved; → 51: no self-credit (§4d-quater)
+const EXPECTED_CHECKS = 52; // 45 → 47: slide-kit banner checks (§4d-bis); → 48: rpww creator agreement (§4d-ter); → 49: one author hub per person; → 50: PD cutoff has not moved; → 51: no self-credit (§4d-quater); → 52: one spelling per person (§4d-quinquies)
 check('every invariant still runs (none silently skipped)', EXPECTED_CHECKS, checks.length + 1,
   'a check block is guarded by `if (x)` and its input went missing, so it removed itself. Find which by diffing the printed check list with CORPUS_VERBOSE=1.');
 
