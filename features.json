@@ -1,0 +1,491 @@
+{
+  "app": "Quotle.info",
+  "paths": {
+    "web": [
+      "./"
+    ]
+  },
+  "note": "A website only: static pages built by tools/build.js and served by GitHub Pages, with the quotle-community Worker (worker/) for reports, votes, lookups and the verify API. Quotes and songs themselves are content, not rows.",
+  "features": [
+    {
+      "id": "home",
+      "what": "Home page: what the site does, the counts, famous misattributions and the way into each section",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "quotle.info"
+      }
+    },
+    {
+      "id": "header-search",
+      "what": "Search quotes and authors from the header on every page",
+      "service": "find",
+      "note": "Matches in the browser against search.json; also worn by the blog on quotle.runmast.com through chrome.json",
+      "web": {
+        "state": "has",
+        "how": "The search box in the top bar"
+      }
+    },
+    {
+      "id": "browse-quotes",
+      "what": "Every quote on one page, searchable and filtered by verdict (misattributed, verified, attributed)",
+      "service": "find",
+      "note": "One unpaginated page on purpose (CLAUDE.md anti-pattern 4)",
+      "web": {
+        "state": "has",
+        "how": "Quotes in the top bar"
+      }
+    },
+    {
+      "id": "browse-authors",
+      "what": "Every author, filtered by most misattributed, 3+ quotes, song artists and era",
+      "service": "find",
+      "web": {
+        "state": "has",
+        "how": "Authors in the top bar"
+      }
+    },
+    {
+      "id": "author-page",
+      "what": "A page for each author: who they were, and each quote traced to them or wrongly credited to them",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "An author's name on any quote, or Authors"
+      }
+    },
+    {
+      "id": "author-lookup",
+      "what": "\"Did they really say it?\": type a quote you think an author said and hear what the site knows",
+      "service": "app-only",
+      "note": "Matches the corpus, then the research backlog and Wikiquote through the Worker's /lookup; a Wikiquote hit becomes a pending nomination, never a page",
+      "web": {
+        "state": "has",
+        "how": "The box at the bottom of an author page"
+      }
+    },
+    {
+      "id": "themes",
+      "what": "Quotes by theme, with only the quotes cleared for commercial use one tap away",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Themes in the top bar"
+      }
+    },
+    {
+      "id": "songs",
+      "what": "Songs credited to the wrong artist: who first recorded it and who wrote it, filtered by cover, writer or contested",
+      "service": "find",
+      "note": "No lyrics, only the credit",
+      "web": {
+        "state": "has",
+        "how": "Songs in the top bar; /who-recorded/ and /who-wrote/"
+      }
+    },
+    {
+      "id": "song-page",
+      "what": "A page for each song: who released it first, the record, the writer, and a link to hear the original",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Any song in Songs"
+      }
+    },
+    {
+      "id": "quote-page",
+      "what": "A page for each quote: who really said it, its verdict (verified, attributed or disputed), provenance, fact-check and context",
+      "service": "app-only",
+      "note": "Some pages also show related quotes or previous and next; few records carry them",
+      "web": {
+        "state": "has",
+        "how": "/who-said/{quote}/"
+      }
+    },
+    {
+      "id": "reuse-status",
+      "what": "\"Can you use it?\": each quote's reuse rights (public domain, in copyright, or unconfirmed) with what that means for using it",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "On every quote page, and in Check a quote"
+      }
+    },
+    {
+      "id": "last-verified",
+      "what": "When each quote was last verified, with a link to how the site verifies",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Under the quote on its page"
+      }
+    },
+    {
+      "id": "copy-quote",
+      "what": "Copy a quote with one button",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has",
+        "how": "Copy quote, on a quote page"
+      }
+    },
+    {
+      "id": "share-quote",
+      "what": "Share a quote's page through the phone's share sheet, or copy its link",
+      "service": "app-only",
+      "uses": [
+        "share",
+        "copy"
+      ],
+      "web": {
+        "state": "has",
+        "how": "Share, on a quote page"
+      }
+    },
+    {
+      "id": "fact-check-card",
+      "what": "Make a fact-check card: a picture of the claim, the verdict, the source and the page's address, to download or share",
+      "service": "proposed:share-picture",
+      "uses": [
+        "share",
+        "dialogs"
+      ],
+      "note": "Drawn in the browser, no server; a quote too long for one picture falls back to copy and share (docs/audience-features.md)",
+      "web": {
+        "state": "has",
+        "how": "Make a fact-check card, on a quote page"
+      }
+    },
+    {
+      "id": "slide-credit",
+      "what": "\"Put it on a slide\": copy the quote with the right credit, and a warning when the usual credit is the wrong one",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has",
+        "how": "For presentations, on a quote page"
+      }
+    },
+    {
+      "id": "image-prompts",
+      "what": "Image directions for a slide behind the quote, to paste into an image tool",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has",
+        "how": "Copy prompt, on a quote page"
+      }
+    },
+    {
+      "id": "cite-this",
+      "what": "Cite this: copy a citation for the primary source and for the page itself",
+      "service": "app-only",
+      "uses": [
+        "copy"
+      ],
+      "web": {
+        "state": "has",
+        "how": "For writers & researchers, on a quote page"
+      }
+    },
+    {
+      "id": "source-pages",
+      "what": "Before leaving for an outside source, a page saying how the site used it, with a choice to skip these pages from then on",
+      "service": "app-only",
+      "note": "/cite/; the choice to skip is kept in the browser and can be undone (\"Show them again\")",
+      "web": {
+        "state": "has",
+        "how": "Any link under Dig deeper on a quote page"
+      }
+    },
+    {
+      "id": "report-on-page",
+      "what": "Something wrong on this page? Tell the site what's off, with or without a link, and an optional email",
+      "service": "feedback",
+      "note": "Goes to the Worker's /submit-source; a person reviews it and the page never changes by itself",
+      "web": {
+        "state": "has",
+        "how": "The form at the bottom of every quote and song page"
+      }
+    },
+    {
+      "id": "from-the-game",
+      "what": "Arriving from the Quotle game shows a banner saying this is today's answer, with a link back to play",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Follow the link from Quotle's results screen"
+      }
+    },
+    {
+      "id": "play-quotle",
+      "what": "Links to play the Quotle game on every page",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Play Quotle in the top bar and at the foot of pages"
+      }
+    },
+    {
+      "id": "check-quote",
+      "what": "Check a quote before you use it: paste one line and see whether it's real, who said it and whether it's cleared to reproduce",
+      "service": "app-only",
+      "note": "Matched in the browser; a miss asks the Worker's /lookup. Nothing typed is stored. Linkable as /check/?q=",
+      "web": {
+        "state": "has",
+        "how": "Check a quote in the top bar"
+      }
+    },
+    {
+      "id": "check-deck",
+      "what": "Check every quote in a presentation at once, up to 100, with the misattributed and unconfirmed ones flagged",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Vet every quote in your presentation, on Check a quote"
+      }
+    },
+    {
+      "id": "verify-api",
+      "what": "A verification API and index for apps and AI agents: is it real, who said it, can it be reused",
+      "service": "proposed:assistant-access",
+      "note": "/verify and /verify-batch on the Worker (open, read-only), verify-index.json, openapi.json, .well-known/ai-plugin.json and llms.txt; the terms page covers its use",
+      "web": {
+        "state": "has",
+        "how": "Documented in llms.txt and openapi.json"
+      }
+    },
+    {
+      "id": "daily-challenge",
+      "what": "Daily challenge: three claims a day, real or misquoted, then the evidence; shared results open the same set without giving away answers",
+      "service": "app-only",
+      "note": "New set at midnight New York time; progress kept on the device 30 days",
+      "web": {
+        "state": "has",
+        "how": "Daily challenge in the top bar"
+      }
+    },
+    {
+      "id": "challenge-score-picture",
+      "what": "Download or share a picture of your challenge score",
+      "service": "proposed:share-picture",
+      "uses": [
+        "share"
+      ],
+      "web": {
+        "state": "has",
+        "how": "After finishing the daily challenge"
+      }
+    },
+    {
+      "id": "under-review",
+      "what": "Under review: lines flagged as commonly misquoted and queued for a full trace, filtered by why",
+      "service": "find",
+      "web": {
+        "state": "has",
+        "how": "Under review on the home page"
+      }
+    },
+    {
+      "id": "bump-queue",
+      "what": "Bump a queued quote up the research queue",
+      "service": "app-only",
+      "note": "Worker /vote; one per person per quote, IPs only stored salted and hashed",
+      "web": {
+        "state": "has",
+        "how": "The ▲ beside a quote in Under review"
+      }
+    },
+    {
+      "id": "why-flagged",
+      "what": "Why we flagged it: the note behind a queued quote",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Why we flagged it, in Under review"
+      }
+    },
+    {
+      "id": "report-page",
+      "what": "Report something: one form for a wrong page or a missing quote",
+      "service": "feedback",
+      "note": "Worker /submit-source and /nominate; nominations are never published without a person tracing them",
+      "web": {
+        "state": "has",
+        "how": "Contact, then Flag a correction or a missing quote; /report/"
+      }
+    },
+    {
+      "id": "bot-check",
+      "what": "A bot check on the report, nomination and vote forms",
+      "service": "bot-check",
+      "note": "Cloudflare Turnstile, checked by the Worker",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "report-reply",
+      "what": "An email telling you when the site has acted on your report, if you left your address",
+      "service": "transactional-email",
+      "note": "One reply per report, from quotle@runmast.com on Mast's Resend key; the address is erased within a day of the report closing, or after 90 days open",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "display",
+      "what": "Theme (auto, light, dark) and four text sizes, kept on the device",
+      "service": "display",
+      "web": {
+        "state": "has",
+        "how": "The Aa button in the top bar"
+      }
+    },
+    {
+      "id": "keyboard",
+      "what": "Skip to content, labeled controls and a keyboard-friendly card dialog",
+      "service": "accessibility",
+      "note": "No automated accessibility check runs on the pages",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "explainers",
+      "what": "About, How we verify, and How is this different from asking an AI?",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "The footer"
+      }
+    },
+    {
+      "id": "contact",
+      "what": "Contact and corrections page with the site's email",
+      "service": "app-only",
+      "web": {
+        "state": "has",
+        "how": "Contact in the footer"
+      }
+    },
+    {
+      "id": "privacy-terms",
+      "what": "Privacy policy and terms of use",
+      "service": "privacy-terms",
+      "web": {
+        "state": "has",
+        "how": "Privacy and Terms in the footer"
+      }
+    },
+    {
+      "id": "not-found",
+      "what": "A not-found page that points to browsing and checking quotes",
+      "service": "app-only",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "link-preview",
+      "what": "A picture and title when a page's link is shared",
+      "service": "app-icon",
+      "note": "One picture for every page (og/default.png)",
+      "web": {
+        "state": "has"
+      }
+    },
+    {
+      "id": "blog",
+      "what": "The blog, in the site's own header and search",
+      "service": "app-only",
+      "note": "Lives on quotle.runmast.com, a Mast site; wears this site's header and footer through chrome.json",
+      "web": {
+        "state": "has",
+        "how": "Blog in the top bar"
+      }
+    },
+    {
+      "id": "own-mail-address",
+      "what": "Report replies from Quotle.info's own address and key",
+      "service": "transactional-email",
+      "need": "Replies to people who report a problem come from runmast.com on Mast's key, not from Quotle.info",
+      "asked": {
+        "by": "servicehouse",
+        "why": "ServiceHouse's record for the app asks David whether to move mail off hibernated Mast's key to a Quotle key and domain; not decided",
+        "date": "2026-12-02"
+      },
+      "when": "later",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "wording-label",
+      "what": "Say where a quote's exact wording comes from (\"as recorded in Parade, 1985\")",
+      "service": "app-only",
+      "need": "When the wording isn't pinned to a source, the page can only say \"as commonly quoted\", not which printing it follows",
+      "asked": {
+        "by": "session",
+        "why": "Open item from the 2026-09-07/08 waves (workflows/OPEN-ITEMS-2026-09-09.md section 7)",
+        "date": "2026-09-09"
+      },
+      "when": "later",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "today-page",
+      "what": "A page for today's Quotle answer, with a Play today's Quotle button",
+      "service": "app-only",
+      "need": "A player who finished today's puzzle has no single address for today's story; they arrive only through the game's link",
+      "asked": {
+        "by": "session",
+        "why": "A v1 design decision (/today route, a daily page linking both ways with the game) in CLAUDE.md that the static site never built",
+        "date": "2026-02-07"
+      },
+      "when": "later",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "timeline",
+      "what": "See quotes on a timeline, in their historical setting",
+      "service": "app-only",
+      "need": "Quotes can only be browsed by verdict, author, theme or era, not placed in time against each other",
+      "asked": {
+        "by": "session",
+        "why": "Planned for v1.2 in PROJECT_PLAN.md (Timeline view), never built",
+        "date": "2026-02-07"
+      },
+      "when": "later",
+      "web": {
+        "state": "wanted"
+      }
+    },
+    {
+      "id": "voice-assistant",
+      "what": "Ask a voice assistant who said a quote",
+      "service": "proposed:assistant-access",
+      "need": "People asking a speaker \"who said ...\" don't get the site's verified answer",
+      "asked": {
+        "by": "session",
+        "why": "Planned for v2 in PROJECT_PLAN.md (Alexa skill, Google Action); Google has since shut Actions down",
+        "date": "2026-02-07"
+      },
+      "when": "later",
+      "web": {
+        "state": "wanted"
+      }
+    }
+  ]
+}

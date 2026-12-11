@@ -1,0 +1,24 @@
+# Written by ServiceHouse's features.py install (docs/services/same-on-every-platform.md). Don't edit: run it again.
+# Runs on every pull request: the repository is public, so GitHub's runners cost nothing, and with no per-game
+# path list here, games adding their lists at the same time never conflict on this file. About a second.
+name: Same on every platform
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+concurrency:
+  group: same-on-every-platform-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: The feature lists, and the game rules
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: python3 .github/servicehouse/features.py pr --base HEAD^1 --head HEAD
