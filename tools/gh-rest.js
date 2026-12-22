@@ -102,6 +102,13 @@ async function listOpenPRs() {
       title: p.title,
       url: p.html_url,
       headRefName: p.head.ref,
+      // WHERE the branch lives, not just what it is called. A fork can name its branch `wave-…`
+      // too; only these two fields tell the gate the PR came from outside (security finding A12,
+      // 2026-12-22). `head.repo` is null when the fork was deleted — null, not guessed, so
+      // decide() fails closed on it. authorLogin backs the second, belt-and-braces check.
+      headRepo: (p.head && p.head.repo && p.head.repo.full_name) || null,
+      baseRepo: (p.base && p.base.repo && p.base.repo.full_name) || null,
+      authorLogin: (p.user && p.user.login) || null,
       isDraft: Boolean(p.draft),
       createdAt: p.created_at,
       mergeStateStatus: upperState(detail.mergeable_state),
