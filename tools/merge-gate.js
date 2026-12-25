@@ -33,6 +33,8 @@ require('./proxy-boot')();
 
 // FAIL CLOSED. `author` is the same GitHub account for routine and human PRs, so authorship cannot
 // distinguish them — a PR is auto-mergeable only if its branch matches a KNOWN routine prefix.
+// (Authorship CAN tell an insider from an outsider, and outsider() below checks that first; the
+// prefix only ever chooses among PRs already known to come from this repository and its owner.)
 // Anything unrecognised is left for a human. A new routine must be added here deliberately; the
 // failure mode of forgetting is "my PR was not auto-merged", not "a human's PR was".
 const ROUTINES = [
@@ -71,7 +73,31 @@ function routineFor(branch) {
 // including #287, a permanent merge conflict with no CI activity for days, in four consecutive runs.
 // Two genuinely different conditions share the WAIT verdict, and only one of them is worth waiting
 // out. Never widen a code's meaning to fit a new case; add a code.
+//
+// OUTSIDERS FIRST, before the branch name is even read (security finding A12, 2026-12-22). This repo
+// is public, so anyone can open a PR from a fork and call its branch `wave-anything`. A branch NAME
+// says nothing about who wrote it; the head REPOSITORY does. Verify runs on fork PRs too, so a fork
+// PR that changed only data files could go green and match a prefix — and this pass would merge it
+// with a write token. Only a branch pushed to THIS repository, by someone who can push here, may
+// ever be auto-merged. Missing data fails closed: a deleted fork reports head.repo as null.
+// The author check is the second lock: every one of the last 200 merged PRs, routine or human,
+// was opened by the repository owner, so requiring it costs nothing today. If a routine ever runs
+// under another account, the cost is "not auto-merged", never "an outsider's PR merged".
+function outsider(pr) {
+  const head = String(pr.headRepo || '').toLowerCase();
+  const baseRepo = String(pr.baseRepo || '').toLowerCase();
+  if (!head || !baseRepo) return { verdict: 'HUMAN', code: 'head-repo-unknown', reason: 'cannot tell which repository the branch is in — left alone' };
+  if (head !== baseRepo) return { verdict: 'HUMAN', code: 'fork-pr', reason: `branch is in ${pr.headRepo}, not this repository — never auto-merged` };
+  const owner = baseRepo.split('/')[0];
+  if (String(pr.authorLogin || '').toLowerCase() !== owner) {
+    return { verdict: 'HUMAN', code: 'not-repo-owner', reason: `opened by ${pr.authorLogin || 'an unknown account'}, not the repository owner — left alone` };
+  }
+  return null;
+}
+
 function decide(pr) {
+  const blocked = outsider(pr);
+  if (blocked) return blocked;
   const branch = pr.headRefName || '';
   const routine = routineFor(branch);
   if (!routine) return { verdict: 'HUMAN', code: 'not-a-routine-branch', reason: 'branch is not a known routine prefix — left alone' };
@@ -134,7 +160,8 @@ function decide(pr) {
 }
 
 if (process.argv.includes('--self-test')) {
-  const base = { headRefName: 'wave-d20260729', isDraft: false, statusCheckRollup: [{ conclusion: 'SUCCESS' }], files: [{ path: 'data/quotes/x.json' }], mergeStateStatus: 'CLEAN' };
+  const REPO = 'stewartdavidp-ship-it/quotle-info';
+  const base = { headRefName: 'wave-d20260729', headRepo: REPO, baseRepo: REPO, authorLogin: 'stewartdavidp-ship-it', isDraft: false, statusCheckRollup: [{ conclusion: 'SUCCESS' }], files: [{ path: 'data/quotes/x.json' }], mergeStateStatus: 'CLEAN' };
   // [name, pr, expected verdict, expected code]. The code is asserted alongside the verdict because
   // merge-run.js now BRANCHES on it — the two WAIT codes must stay distinguishable, and a fixture
   // that only checked the verdict would let them silently collapse back into one.
@@ -174,6 +201,28 @@ if (process.argv.includes('--self-test')) {
     // compare — it throws, and the caller exits loudly — so this is a defensive path, not a route.
     ['absent behindBy defers to GitHub',
       { ...base, behindBy: null, files: [{ path: 'who-said/x/index.html' }] }, 'MERGE', 'ready'],
+    // A12 — outsiders. Each fixture is otherwise a PERFECT routine PR (green, clean, in scope,
+    // routine prefix), so the only thing that can stop it is the repository/author check.
+    ['same-repo routine PR from the owner merges',
+      { ...base, headRepo: REPO, baseRepo: REPO }, 'MERGE', 'ready'],
+    ['repo names compare case-insensitively',
+      { ...base, headRepo: 'StewartDavidP-Ship-It/Quotle-Info' }, 'MERGE', 'ready'],
+    ['fork PR on a wave- branch is never merged',
+      { ...base, headRepo: 'someone-else/quotle-info', authorLogin: 'someone-else' }, 'HUMAN', 'fork-pr'],
+    ['fork PR is refused even when it claims the owner as author',
+      { ...base, headRepo: 'someone-else/quotle-info' }, 'HUMAN', 'fork-pr'],
+    ['fork PR on every routine prefix is refused',
+      { ...base, headRefName: 'discovery/2026-12-22', headRepo: 'x/quotle-info', files: [{ path: 'tools/detectors.js' }] }, 'HUMAN', 'fork-pr'],
+    ['deleted fork (head.repo null) fails closed',
+      { ...base, headRepo: null }, 'HUMAN', 'head-repo-unknown'],
+    ['missing head repo field fails closed',
+      (({ headRepo, ...rest }) => rest)(base), 'HUMAN', 'head-repo-unknown'],
+    ['missing base repo field fails closed',
+      { ...base, baseRepo: undefined }, 'HUMAN', 'head-repo-unknown'],
+    ['same-repo PR from another account is left alone',
+      { ...base, authorLogin: 'a-collaborator' }, 'HUMAN', 'not-repo-owner'],
+    ['missing author fails closed',
+      { ...base, authorLogin: null }, 'HUMAN', 'not-repo-owner'],
   ];
   let bad = 0;
   for (const [name, pr, want, wantCode] of cases) {
@@ -186,7 +235,7 @@ if (process.argv.includes('--self-test')) {
   const mergeWait = decide({ ...base, mergeStateStatus: 'UNKNOWN' }).code;
   if (ciWait === mergeWait) { console.error(`  ✗ both WAIT paths report code ${ciWait} — merge-run cannot tell a transient from a real wait`); bad++; }
   if (bad) { console.error(`\n  ${bad} of ${cases.length + 1} merge-gate cases failed.\n`); process.exit(1); }
-  console.log(`  ✓ merge-gate decision function (${cases.length + 1} cases: scope, CI, staleness, drafts, per-routine tools/ allowance, WAIT codes distinct)`);
+  console.log(`  ✓ merge-gate decision function (${cases.length + 1} cases: scope, CI, staleness, drafts, per-routine tools/ allowance, WAIT codes distinct, fork and outsider PRs refused)`);
   process.exit(0);
 }
 
